@@ -1,0 +1,14 @@
+{
+  "attempt_id": "e81084d1-2498-428b-bd5a-4071f0ac0a2d",
+  "job_id": "3af3925a-0bd6-4684-a544-174bd904809e",
+  "objects": [
+    {
+      "bytes": 758,
+      "etag": "62f28ae338404a475f3a8dd66e647bbecbb77bb2",
+      "object_key": "demo-crypto/inbox/3af3925a-0bd6-4684-a544-174bd904809e.job.zip",
+      "sha256": "9a4a024ccf5e7c7cb7861fd1955fd81065d6222833224ee7df74b3233c7c6efd"
+    }
+  ],
+  "received_at": "2026-12-10T06:28:05Z",
+  "schema_version": 1
+}
