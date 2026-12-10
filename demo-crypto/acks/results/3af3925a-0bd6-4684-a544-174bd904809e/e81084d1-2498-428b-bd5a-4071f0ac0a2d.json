@@ -1,0 +1,21 @@
+{
+  "attempt_id": "e81084d1-2498-428b-bd5a-4071f0ac0a2d",
+  "job_id": "3af3925a-0bd6-4684-a544-174bd904809e",
+  "objects": [
+    {
+      "bytes": 179,
+      "etag": "57e44857d78bcb75d49d240fbe07aafbfffc93f5",
+      "object_key": "demo-crypto/results/3af3925a-0bd6-4684-a544-174bd904809e/artifacts.zip",
+      "sha256": "d5130ce9ca1b8bec4afd023baa15acfb253ea0f5d814c893ee7c7ee6de13b533"
+    },
+    {
+      "bytes": 436,
+      "etag": "e4de008b705f01062a6f3d6d3493812e88660030",
+      "object_key": "demo-crypto/results/3af3925a-0bd6-4684-a544-174bd904809e/logs/e81084d1-2498-428b-bd5a-4071f0ac0a2d/000000000001-000000000002.jsonl",
+      "sha256": "e5554373da9aff244533713009b1f573c6e729a0f7cc23c00268f94c16b6dad1"
+    }
+  ],
+  "received_at": "2026-12-10T06:30:07Z",
+  "result_sha256": "e1d9c4c2825013b787b590c6fb8746c932865a6f8d59ad13ef63e80470ec86a3",
+  "schema_version": 1
+}
