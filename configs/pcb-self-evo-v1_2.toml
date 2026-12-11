@@ -1,0 +1,39 @@
+version = "pcb-self-evo-1.2"
+status = "implementation_available_external_training_and_diagnostics_required"
+primary_arm = "Teach-aware"
+objective = "teach"
+feedback_mode = "student_aware"
+development_feedback = true
+control_arms = ["Teach-blind", "Solve-blind"]
+rounds = 3
+proposal_slots_per_round = 3
+structural_profiles = 24
+max_model_calls_per_episode = 4
+max_verifier_calls_per_episode = 3
+max_proposer_calls_per_slot = 1
+max_proposer_input_bytes = 98304
+max_proposer_output_tokens = 2048
+default_fidelity = "full"
+proposed_full_supervised_tokens = 393216
+fit_repeats = 3
+curation_policy = "C_star-native-verified"
+gpu_limit = 4
+
+[diagnostics]
+data_role = "search_development"
+public_only = true
+reuse_existing_evaluation = true
+missing_diagnostics_action = "await_student_diagnostics"
+primary_evidence_tier = "full"
+primary_evidence_seed = "first_registered_seed"
+max_student_cases = 8
+max_fit_cases = 4
+explicit_excerpt_elision = true
+sealed_test_access = false
+automatically_add_to_sft = false
+
+[promotion]
+minimum_first_seed_gain_tasks = 2
+minimum_second_seed_gain_tasks = 1
+minimum_two_seed_total_gain_tasks = 4
+short_probes_can_promote = false

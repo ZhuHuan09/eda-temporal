@@ -1,0 +1,935 @@
+{
+  "data_role": "fit",
+  "tasks": [
+    {
+      "task_id": "pcbb:1",
+      "public": {
+        "Id": "1",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a resistor divider to scale a high-voltage input to a low-voltage sense node for single-end ADC measurement, you don't need to provide other functions.",
+        "InputNodes": "VIN",
+        "OutputNodes": "VSENSE",
+        "InputVoltage": "60",
+        "OutputVoltage": "3.3",
+        "Components": "R",
+        "SubModuleName": "VDIV_BUS_SENSE"
+      }
+    },
+    {
+      "task_id": "pcbb:2",
+      "public": {
+        "Id": "2",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design an isolated voltage sensing front-end using a resistor divider with an isolated amplifier to measure a high-voltage bus and output an isolated differential low-voltage sense signal. Use only AMC1350 and passive components; you do not need to model or provide the isolated VDD1/GND1 supply rails (assume they are provided externally).",
+        "InputNodes": "VIN",
+        "OutputNodes": "OUTP, OUTN",
+        "InputVoltage": "400",
+        "OutputVoltage": "3.3 (diff)",
+        "Components": "AMC1350",
+        "SubModuleName": "ISO_AMP_HV_SENSE"
+      }
+    },
+    {
+      "task_id": "pcbb:3",
+      "public": {
+        "Id": "3",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a differential-to-single-ended amplifier using one op-amp with a VREF offset. Assume VREF=1.65 V and differential input VINP-VINN = +/-2.0 V. Use a standard differential amplifier with matched pairs R1=R3 and R2=R4, and choose the gain so that VOUT stays within 0 to 3.0 V.",
+        "InputNodes": "VINP, VINN, VREF",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "2",
+        "OutputVoltage": "3",
+        "Components": "OPA328",
+        "SubModuleName": "DIFF2SE_VREF"
+      }
+    },
+    {
+      "task_id": "pcbb:4",
+      "public": {
+        "Id": "4",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a Hall-effect isolated current sensing circuit that measures line current through an integrated isolated current path and outputs an isolated analog signal, the isolation barrier and amplifier are already provided within the chip.",
+        "InputNodes": "LINE_IN",
+        "OutputNodes": "ISNS_ISO",
+        "InputVoltage": "50A",
+        "OutputVoltage": "3.3V",
+        "Components": "ACS37010",
+        "SubModuleName": "ISENSE_HALL_ISO"
+      }
+    },
+    {
+      "task_id": "pcbb:5",
+      "public": {
+        "Id": "5",
+        "Level": "Easy",
+        "Type": "AuxPower",
+        "Task": "Design an LDO-based supply that converts a DC input into a regulated low-voltage rail.",
+        "InputNodes": "VIN",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "12",
+        "OutputVoltage": "3.3",
+        "Components": "TLV1117-33",
+        "SubModuleName": "LDO_AUX_LOGIC"
+      }
+    },
+    {
+      "task_id": "pcbb:6",
+      "public": {
+        "Id": "6",
+        "Level": "Easy",
+        "Type": "AuxPower",
+        "Task": "Design a low voltage auxilary buck regulator using chip that converts a DC input into a regulated low-voltage rail. if EN is left floating it defaults to enabled,please connect EN to NC.",
+        "InputNodes": "VIN",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "12",
+        "OutputVoltage": "3.3",
+        "Components": "TPS54302",
+        "SubModuleName": "BUCK_AUX_LOGIC"
+      }
+    },
+    {
+      "task_id": "pcbb:7",
+      "public": {
+        "Id": "7",
+        "Level": "Medium",
+        "Type": "AuxPower",
+        "Task": "Design an isolated DC-DC module that generates isolated positive and negative gate-drive supply rails for isolated gate drivers or sensors.",
+        "InputNodes": "VIN",
+        "OutputNodes": "VISO+, VISO-",
+        "InputVoltage": "12",
+        "OutputVoltage": "15.0,-9.0",
+        "Components": "MGJ2D121505SC",
+        "SubModuleName": "MJISO_DCDC_GATE_SUPPLY"
+      }
+    },
+    {
+      "task_id": "pcbb:8",
+      "public": {
+        "Id": "8",
+        "Level": "Medium",
+        "Type": "PowerStage",
+        "Task": "Implement a TO-247-3 MOSFET half-bridge power stage with a switching phase output. Note that at least 8 decoupling caps for high dv/dt loop is needed, gate driver is NOT needed for this task.",
+        "InputNodes": "VBUS+, GATE_H, GATE_L",
+        "OutputNodes": "VSW",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "IMW65R015M2H",
+        "SubModuleName": "HB_TO2473_STAGE"
+      }
+    },
+    {
+      "task_id": "pcbb:9",
+      "public": {
+        "Id": "9",
+        "Level": "Medium",
+        "Type": "PowerStage",
+        "Task": "Implement a TO-247-4 SiC MOSFET half-bridge stage with Kelvin source connection. Note that at least 8 decoupling caps for high dv/dt loop is needed , gate driver is NOT needed for this task.",
+        "InputNodes": "VBUS+, GATE_H, GATE_L",
+        "OutputNodes": "VSW",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "HB_TO2474K_SIC_STAGE"
+      }
+    },
+    {
+      "task_id": "pcbb:10",
+      "public": {
+        "Id": "10",
+        "Level": "Medium",
+        "Type": "PowerStage",
+        "Task": "Implement a TOLL MOSFET half-bridge stage with Kelvin source connection. Note that at least 8 decoupling caps for high dv/dt loop is needed, gate driver is NOT needed for this task.",
+        "InputNodes": "VBUS+, GATE_H, GATE_L",
+        "OutputNodes": "VSW",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "IMT65R033M2H",
+        "SubModuleName": "HB_TOLL_STAGE"
+      }
+    },
+    {
+      "task_id": "pcbb:11",
+      "public": {
+        "Id": "11",
+        "Level": "Medium",
+        "Type": "PowerStage",
+        "Task": "Implement a TOLT top-side-cooled MOSFET half-bridge stage with Kelvin source connection. Note that at least 8 decoupling caps for high dv/dt loop is needed, gate driver is NOT needed for this task.",
+        "InputNodes": "VBUS+, GATE_H, GATE_L",
+        "OutputNodes": "VSW",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "IMLT65R015M2H",
+        "SubModuleName": "HB_TOLT_TOPCOOL_STAGE"
+      }
+    },
+    {
+      "task_id": "pcbb:12",
+      "public": {
+        "Id": "12",
+        "Level": "Medium",
+        "Type": "PowerStage",
+        "Task": "Implement a QFN-8*8 integrated half-bridge power stage. Note that at least 8 decoupling caps for high dv/dt loop is needed, gate driver is NOT needed for this task.",
+        "InputNodes": "VBUS+, GATE_H, GATE_L",
+        "OutputNodes": "VSW",
+        "InputVoltage": "48",
+        "OutputVoltage": "48",
+        "Components": "BSC052N08NS5",
+        "SubModuleName": "HB_QFN_INTEGRATED_STAGE"
+      }
+    },
+    {
+      "task_id": "pcbb:13",
+      "public": {
+        "Id": "13",
+        "Level": "Medium",
+        "Type": "Driver",
+        "Task": "Design a low-side gate driver that drives a MOSFET gate from a logic-level PWM signal, do not include power MOSFET,please include gate resistor.",
+        "InputNodes": "PWM, VCC",
+        "OutputNodes": "GATE",
+        "InputVoltage": "48.0, 9.0",
+        "OutputVoltage": "12",
+        "Components": "UCC27511",
+        "SubModuleName": "DRV_LOW_SIDE"
+      }
+    },
+    {
+      "task_id": "pcbb:14",
+      "public": {
+        "Id": "14",
+        "Level": "Medium",
+        "Type": "Driver",
+        "Task": "Design a bootstrap high-side/low-side half-bridge gate driver that generates HO/LO outputs from logic PWM inputs, noted that the bootstrap freewheeling diode is integrated in the driver, do not add bootstrap diode again, do not include power MOSFET,please include gate resistor",
+        "InputNodes": "PWM_H, PWM_L, VCC",
+        "OutputNodes": "HO, LO, VB, VS",
+        "InputVoltage": "12",
+        "OutputVoltage": "12",
+        "Components": "UCC27211",
+        "SubModuleName": "DRV_BOOTSTRAP_HB"
+      }
+    },
+    {
+      "task_id": "pcbb:15",
+      "public": {
+        "Id": "15",
+        "Level": "Medium",
+        "Type": "Driver",
+        "Task": "Design an isolated gate driver that transfers PWM across an isolation barrier to drive a MOSFET gate, the secondary side of the gate driver is driven by isolated bipolar +15/-9V power supply, do not include power MOSFET, please include gate resistor",
+        "InputNodes": "PWM, VCC1, VCC2, VEE2",
+        "OutputNodes": "OUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "15.0,-9.0",
+        "Components": "UCC5390E",
+        "SubModuleName": "DRV_ISOLATED_GATE"
+      }
+    },
+    {
+      "task_id": "pcbb:16",
+      "public": {
+        "Id": "16",
+        "Level": "Medium",
+        "Type": "Driver",
+        "Task": "Design a protected isolated gate driver with DESAT detection, Miller clamp, fault reporting, and enable control, the secondary side of the gate driver is driven by isolated bipolar +15/-9V power supply, do not include power MOSFET. OUTH and OUTL must each use a series turn-on/off resistor.",
+        "InputNodes": "PWM, VCC, EN/FLT, VDD, VEE",
+        "OutputNodes": "OUT, FLT, DESAT, CLAMP",
+        "InputVoltage": "5",
+        "OutputVoltage": "15.0,-9.0",
+        "Components": "UCC21710",
+        "SubModuleName": "DRV_PROTECTED_DESAT"
+      }
+    },
+    {
+      "task_id": "pcbb:17",
+      "public": {
+        "Id": "17",
+        "Level": "Hard",
+        "Type": "DC-DC",
+        "Task": "Design a synchronous buck converter using a half-bridge power stage. Include appropriate gate drivers and gate resistor structures that can individually control the turn-on and turn-off speed. Include appropriate power supply for gate drivers.",
+        "InputNodes": "VIN, PWM_H, PWM_L",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "200",
+        "OutputVoltage": "100",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "CONV_BUCK_SYNC"
+      }
+    },
+    {
+      "task_id": "pcbb:18",
+      "public": {
+        "Id": "18",
+        "Level": "Hard",
+        "Type": "DC-DC",
+        "Task": "Design a synchronous boost converter using a half-bridge power stage. Include appropriate gate drivers and gate resistor structures that can individually control the turn-on and turn-off speed. Include appropriate power supply for gate drivers.",
+        "InputNodes": "VIN, PWM_H, PWM_L",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "100",
+        "OutputVoltage": "200",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "CONV_BOOST_SYNC"
+      }
+    },
+    {
+      "task_id": "pcbb:19",
+      "public": {
+        "Id": "19",
+        "Level": "Hard",
+        "Type": "DC-DC",
+        "Task": "Design a 4-switch buck-boost converter using two half-bridges. Include appropriate gate drivers and gate resistor structures that can individually control the turn-on and turn-off speed. Include appropriate power supply for gate drivers.",
+        "InputNodes": "VIN, PWM_1_H, PWM_1_L, PWM_2_H, PWM_2_L",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "200",
+        "OutputVoltage": "200",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "CONV_4SW_BUCKBOOST"
+      }
+    },
+    {
+      "task_id": "pcbb:20",
+      "public": {
+        "Id": "20",
+        "Level": "Hard",
+        "Type": "DC-DC",
+        "Task": "Design a dual active bridge converter with one full bridge on primary side, one full bridge on secondary side. On the primary side, place one DC blocking capacitor and one external series inductor between one leg midpoint and the transformer primary terminal; the other leg midpoint connects directly to the other transformer primary terminal. Leave the port for transformers. Include appropriate gate drivers and gate resistor structures that can individually control the turn-on and turn-off speed. Include appropriate power supply for gate drivers.",
+        "InputNodes": "VIN, PWM_PRI_H, PWM_PRI_L, PWM_SEC_H, PWM_SEC_L",
+        "OutputNodes": "VSW_1, VSW_2",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "CONV_DAB_ISOLATED"
+      }
+    },
+    {
+      "task_id": "pcbb:21",
+      "public": {
+        "Id": "21",
+        "Level": "Hard",
+        "Type": "DC-DC",
+        "Task": "Design an LLC resonant converter with a half-bridge on the primary side and an isolated transformer output. On the primary side, place one DC blocking capacitor and one resonant inductor in series between the half-bridge switch node and the transformer primary terminal; the other transformer primary terminal connects to the half-bridge DC bus midpoint. Leave the port for transformers. Include appropriate gate drivers and gate resistor structures that can individually control the turn-on and turn-off speed. Include appropriate power supply for gate drivers.",
+        "InputNodes": "VIN, PWM_H, PWM_L",
+        "OutputNodes": "VSW_1, VSW_2",
+        "InputVoltage": "400",
+        "OutputVoltage": "12",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "CONV_LLC_RESONANT"
+      }
+    },
+    {
+      "task_id": "pcbb:22",
+      "public": {
+        "Id": "22",
+        "Level": "Hard",
+        "Type": "DC-AC",
+        "Task": "Design a 3-phase motor drive using three half-bridges. Include appropriate gate drivers and gate resistor structures that can individually control the turn-on and turn-off speed. Include appropriate power supply for gate drivers.",
+        "InputNodes": "VIN, PWM_1_H, PWM_1_L, PWM_2_H, PWM_2_L, PWM_3_H, PWM_3_L",
+        "OutputNodes": "VSW_1, VSW_2, VSW_3",
+        "InputVoltage": "400",
+        "OutputVoltage": "230",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "DRIVE_3PH_MOTOR"
+      }
+    },
+    {
+      "task_id": "pcbb:23",
+      "public": {
+        "Id": "23",
+        "Level": "Hard",
+        "Type": "DC-AC",
+        "Task": "Design a single-phase grid-tied inverter from a DC link input. Include appropriate gate drivers and gate resistor structures that can individually control the turn-on and turn-off speed. Include appropriate power supply for gate drivers.",
+        "InputNodes": "VIN, GRID_L, GRID_N, PWM_1_H, PWM_1_L, PWM_2_H, PWM_2_L",
+        "OutputNodes": "VSW_1, VSW_2",
+        "InputVoltage": "400",
+        "OutputVoltage": "230",
+        "Components": "IMZA65R015M2H",
+        "SubModuleName": "INV_GRID_1PH"
+      }
+    },
+    {
+      "task_id": "pcbb:24",
+      "public": {
+        "Id": "24",
+        "Level": "Easy",
+        "Type": "Filter",
+        "Task": "Design a 400V DC-link pi filter (C-L-C with damping resistor) for high-voltage bus filtering using film capacitors and a power inductor.",
+        "InputNodes": "VBUS_IN, PGND",
+        "OutputNodes": "VBUS_FILT",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "C_film, Inductor_power",
+        "SubModuleName": "FILTER_HV_PI"
+      }
+    },
+    {
+      "task_id": "pcbb:25",
+      "public": {
+        "Id": "25",
+        "Level": "Easy",
+        "Type": "Filter",
+        "Task": "Design a second-order Sallen-Key antialiasing low-pass filter for ADC front-end using OPA328. Include VREF biasing for single-supply operation.",
+        "InputNodes": "VIN, VDD, GND, VREF",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "OPA328",
+        "SubModuleName": "FILTER_AA_SALLENKEY"
+      }
+    },
+    {
+      "task_id": "pcbb:26",
+      "public": {
+        "Id": "26",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design an NTC thermistor temperature sensing circuit with pull-up voltage divider and RC filtering for ADC input.",
+        "InputNodes": "VDD, GND",
+        "OutputNodes": "TEMP_ADC",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "NTC, R, C",
+        "SubModuleName": "SENSE_NTC_TEMP"
+      }
+    },
+    {
+      "task_id": "pcbb:27",
+      "public": {
+        "Id": "27",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a bidirectional shunt current sense amplifier using INA240A1. Include input filtering and VREF biasing.",
+        "InputNodes": "IP+, IP-, VDD, GND, VREF",
+        "OutputNodes": "ISENSE",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "INA240A1",
+        "SubModuleName": "ISENSE_SHUNT_INA240"
+      }
+    },
+    {
+      "task_id": "pcbb:28",
+      "public": {
+        "Id": "28",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a bridge signal instrumentation amplifier using INA333 for strain gauge or load cell measurement. Include gain-setting resistor and VREF biasing.",
+        "InputNodes": "VINP, VINN, VREF, VDD, GND",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "INA333",
+        "SubModuleName": "SENSE_BRIDGE_INA333"
+      }
+    },
+    {
+      "task_id": "pcbb:29",
+      "public": {
+        "Id": "29",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a PT100 RTD digital temperature converter using MAX31865 with SPI output interface. Include reference resistor and filtering.",
+        "InputNodes": "RTDIN+, RTDIN-, VDD, GND, SCLK, MOSI, CS",
+        "OutputNodes": "MISO",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "MAX31865",
+        "SubModuleName": "SENSE_RTD_MAX31865"
+      }
+    },
+    {
+      "task_id": "pcbb:30",
+      "public": {
+        "Id": "30",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a K-type thermocouple analog amplifier using AD8495 with built-in cold junction compensation.",
+        "InputNodes": "TC+, TC-, VDD, GND",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "AD8495",
+        "SubModuleName": "SENSE_THERMOCOUPLE_AD8495"
+      }
+    },
+    {
+      "task_id": "pcbb:31",
+      "public": {
+        "Id": "31",
+        "Level": "Easy",
+        "Type": "DataConv",
+        "Task": "Design a 12-bit SPI ADC circuit using ADS7042 with input RC antialiasing filter and reference decoupling.",
+        "InputNodes": "AIN, VDD, GND, SCLK, CS",
+        "OutputNodes": "MISO",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "ADS7042",
+        "SubModuleName": "SPI_ADC_ADS7042"
+      }
+    },
+    {
+      "task_id": "pcbb:32",
+      "public": {
+        "Id": "32",
+        "Level": "Easy",
+        "Type": "DataConv",
+        "Task": "Design a 12-bit SPI DAC with output buffer using MCP4921 and OPA328. Include RC output filtering.",
+        "InputNodes": "VDD, GND, SCLK, MOSI, CS, VREF",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "MCP4921, OPA328",
+        "SubModuleName": "SPI_DAC_MCP4921_BUF"
+      }
+    },
+    {
+      "task_id": "pcbb:33",
+      "public": {
+        "Id": "33",
+        "Level": "Easy",
+        "Type": "DataConv",
+        "Task": "Design a precision 3.3V voltage reference using REF3033 with input and output decoupling filtering.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "VREF",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "REF3033",
+        "SubModuleName": "VREF_PRECISION_REF3033"
+      }
+    },
+    {
+      "task_id": "pcbb:34",
+      "public": {
+        "Id": "34",
+        "Level": "Medium",
+        "Type": "MCU",
+        "Task": "Design an STM32F103C8T6 minimum system with power supply decoupling, reset circuit, SWD debug interface, BOOT configuration, and CAN peripheral connections.",
+        "InputNodes": "VDD3V3, GND, NRST",
+        "OutputNodes": "TIM, CAN, SPI, GPIO",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "STM32F103C8T6",
+        "SubModuleName": "MCU_STM32_MIN_SYSTEM_PWR"
+      }
+    },
+    {
+      "task_id": "pcbb:35",
+      "public": {
+        "Id": "35",
+        "Level": "Medium",
+        "Type": "MCU",
+        "Task": "Design an STM32F103C8T6 minimum system with power supply decoupling, reset circuit, SWD debug interface, crystal oscillator, and UART connections.",
+        "InputNodes": "VDD3V3, GND",
+        "OutputNodes": "SPI, UART, GPIO",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "STM32F103C8T6",
+        "SubModuleName": "MCU_STM32_MIN_SYSTEM"
+      }
+    },
+    {
+      "task_id": "pcbb:36",
+      "public": {
+        "Id": "36",
+        "Level": "Medium",
+        "Type": "MCU",
+        "Task": "Design a crystal oscillator network (8MHz Pierce oscillator) with load capacitors and series damping resistor for MCU clock input.",
+        "InputNodes": "XIN, XOUT, GND",
+        "OutputNodes": "XIN, XOUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "Crystal, C",
+        "SubModuleName": "MCU_CRYSTAL_NETWORK"
+      }
+    },
+    {
+      "task_id": "pcbb:37",
+      "public": {
+        "Id": "37",
+        "Level": "Easy",
+        "Type": "Comm",
+        "Task": "Design a non-isolated CAN bus transceiver circuit using SN65HVD230. Include a 120 ohm termination resistor between CANH and CANL, and a 100nF decoupling capacitor on VCC. The RS pin should be connected to GND for high-speed mode. Connect TXD and RXD to the MCU side.",
+        "InputNodes": "TXD, RXD",
+        "OutputNodes": "CANH, CANL",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "SN65HVD230",
+        "SubModuleName": "CAN_TRANSCEIVER"
+      }
+    },
+    {
+      "task_id": "pcbb:38",
+      "public": {
+        "Id": "38",
+        "Level": "Medium",
+        "Type": "Comm",
+        "Task": "Design an RS485 half-duplex transceiver circuit using SP3485. Include termination resistor, bus biasing resistors, and ESD protection.",
+        "InputNodes": "VDD3V3, GND, TXD, RXD, DE_RE",
+        "OutputNodes": "A, B",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "SP3485",
+        "SubModuleName": "RS485_HALF_DUPLEX"
+      }
+    },
+    {
+      "task_id": "pcbb:39",
+      "public": {
+        "Id": "39",
+        "Level": "Medium",
+        "Type": "Comm",
+        "Task": "Design a USB to UART bridge circuit using CP2102N with USB ESD protection using TPD4E05U06. Include decoupling and crystal.",
+        "InputNodes": "VBUS, D+, D-, GND",
+        "OutputNodes": "TXD, RXD",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "CP2102N, TPD4E05U06",
+        "SubModuleName": "USB_UART_BRIDGE"
+      }
+    },
+    {
+      "task_id": "pcbb:40",
+      "public": {
+        "Id": "40",
+        "Level": "Medium",
+        "Type": "Isolation",
+        "Task": "Design a 4-channel SPI digital isolator using ISO7741 with 3 forward channels and 1 reverse channel. Include decoupling on both sides.",
+        "InputNodes": "VDD1, GND1, VDD2, GND2, MOSI_IN, SCLK_IN, CS_IN, MISO_IN",
+        "OutputNodes": "MOSI_ISO, SCLK_ISO, CS_ISO, MISO_ISO",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "ISO7741",
+        "SubModuleName": "ISO_SPI_4CH"
+      }
+    },
+    {
+      "task_id": "pcbb:41",
+      "public": {
+        "Id": "41",
+        "Level": "Medium",
+        "Type": "Isolation",
+        "Task": "Design a bidirectional I2C digital isolator using ADUM1250. Include decoupling and pull-up resistors on both sides.",
+        "InputNodes": "VDD1, GND1, VDD2, GND2, SDA1, SCL1",
+        "OutputNodes": "SDA2, SCL2",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "ADUM1250",
+        "SubModuleName": "ISO_I2C_BIDIR"
+      }
+    },
+    {
+      "task_id": "pcbb:42",
+      "public": {
+        "Id": "42",
+        "Level": "Medium",
+        "Type": "Storage",
+        "Task": "Design a SPI NOR Flash circuit using W25Q64JV. Include decoupling, CS pull-up, and HOLD/WP pin handling.",
+        "InputNodes": "VDD, GND, SCLK, MOSI, CS",
+        "OutputNodes": "MISO",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "W25Q64JV",
+        "SubModuleName": "SPI_FLASH_W25Q64"
+      }
+    },
+    {
+      "task_id": "pcbb:43",
+      "public": {
+        "Id": "43",
+        "Level": "Medium",
+        "Type": "Storage",
+        "Task": "Design an I2C EEPROM circuit using AT24C256. Include address configuration, write protect, and I2C pull-up resistors.",
+        "InputNodes": "VDD, GND, SDA, SCL, WP",
+        "OutputNodes": "SDA, SCL",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "AT24C256",
+        "SubModuleName": "I2C_EEPROM_AT24C256"
+      }
+    },
+    {
+      "task_id": "pcbb:44",
+      "public": {
+        "Id": "44",
+        "Level": "Medium",
+        "Type": "PowerMgmt",
+        "Task": "Design an I2C power monitor circuit using INA226 with high-side shunt resistor and bus voltage filtering.",
+        "InputNodes": "VDD, GND, VBUS+, VBUS-, SDA, SCL",
+        "OutputNodes": "ALERT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "INA226",
+        "SubModuleName": "PWR_MONITOR_INA226"
+      }
+    },
+    {
+      "task_id": "pcbb:45",
+      "public": {
+        "Id": "45",
+        "Level": "Medium",
+        "Type": "PowerMgmt",
+        "Task": "Design a power tree with Buck regulator (TPS54302) for 3.3V digital rail followed by LDO (TLV1117-33) for 3.3V low-noise analog rail from 12V input.",
+        "InputNodes": "VIN12, GND",
+        "OutputNodes": "V3P3_DIG, V3P3_ANA",
+        "InputVoltage": "12",
+        "OutputVoltage": "3.3",
+        "Components": "TPS54302, TLV1117-33",
+        "SubModuleName": "PWR_TREE_12V_3V3D_3V3A"
+      }
+    },
+    {
+      "task_id": "pcbb:46",
+      "public": {
+        "Id": "46",
+        "Level": "Medium",
+        "Type": "Comm",
+        "Task": "Design a fully isolated CAN interface using ISO7741 digital isolator, SN65HVD230 CAN transceiver, and NXE1S0303MC isolated DC-DC power supply.",
+        "InputNodes": "VDD, GND, TXD, RXD",
+        "OutputNodes": "CANH, CANL",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "ISO7741, SN65HVD230, NXE1S0303MC",
+        "SubModuleName": "CAN_ISOLATED_FULL"
+      }
+    },
+    {
+      "task_id": "pcbb:47",
+      "public": {
+        "Id": "47",
+        "Level": "Medium",
+        "Type": "BMS",
+        "Task": "Design a 5-series battery cell AFE using BQ76920 with RC cell sampling network, cell balancing resistors, I2C interface, and NTC temperature sensing.",
+        "InputNodes": "CELL0, CELL1, CELL2, CELL3, CELL4, CELL5, PACK+, PACK-, SDA, SCL",
+        "OutputNodes": "ALERT, CHG, DSG",
+        "InputVoltage": "20",
+        "OutputVoltage": "3.3",
+        "Components": "BQ76920",
+        "SubModuleName": "BMS_AFE_5S_BQ76920"
+      }
+    },
+    {
+      "task_id": "pcbb:49",
+      "public": {
+        "Id": "49",
+        "Level": "Hard",
+        "Type": "BMS-System",
+        "Task": "Design a complete 5S BMS system with BQ76920 AFE, BQ76200 high-side charge/discharge FET driver, and SN65HVD230 CAN bus communication interface.",
+        "InputNodes": "CELL0, CELL1, CELL2, CELL3, CELL4, CELL5, PACK+, PACK-, CAN_TXD, CAN_RXD",
+        "OutputNodes": "CANH, CANL, CHG, DSG",
+        "InputVoltage": "20",
+        "OutputVoltage": "3.3",
+        "Components": "BQ76920, BQ76200, SN65HVD230",
+        "SubModuleName": "BMS_5S_FULL_SYSTEM"
+      }
+    },
+    {
+      "task_id": "pcbb:50",
+      "public": {
+        "Id": "50",
+        "Level": "Hard",
+        "Type": "Motor-System",
+        "Task": "Design a complete BLDC FOC controller with STM32F103C8T6 MCU, three isolated gate drivers (UCC5390E), six SiC MOSFETs (IMZA65R015M2H) forming three half-bridges, and two current sense amplifiers (INA240A1).",
+        "InputNodes": "VIN, PWM, GND",
+        "OutputNodes": "VSW_A, VSW_B, VSW_C",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "STM32F103C8T6, UCC5390E, IMZA65R015M2H, INA240A1",
+        "SubModuleName": "BLDC_FOC_CONTROLLER"
+      }
+    },
+    {
+      "task_id": "pcbb:51",
+      "public": {
+        "Id": "51",
+        "Level": "Hard",
+        "Type": "DAQ-System",
+        "Task": "Design a 4-channel isolated data acquisition system with four ADS7042 ADCs, ISO7741 SPI isolator, NXE1S0303MC isolated DC-DC power, and REF3033 precision reference.",
+        "InputNodes": "AIN1, AIN2, AIN3, AIN4, VDD, GND, SCLK, MOSI, CS",
+        "OutputNodes": "MISO",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "ADS7042, ISO7741, NXE1S0303MC, REF3033",
+        "SubModuleName": "ISOLATED_DAQ_4CH"
+      }
+    },
+    {
+      "task_id": "pcbb:52",
+      "public": {
+        "Id": "52",
+        "Level": "Hard",
+        "Type": "IoT-System",
+        "Task": "Design an IoT sensor node with STM32F103C8T6 MCU, SN65HVD230 CAN transceiver, TPS54302 Buck regulator, and TLV1117-33 LDO for power management.",
+        "InputNodes": "VIN12, GND",
+        "OutputNodes": "CANH, CANL, TEMP_ADC",
+        "InputVoltage": "12",
+        "OutputVoltage": "3.3",
+        "Components": "STM32F103C8T6, SN65HVD230, TPS54302, TLV1117-33",
+        "SubModuleName": "IOT_SENSOR_NODE"
+      }
+    },
+    {
+      "task_id": "pcbb:54",
+      "public": {
+        "Id": "54",
+        "Level": "Hard",
+        "Type": "Charger-System",
+        "Task": "Design a Li-ion battery charger system with BQ25895 charge controller, INA226 power monitor, and TPD4E05U06 USB ESD protection.",
+        "InputNodes": "VBUS, D+, D-, GND",
+        "OutputNodes": "BAT, SYS",
+        "InputVoltage": "5",
+        "OutputVoltage": "4.2",
+        "Components": "BQ25895, INA226, TPD4E05U06",
+        "SubModuleName": "LI_ION_CHARGER_FULL"
+      }
+    },
+    {
+      "task_id": "pcbb:55",
+      "public": {
+        "Id": "55",
+        "Level": "Hard",
+        "Type": "Converter-System",
+        "Task": "Design a DAB converter with MCU control using the P20 DAB base topology plus STM32F103C8T6 MCU, SN65HVD230 CAN transceiver, and INA240A1 current sense amplifier.",
+        "InputNodes": "VIN, PWM, GND, CAN_TXD, CAN_RXD",
+        "OutputNodes": "VOUT, CANH, CANL",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "STM32F103C8T6, SN65HVD230, INA240A1, IMZA65R015M2H",
+        "SubModuleName": "DAB_WITH_CONTROL"
+      }
+    },
+    {
+      "task_id": "pcbb:56",
+      "public": {
+        "Id": "56",
+        "Level": "Hard",
+        "Type": "Comm",
+        "Task": "Design a SPI Ethernet controller circuit using W5500. Include RJ45 magnetic interface connections, decoupling, and ESD protection.",
+        "InputNodes": "VDD, GND, SCLK, MOSI, CS, MISO",
+        "OutputNodes": "TXP, TXN, RXP, RXN",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "W5500",
+        "SubModuleName": "ETHERNET_SPI_W5500"
+      }
+    },
+    {
+      "task_id": "pcbb:57",
+      "public": {
+        "Id": "57",
+        "Level": "Medium",
+        "Type": "Motor-System",
+        "Task": "Design a stepper motor driver system using DRV8825 with TPS54302 for motor power supply. Include current limiting configuration and MCU control interface.",
+        "InputNodes": "VDD, GND, STEP, DIR, VMOT",
+        "OutputNodes": "A1, A2, B1, B2",
+        "InputVoltage": "12",
+        "OutputVoltage": "12",
+        "Components": "DRV8825, TPS54302",
+        "SubModuleName": "STEPPER_DRIVER_FULL"
+      }
+    },
+    {
+      "task_id": "pcbb:58",
+      "public": {
+        "Id": "58",
+        "Level": "Medium",
+        "Type": "PowerMgmt",
+        "Task": "Design a voltage supervisor and watchdog reset circuit using TPS3808 with adjustable threshold and delay.",
+        "InputNodes": "VDD, GND, SENSE",
+        "OutputNodes": "RESET",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "TPS3808",
+        "SubModuleName": "VOLTAGE_SUPERVISOR"
+      }
+    },
+    {
+      "task_id": "pcbb:59",
+      "public": {
+        "Id": "59",
+        "Level": "Medium",
+        "Type": "Memory",
+        "Task": "Design an SDRAM interface circuit using W9825G6KH with 16-bit data bus, address bus, control signals, and power supply decoupling.",
+        "InputNodes": "VDD, GND, CLK, CKE, CS, RAS, CAS, WE, DQM, ADDR, DATA",
+        "OutputNodes": "DATA",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "W9825G6KH",
+        "SubModuleName": "SDRAM_INTERFACE_W9825G6"
+      }
+    },
+    {
+      "task_id": "pcbb:60",
+      "public": {
+        "Id": "60",
+        "Level": "Medium",
+        "Type": "HighSpeed",
+        "Task": "Design a PCIe x1 endpoint connector interface with differential TX/RX pairs, 100MHz reference clock, PERST# reset, and power rail connections with ESD protection.",
+        "InputNodes": "REFCLK+, REFCLK-, PERST, 3V3, 12V, GND",
+        "OutputNodes": "PETp0, PETn0, PERp0, PERn0",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "Connector",
+        "SubModuleName": "PCIE_X1_ENDPOINT"
+      }
+    },
+    {
+      "task_id": "pcbb:61",
+      "public": {
+        "Id": "61",
+        "Level": "Medium",
+        "Type": "PowerMgmt",
+        "Task": "Design a P-MOSFET reverse polarity protection circuit with gate voltage divider, TVS protection, and indicator LED.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "VOUT",
+        "InputVoltage": "12",
+        "OutputVoltage": "12",
+        "Components": "PMOS, R, C",
+        "SubModuleName": "REVERSE_POLARITY_PMOS"
+      }
+    },
+    {
+      "task_id": "pcbb:62",
+      "public": {
+        "Id": "62",
+        "Level": "Hard",
+        "Type": "DigitalPower",
+        "Task": "Design a complete MCU digital synchronous buck system with STM32F103C8T6 MCU, two UCC5390E isolated gate drivers, two IMZA65R015M2H SiC MOSFETs, INA240A1 current sense, and SN65HVD230 CAN transceiver.",
+        "InputNodes": "VIN, PWM, GND, CAN_TXD, CAN_RXD",
+        "OutputNodes": "VOUT, CANH, CANL",
+        "InputVoltage": "200",
+        "OutputVoltage": "100",
+        "Components": "STM32F103C8T6, UCC5390E, IMZA65R015M2H, INA240A1, SN65HVD230",
+        "SubModuleName": "MCU_SYNC_BUCK_SYSTEM"
+      }
+    },
+    {
+      "task_id": "pcbb:64",
+      "public": {
+        "Id": "64",
+        "Level": "Hard",
+        "Type": "DigitalMotor",
+        "Task": "Design a complete MCU 3-phase inverter system with STM32F103C8T6 MCU, six UCC5390E isolated gate drivers, six IMZA65R015M2H SiC MOSFETs, three INA240A1 current sense amplifiers, three MGJ2D121505SC isolated gate supplies, SN65HVD230 CAN transceiver, and TPS54302 auxiliary supply.",
+        "InputNodes": "VIN, PWM, GND, CAN_TXD, CAN_RXD",
+        "OutputNodes": "VSW_A, VSW_B, VSW_C, CANH, CANL",
+        "InputVoltage": "400",
+        "OutputVoltage": "400",
+        "Components": "STM32F103C8T6, UCC5390E, IMZA65R015M2H, INA240A1, MGJ2D121505SC, SN65HVD230, TPS54302",
+        "SubModuleName": "MCU_3PH_INVERTER_FULL"
+      }
+    },
+    {
+      "task_id": "pcbb:65",
+      "public": {
+        "Id": "65",
+        "Level": "Hard",
+        "Type": "Memory-System",
+        "Task": "Design an MCU SDRAM system with STM32F103C8T6 MCU, W9825G6KH SDRAM, and TLV1117-33 LDO for power supply with bus termination resistors.",
+        "InputNodes": "VDD5, GND",
+        "OutputNodes": "GPIO, ADDR, DATA",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "STM32F103C8T6, W9825G6KH, TLV1117-33",
+        "SubModuleName": "MCU_SDRAM_SYSTEM"
+      }
+    }
+  ]
+}

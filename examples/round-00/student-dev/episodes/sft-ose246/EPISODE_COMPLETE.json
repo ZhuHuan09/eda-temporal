@@ -1,0 +1,20 @@
+{
+  "job": {
+    "job_id": "sft-ose246",
+    "task_id": 246,
+    "arm": "sft",
+    "repeat": 0,
+    "level": "Easy",
+    "budget": {
+      "per_call": 32768,
+      "per_episode": 49152
+    }
+  },
+  "state": "budget_exhausted",
+  "calls": 3,
+  "input_tokens": 7464,
+  "output_tokens": 5267,
+  "function_gate_evaluated": false,
+  "sft_eligible": false,
+  "completed_at": "2026-11-19T01:47:03.659442+00:00"
+}

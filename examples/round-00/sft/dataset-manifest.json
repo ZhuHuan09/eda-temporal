@@ -1,0 +1,29 @@
+{
+  "dataset_sha256": "045f7c6c48359e5d6714c85403705d45c0355fa242267379745485e68035239a",
+  "model_fingerprints": {
+    "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+    "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5",
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+  },
+  "unique_examples": 54,
+  "distinct_tasks": 54,
+  "eligible_tasks": 62,
+  "teacher_eligible": 263,
+  "teacher_summary_sha256": "abdb4888e9306916529739850c630ba5e98d7a81e7faaf022337bccab3d9515f",
+  "seed": 20261107,
+  "epochs": 4,
+  "max_exposure_observed": 1,
+  "unique_labeled_tokens": 67630,
+  "supervised_token_budget": 65536,
+  "partial_boundary_rows": 2,
+  "processed_tokens": 1004558,
+  "rejected": {
+    "duplicate_code": 1
+  },
+  "optimizer_steps": 27,
+  "training_rows": 54,
+  "split": "PCBBench fit",
+  "scheduling": "coverage first; deterministic order; two nonempty rank targets per step; mask surplus at budget boundary"
+}

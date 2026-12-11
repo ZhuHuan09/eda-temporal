@@ -1,0 +1,81 @@
+{
+  "source_commit": "a4bf0b6925479c9ebe3b6e334315e7fc5dc38809",
+  "source_file": "upstream/benchmarks/pcbbench/benchmark.tsv",
+  "source_sha256": "a7cc678c7d2a4b9a49a4eae85eaa3c8f50d26195872cdaf3566e52f79d8844d4",
+  "role": "verifier_acceptance_only_not_frozen_train_test_split",
+  "original_task_count": 6,
+  "rows": [
+    {
+      "Id": "1",
+      "Level": "Easy",
+      "Type": "Sensing",
+      "Task": "Design a resistor divider to scale a high-voltage input to a low-voltage sense node for single-end ADC measurement, you don't need to provide other functions.",
+      "InputNodes": "VIN",
+      "OutputNodes": "VSENSE",
+      "InputVoltage": "60",
+      "OutputVoltage": "3.3",
+      "Components": "R",
+      "SubModuleName": "VDIV_BUS_SENSE"
+    },
+    {
+      "Id": "3",
+      "Level": "Easy",
+      "Type": "Sensing",
+      "Task": "Design a differential-to-single-ended amplifier using one op-amp with a VREF offset. Assume VREF=1.65 V and differential input VINP-VINN = +/-2.0 V. Use a standard differential amplifier with matched pairs R1=R3 and R2=R4, and choose the gain so that VOUT stays within 0 to 3.0 V.",
+      "InputNodes": "VINP, VINN, VREF",
+      "OutputNodes": "VOUT",
+      "InputVoltage": "2",
+      "OutputVoltage": "3",
+      "Components": "OPA328",
+      "SubModuleName": "DIFF2SE_VREF"
+    },
+    {
+      "Id": "5",
+      "Level": "Easy",
+      "Type": "AuxPower",
+      "Task": "Design an LDO-based supply that converts a DC input into a regulated low-voltage rail.",
+      "InputNodes": "VIN",
+      "OutputNodes": "VOUT",
+      "InputVoltage": "12",
+      "OutputVoltage": "3.3",
+      "Components": "TLV1117-33",
+      "SubModuleName": "LDO_AUX_LOGIC"
+    },
+    {
+      "Id": "14",
+      "Level": "Medium",
+      "Type": "Driver",
+      "Task": "Design a bootstrap high-side/low-side half-bridge gate driver that generates HO/LO outputs from logic PWM inputs, noted that the bootstrap freewheeling diode is integrated in the driver, do not add bootstrap diode again, do not include power MOSFET,please include gate resistor",
+      "InputNodes": "PWM_H, PWM_L, VCC",
+      "OutputNodes": "HO, LO, VB, VS",
+      "InputVoltage": "12",
+      "OutputVoltage": "12",
+      "Components": "UCC27211",
+      "SubModuleName": "DRV_BOOTSTRAP_HB"
+    },
+    {
+      "Id": "37",
+      "Level": "Easy",
+      "Type": "Comm",
+      "Task": "Design a non-isolated CAN bus transceiver circuit using SN65HVD230. Include a 120 ohm termination resistor between CANH and CANL, and a 100nF decoupling capacitor on VCC. The RS pin should be connected to GND for high-speed mode. Connect TXD and RXD to the MCU side.",
+      "InputNodes": "TXD, RXD",
+      "OutputNodes": "CANH, CANL",
+      "InputVoltage": "3.3",
+      "OutputVoltage": "3.3",
+      "Components": "SN65HVD230",
+      "SubModuleName": "CAN_TRANSCEIVER"
+    },
+    {
+      "Id": "42",
+      "Level": "Medium",
+      "Type": "Storage",
+      "Task": "Design a SPI NOR Flash circuit using W25Q64JV. Include decoupling, CS pull-up, and HOLD/WP pin handling.",
+      "InputNodes": "VDD, GND, SCLK, MOSI, CS",
+      "OutputNodes": "MISO",
+      "InputVoltage": "3.3",
+      "OutputVoltage": "3.3",
+      "Components": "W25Q64JV",
+      "SubModuleName": "SPI_FLASH_W25Q64"
+    }
+  ]
+}

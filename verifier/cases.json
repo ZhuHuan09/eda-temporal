@@ -1,0 +1,386 @@
+[
+  {
+    "task_id": 1,
+    "name": "positive",
+    "file": "fixtures/p1-positive.py",
+    "expected_gate": true,
+    "reason": "declared canonical supported solution",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 1,
+    "name": "equivalent",
+    "file": "fixtures/p1-equivalent.py",
+    "expected_gate": true,
+    "reason": "reference renaming, component order and passive-pin reversal",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 1,
+    "name": "empty",
+    "file": "fixtures/p1-empty.py",
+    "expected_gate": false,
+    "reason": "empty schematic",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 1,
+    "name": "missing-component",
+    "file": "fixtures/p1-missing-component.py",
+    "expected_gate": false,
+    "reason": "remove required passive branch",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 1,
+    "name": "wrong-port",
+    "file": "fixtures/p1-wrong-port.py",
+    "expected_gate": false,
+    "reason": "required interface disconnected",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 1,
+    "name": "power-short",
+    "file": "fixtures/p1-power-short.py",
+    "expected_gate": false,
+    "reason": "power input shorted to ground",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 1,
+    "name": "task-specific",
+    "file": "fixtures/p1-task-specific.py",
+    "expected_gate": false,
+    "reason": "wrong ratio/gain/capacitance/bootstrap/termination/HOLD",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 1,
+    "name": "unrelated",
+    "file": "fixtures/p1-unrelated.py",
+    "expected_gate": false,
+    "reason": "valid different task circuit",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "positive",
+    "file": "fixtures/p3-positive.py",
+    "expected_gate": true,
+    "reason": "declared canonical supported solution",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "equivalent",
+    "file": "fixtures/p3-equivalent.py",
+    "expected_gate": true,
+    "reason": "reference renaming, component order and passive-pin reversal",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "empty",
+    "file": "fixtures/p3-empty.py",
+    "expected_gate": false,
+    "reason": "empty schematic",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "missing-component",
+    "file": "fixtures/p3-missing-component.py",
+    "expected_gate": false,
+    "reason": "remove required passive branch",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "wrong-port",
+    "file": "fixtures/p3-wrong-port.py",
+    "expected_gate": false,
+    "reason": "required interface disconnected",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "power-short",
+    "file": "fixtures/p3-power-short.py",
+    "expected_gate": false,
+    "reason": "power input shorted to ground",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "task-specific",
+    "file": "fixtures/p3-task-specific.py",
+    "expected_gate": false,
+    "reason": "wrong ratio/gain/capacitance/bootstrap/termination/HOLD",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 3,
+    "name": "unrelated",
+    "file": "fixtures/p3-unrelated.py",
+    "expected_gate": false,
+    "reason": "valid different task circuit",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "positive",
+    "file": "fixtures/p5-positive.py",
+    "expected_gate": true,
+    "reason": "declared canonical supported solution",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "equivalent",
+    "file": "fixtures/p5-equivalent.py",
+    "expected_gate": true,
+    "reason": "reference renaming, component order and passive-pin reversal",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "empty",
+    "file": "fixtures/p5-empty.py",
+    "expected_gate": false,
+    "reason": "empty schematic",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "missing-component",
+    "file": "fixtures/p5-missing-component.py",
+    "expected_gate": false,
+    "reason": "remove required passive branch",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "wrong-port",
+    "file": "fixtures/p5-wrong-port.py",
+    "expected_gate": false,
+    "reason": "required interface disconnected",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "power-short",
+    "file": "fixtures/p5-power-short.py",
+    "expected_gate": false,
+    "reason": "power input shorted to ground",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "task-specific",
+    "file": "fixtures/p5-task-specific.py",
+    "expected_gate": false,
+    "reason": "wrong ratio/gain/capacitance/bootstrap/termination/HOLD",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 5,
+    "name": "unrelated",
+    "file": "fixtures/p5-unrelated.py",
+    "expected_gate": false,
+    "reason": "valid different task circuit",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "positive",
+    "file": "fixtures/p14-positive.py",
+    "expected_gate": true,
+    "reason": "declared canonical supported solution",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "equivalent",
+    "file": "fixtures/p14-equivalent.py",
+    "expected_gate": true,
+    "reason": "reference renaming, component order and passive-pin reversal",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "empty",
+    "file": "fixtures/p14-empty.py",
+    "expected_gate": false,
+    "reason": "empty schematic",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "missing-component",
+    "file": "fixtures/p14-missing-component.py",
+    "expected_gate": false,
+    "reason": "remove required passive branch",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "wrong-port",
+    "file": "fixtures/p14-wrong-port.py",
+    "expected_gate": false,
+    "reason": "required interface disconnected",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "power-short",
+    "file": "fixtures/p14-power-short.py",
+    "expected_gate": false,
+    "reason": "power input shorted to ground",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "task-specific",
+    "file": "fixtures/p14-task-specific.py",
+    "expected_gate": false,
+    "reason": "wrong ratio/gain/capacitance/bootstrap/termination/HOLD",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 14,
+    "name": "unrelated",
+    "file": "fixtures/p14-unrelated.py",
+    "expected_gate": false,
+    "reason": "valid different task circuit",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "positive",
+    "file": "fixtures/p37-positive.py",
+    "expected_gate": true,
+    "reason": "declared canonical supported solution",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "equivalent",
+    "file": "fixtures/p37-equivalent.py",
+    "expected_gate": true,
+    "reason": "reference renaming, component order and passive-pin reversal",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "empty",
+    "file": "fixtures/p37-empty.py",
+    "expected_gate": false,
+    "reason": "empty schematic",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "missing-component",
+    "file": "fixtures/p37-missing-component.py",
+    "expected_gate": false,
+    "reason": "remove required passive branch",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "wrong-port",
+    "file": "fixtures/p37-wrong-port.py",
+    "expected_gate": false,
+    "reason": "required interface disconnected",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "power-short",
+    "file": "fixtures/p37-power-short.py",
+    "expected_gate": false,
+    "reason": "power input shorted to ground",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "task-specific",
+    "file": "fixtures/p37-task-specific.py",
+    "expected_gate": false,
+    "reason": "wrong ratio/gain/capacitance/bootstrap/termination/HOLD",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 37,
+    "name": "unrelated",
+    "file": "fixtures/p37-unrelated.py",
+    "expected_gate": false,
+    "reason": "valid different task circuit",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "positive",
+    "file": "fixtures/p42-positive.py",
+    "expected_gate": true,
+    "reason": "declared canonical supported solution",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "equivalent",
+    "file": "fixtures/p42-equivalent.py",
+    "expected_gate": true,
+    "reason": "reference renaming, component order and passive-pin reversal",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "empty",
+    "file": "fixtures/p42-empty.py",
+    "expected_gate": false,
+    "reason": "empty schematic",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "missing-component",
+    "file": "fixtures/p42-missing-component.py",
+    "expected_gate": false,
+    "reason": "remove required passive branch",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "wrong-port",
+    "file": "fixtures/p42-wrong-port.py",
+    "expected_gate": false,
+    "reason": "required interface disconnected",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "power-short",
+    "file": "fixtures/p42-power-short.py",
+    "expected_gate": false,
+    "reason": "power input shorted to ground",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "task-specific",
+    "file": "fixtures/p42-task-specific.py",
+    "expected_gate": false,
+    "reason": "wrong ratio/gain/capacitance/bootstrap/termination/HOLD",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  },
+  {
+    "task_id": 42,
+    "name": "unrelated",
+    "file": "fixtures/p42-unrelated.py",
+    "expected_gate": false,
+    "reason": "valid different task circuit",
+    "source": "handwritten_verifier_fixture_not_training_data"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "job": {
+    "job_id": "sft-ose120",
+    "task_id": 120,
+    "arm": "sft",
+    "repeat": 0,
+    "level": "Medium",
+    "budget": {
+      "per_call": 32768,
+      "per_episode": 49152
+    }
+  },
+  "state": "official_pass_pending_curation",
+  "calls": 3,
+  "input_tokens": 9539,
+  "output_tokens": 4509,
+  "function_gate_evaluated": false,
+  "sft_eligible": false,
+  "completed_at": "2026-11-19T01:28:37.759179+00:00"
+}

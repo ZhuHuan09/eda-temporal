@@ -1,0 +1,725 @@
+{
+  "data_role": "search_development",
+  "tasks": [
+    {
+      "task_id": "ose:102",
+      "public": {
+        "Id": "102",
+        "Level": "Easy",
+        "Type": "IoT",
+        "Task": "Design an ESP32-based window monitoring system using 1x ESP32-DevKitC, 3x LED indicators, and 3x SW_Reed magnetic reed switches. Each reed switch detects window open/closed state and connects to a separate GPIO on the ESP32-DevKitC. Each LED provides visual status indication for its corresponding window sensor. Connect reed switches with pull-up or pull-down resistors internal to the ESP32, and wire LEDs with appropriate current-limiting from ESP32 GPIO outputs.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "LED1, LED2, LED3",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "1x ESP32-DevKitC, 3x LED, 3x SW_Reed",
+        "SubModuleName": "WINDOW_MONITOR"
+      },
+      "family": "IoT"
+    },
+    {
+      "task_id": "ose:106",
+      "public": {
+        "Id": "106",
+        "Level": "Easy",
+        "Type": "Audio",
+        "Task": "Design a dual-microphone audio capture shield using 1x ESP32-S3-DevKitC, 1x WeMos_D1_mini, and 2x MAX9814 electret microphone amplifier modules. Each MAX9814 provides automatic gain control for its microphone input and outputs an amplified analog audio signal. Connect the analog outputs of both MAX9814 modules to ADC-capable GPIO pins on the ESP32-S3-DevKitC. The WeMos_D1_mini serves as a secondary controller for wireless data relay.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "AUDIO_L, AUDIO_R",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "1x ESP32-S3-DevKitC, 1x WeMos_D1_mini, 2x MAX9814",
+        "SubModuleName": "DUAL_MIC_CAPTURE"
+      },
+      "family": "Audio"
+    },
+    {
+      "task_id": "ose:110",
+      "public": {
+        "Id": "110",
+        "Level": "Hard",
+        "Type": "IoT",
+        "Task": "Design a smart waste bin keypad and LED indicator module using 1x XIAO-RP2040-DIP microcontroller, 9x SW_Push push buttons, 9x D signal diodes, and 3x SK6812MINI addressable RGB LEDs. The 9 push buttons form a 3x3 keypad matrix with diodes for anti-ghosting, connected to the RP2040 GPIO pins. The 3 SK6812MINI LEDs are daisy-chained on a single data line from the RP2040 for status indication. Power the system from +5V and provide GND reference.",
+        "InputNodes": "+5V, GND",
+        "OutputNodes": "LED_DATA",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "1x XIAO-RP2040-DIP, 9x SW_Push, 9x D, 3x SK6812MINI",
+        "SubModuleName": "SMART_BIN_KEYPAD"
+      },
+      "family": "IoT"
+    },
+    {
+      "task_id": "ose:111",
+      "public": {
+        "Id": "111",
+        "Level": "Hard",
+        "Type": "Interface",
+        "Task": "Design a DS3231 real-time clock module with I2C interface using 1x DS3231-keyboard RTC chip and 1x C_Small-device decoupling capacitor. The DS3231 provides accurate timekeeping via I2C (SCL, SDA) and a square wave output (SQW) for interrupt timing. Connect the decoupling capacitor on the +5V power supply pin. Expose SCL, SDA, and SQW as interface signals for connection to an external microcontroller.",
+        "InputNodes": "+5V, GND",
+        "OutputNodes": "SCL, SDA, SQW",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "1x DS3231-keyboard, 1x C_Small-device",
+        "SubModuleName": "RTC_DS3231"
+      },
+      "family": "Interface"
+    },
+    {
+      "task_id": "ose:120",
+      "public": {
+        "Id": "120",
+        "Level": "Easy",
+        "Type": "MotorControl",
+        "Task": "Design a brushless motor driver interface board using 1x Igus_dryve_D1 motor controller, 1x Brushless_Motor_with_Hall_Sensors BLDC motor, 1x Single_ended_encoder_with_index incremental encoder, 1x SW_Push enable button, and 1x R resistor. The dryve D1 controller drives the brushless motor using Hall sensor feedback (Hall1, Hall2, Hall3) and encoder feedback (A, B, Index) for closed-loop position/velocity control. The push button provides a hardware enable/limit input, and the resistor serves as a pull-up. Power the motor from 24V and logic from 5V.",
+        "InputNodes": "24V, 5V, GND",
+        "OutputNodes": "Enable, Limit",
+        "InputVoltage": "24",
+        "OutputVoltage": "5",
+        "Components": "1x Igus_dryve_D1, 1x Brushless_Motor_with_Hall_Sensors, 1x Single_ended_encoder_with_index, 1x SW_Push, 1x R",
+        "SubModuleName": "BLDC_DRYVE_IF"
+      },
+      "family": "MotorControl"
+    },
+    {
+      "task_id": "ose:128",
+      "public": {
+        "Id": "128",
+        "Level": "Hard",
+        "Type": "IoT",
+        "Task": "Design an Arduino-based multi-sensor environmental data logger. Use 1x Arduino_UNO_R3 as the main controller, 2x BMP280 barometric pressure/temperature sensors on I2C, 1x DHT11 and 1x DHT22 humidity/temperature sensors on GPIO, 1x DS1307+ real-time clock for timestamping, 1x SPI_SD_Card_Reader for data storage, 1x RC1602A 16x2 LCD character display for real-time readout, and 1x I2C level shifter/interface module. The system reads multiple environmental sensors, timestamps data via the RTC, logs to the SD card over SPI, and displays readings on the LCD.",
+        "InputNodes": "5V",
+        "OutputNodes": "SD_CS, LCD_RS",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "2x BMP280, 1x Arduino_UNO_R3, 1x DHT11, 1x DHT22, 1x DS1307+, 1x SPI_SD_Card_Reader, 1x RC1602A, 1x I2C",
+        "SubModuleName": "ENV_DATA_LOGGER"
+      },
+      "family": "IoT"
+    },
+    {
+      "task_id": "ose:130",
+      "public": {
+        "Id": "130",
+        "Level": "Hard",
+        "Type": "MCU",
+        "Task": "Design a mechanical keyboard PCB with OLED display and rotary encoder for a custom controller (meltybrain robot). Use 1x ProMicro as the main controller, 42x SW_PUSH-MX_W_LED Cherry MX-compatible key switches with integrated LEDs, 22x D_Small diodes for key matrix anti-ghosting, 21x Device_Jumper_NO_Small for LED configuration jumpers, 9x MountingHole for PCB mounting, 4x Jumper_2_Open for option selection, 2x Conn_01x05 for row/column matrix connections, 2x Battery_Cell for portable power, 1x SSD1306 OLED display, 1x RotaryEncoder_Switch for volume/menu control with ENCA/ENCB signals, 1x SW_Push for reset, 1x Buzzer for audio feedback, 1x SW_DPDT_x2 power switch, and 1x MJ-4PP-9 TRRS jack for split keyboard audio/data connection. The board runs from +BATT with LED and AUDIO signal nets.",
+        "InputNodes": "+BATT",
+        "OutputNodes": "LED, AUDIO, ENCA, ENCB",
+        "InputVoltage": "3.7",
+        "OutputVoltage": "3.3",
+        "Components": "42x SW_PUSH-MX_W_LED, 22x D_Small, 21x Device_Jumper_NO_Small, 9x MountingHole, 4x Jumper_2_Open, 2x Conn_01x05, 2x Battery_Cell, 1x ProMicro, 1x SSD1306, 1x RotaryEncoder_Switch, 1x SW_Push, 1x Buzzer, 1x SW_DPDT_x2, 1x MJ-4PP-9 TRRS",
+        "SubModuleName": "MECH_KBD_CTRL"
+      },
+      "family": "MCU"
+    },
+    {
+      "task_id": "ose:134",
+      "public": {
+        "Id": "134",
+        "Level": "Medium",
+        "Type": "MCU",
+        "Task": "Design an RP2040-based USB video class adapter for the Autoliv NV3 night vision sensor. Use 1x RP2040 microcontroller, 1x W25Q128JVS 128Mbit SPI flash for firmware storage, 1x USB_C_Receptacle for USB-C data/power input, 1x USBLC6-2SC6 USB ESD protection on D+/D- and DBUS+/DBUS- lines, 1x XC6206PxxxMR 3.3V LDO regulator generating +3V3 from +5V input, 1x Crystal_GND24_Small for RP2040 clock, 1x LED_Small status indicator, 1x SW_Push reset button, 1x JTAG_TC2030 debug connector, 1x Fuse_Small for input protection, 17x C_Small decoupling capacitors, 11x R_Small resistors, 8x MountingHole, and 2x D_Small protection diodes. The board generates +1V1 core voltage internally and interfaces sensor data (C_UP, C_DN, C_LT, C_RT, DATA, CS, A, LS, MS) via the RP2040.",
+        "InputNodes": "+5V",
+        "OutputNodes": "D+, D-, DATA, CS",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3, 1.1",
+        "Components": "17x C_Small, 11x R_Small, 8x MountingHole, 2x D_Small, 1x RP2040, 1x W25Q128JVS, 1x USB_C_Receptacle, 1x USBLC6-2SC6, 1x XC6206PxxxMR, 1x Crystal_GND24_Small, 1x LED_Small, 1x SW_Push, 1x JTAG_TC2030, 1x Fuse_Small",
+        "SubModuleName": "RP2040_UVC_ADAPTER"
+      },
+      "family": "MCU"
+    },
+    {
+      "task_id": "ose:136",
+      "public": {
+        "Id": "136",
+        "Level": "Medium",
+        "Type": "Communication",
+        "Task": "Design an STM32L552-based CAN bus interface board with voltage regulation and ESD protection. Use 1x STM32L552C(C-E)Tx ARM Cortex-M33 microcontroller, 1x MCP2562-E-MF CAN transceiver driving CAN+ and CAN- differential bus lines with CAN_TX, CAN_RX, and CAN_EN control signals, 1x LP5907_BGA 3.3V ultra-low-noise LDO regulator from +5V input, 11x Csmall decoupling capacitors, 5x RSMALL resistors, 2x D_TVS_Filled TVS diodes for CAN bus ESD protection, 2x Conn_01x04_Male connectors for CAN bus and external I/O, 2x Mount_Hole_Ungrounded, 2x JUMPER configuration jumpers, 1x FILTER EMI filter, 1x Conn_01x04, 1x Conn_01x03_MountingPin debug header, 1x LED_DUAL_red_green status indicator, and 1x SW_SPDT_MP mode selection switch.",
+        "InputNodes": "+5V",
+        "OutputNodes": "CAN+, CAN-, CAN_TX, CAN_RX",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "11x Csmall, 5x RSMALL, 2x Mount_Hole_Ungrounded, 2x JUMPER, 2x D_TVS_Filled, 2x Conn_01x04_Male, 1x STM32L552C(C-E)Tx, 1x MCP2562-E-MF, 1x LP5907_BGA, 1x FILTER, 1x Conn_01x04, 1x Conn_01x03_MountingPin, 1x LED_DUAL_red_green, 1x SW_SPDT_MP",
+        "SubModuleName": "STM32_CAN_IF"
+      },
+      "family": "Communication"
+    },
+    {
+      "task_id": "ose:138",
+      "public": {
+        "Id": "138",
+        "Level": "Hard",
+        "Type": "Sensing",
+        "Task": "Design a Raspberry Pi-based 3-channel audio sensing and ADC data acquisition system. Use 1x Raspberry_Pi_2_3 as the main controller, 3x MCP3201 12-bit SPI ADC converters for digitizing analog signals, 3x Adafruits MAX4466  electret microphone amplifier modules as audio input front-ends, 3x capasitor1mikro (1uF) and 3x capasitor10mikro (10uF) capacitors for signal coupling and decoupling, 2x capasitor470mikro (470uF) bulk capacitors for power supply filtering, 1x C additional capacitor, and 1x L inductor for power supply filtering. The system samples three independent audio channels through the MCP3201 ADCs connected to the Raspberry Pi SPI bus with GNDREF as the ground reference.",
+        "InputNodes": "5V",
+        "OutputNodes": "SPI_MISO",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "3x MCP3201, 3x Adafruits MAX4466 , 3x capasitor1mikro, 3x capasitor10mikro, 2x capasitor470mikro, 1x Raspberry_Pi_2_3, 1x C, 1x L",
+        "SubModuleName": "RPI_AUDIO_DAQ"
+      },
+      "family": "Sensing"
+    },
+    {
+      "task_id": "ose:140",
+      "public": {
+        "Id": "140",
+        "Level": "Hard",
+        "Type": "DC-DC",
+        "Task": "Design an isolated 5V power supply using a DC-DC converter module with input filtering and regulation. Use 1x PDS1-S5-S5-D isolated DC-DC converter to generate +5V_ISOLATED_POWER from the +9V input through POWER_JACK_PWR, 1x L78L05_TO92 linear voltage regulator for a secondary regulated +5V rail, 1x L_Iron inductor and 6x C capacitors for input/output filtering and decoupling, 1x R resistor for current sensing or voltage divider, and 1x D diode for reverse polarity protection. The circuit provides galvanically isolated +5V output with GND reference.",
+        "InputNodes": "+9V, POWER_JACK_PWR",
+        "OutputNodes": "+5V, +5V_ISOLATED_POWER",
+        "InputVoltage": "9",
+        "OutputVoltage": "5",
+        "Components": "6x C, 1x PDS1-S5-S5-D, 1x L78L05_TO92, 1x L_Iron, 1x R, 1x D",
+        "SubModuleName": "ISO_5V_PSU"
+      },
+      "family": "DC-DC"
+    },
+    {
+      "task_id": "ose:143",
+      "public": {
+        "Id": "143",
+        "Level": "Easy",
+        "Type": "Comm",
+        "Task": "Design a W5500 SPI Ethernet controller circuit with RJ45 magnetic jack interface, power filtering, and test points. Use 1 W5500 Ethernet controller, 1 HR911105A RJ45 magnetic jack, 1 Crystal_GND24 for clock generation, 1 L_Iron ferrite inductor for power filtering, 22 resistors, 9 capacitors, 6 C_Small capacitors, 3 R_Small resistors, and 4 test points.",
+        "InputNodes": "3V3_ETHERNET, GND, CLK_SPI3, MOSI_SPI3, CS_W5500",
+        "OutputNodes": "MISO_SPI3, IRQ_W5500, ACTLED, LINKLED",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "{'R': 22, 'C': 9, 'C_Small': 6, 'TestPoint': 4, 'R_Small': 3, 'W5500': 1, 'Crystal_GND24': 1, 'HR911105A': 1, 'L_Iron': 1}",
+        "SubModuleName": "W5500_ETH_RJ45_SHIELD"
+      },
+      "family": "Comm"
+    },
+    {
+      "task_id": "ose:145",
+      "public": {
+        "Id": "145",
+        "Level": "Hard",
+        "Type": "Motor-System",
+        "Task": "Design a DRV10983PWP sensorless BLDC motor driver board with 12V input, 3.3V regulation, status LEDs, and screw terminal motor outputs. Use 1 DRV10983PWP motor driver IC, 1 D_Zener for voltage clamping, 1 Conn_02x06_Odd_Even header for configuration, 1 L inductor, 2 SW_Push push buttons, 4 LEDs for status indication, 3 Screw_Terminal_01x02 for motor/power connections, 13 resistors, and 6 capacitors for decoupling and filtering.",
+        "InputNodes": "+12V, GND",
+        "OutputNodes": "+3V3, MOTOR_A, MOTOR_B, MOTOR_C",
+        "InputVoltage": "12",
+        "OutputVoltage": "3.3",
+        "Components": "{'R': 13, 'C': 6, 'LED': 4, 'Screw_Terminal_01x02': 3, 'SW_Push': 2, 'D_Zener': 1, 'Conn_02x06_Odd_Even': 1, 'DRV10983PWP': 1, 'L': 1}",
+        "SubModuleName": "BLDC_DRV10983_DRIVER"
+      },
+      "family": "Motor-System"
+    },
+    {
+      "task_id": "ose:147",
+      "public": {
+        "Id": "147",
+        "Level": "Hard",
+        "Type": "IoT-System",
+        "Task": "Design a USB-C powered NeoPixel level shifter and protection board with BSS138 MOSFETs for 3.3V-to-5V signal translation. Use 1 USB_C_Receptacle_USB2.0 connector, 1 MIC2009A power switch, 1 USBLC6-2SC6 ESD protection IC, 2 BSS138 N-channel MOSFETs for bidirectional level shifting, 1 FerriteBead_Small for power filtering, 1 Conn_02x03_Odd_Even output header, 1 MountingHole, 7 R_Small resistors, and 3 C_Small decoupling capacitors.",
+        "InputNodes": "+5V, GND",
+        "OutputNodes": "CLOCK_5V, DATA_5V, OUT_5V",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "{'R_Small': 7, 'C_Small': 3, 'BSS138': 2, 'FerriteBead_Small': 1, 'MountingHole': 1, 'MIC2009A': 1, 'USB_C_Receptacle_USB2.0': 1, 'USBLC6-2SC6': 1, 'Conn_02x03_Odd_Even': 1}",
+        "SubModuleName": "USB_NEOPIXEL_LEVELSHIFT"
+      },
+      "family": "IoT-System"
+    },
+    {
+      "task_id": "ose:156",
+      "public": {
+        "Id": "156",
+        "Level": "Hard",
+        "Type": "Motor-System",
+        "Task": "Design an ESP32-S2 based robotic motor controller with dual DC motors, servo output, IMU sensing, and adjustable voltage regulators. Use 1 ESP32-S2-WROVER module, 1 L293D dual H-bridge motor driver, 3 BD249 power transistors, 2 LM350_TO220 adjustable voltage regulators, 1 LM317_TO-220 voltage regulator, 1 Motor_DC, 1 Motor_Servo, 1 Battery_Cell, 1 Connector_GY-521 IMU module, 1 SW_DPDT_x2 direction switch, 4 LEDs, 1 Conn_01x04_Socket, 1 Conn_01x06_Socket, 14 resistors, and 1 capacitor.",
+        "InputNodes": "VBAT, GND",
+        "OutputNodes": "MOTOR_A, MOTOR_B, SERVO",
+        "InputVoltage": "12",
+        "OutputVoltage": "5",
+        "Components": "{'R': 14, 'LED': 4, 'BD249': 3, 'LM350_TO220': 2, 'Motor_DC': 1, 'Motor_Servo': 1, 'Battery_Cell': 1, 'Connector_GY-521': 1, 'SW_DPDT_x2': 1, 'Conn_01x04_Socket': 1, 'ESP32-S2-WROVER': 1, 'Conn_01x06_Socket': 1, 'L293D': 1, 'LM317_TO-220': 1, 'C': 1}",
+        "SubModuleName": "ESP32S2_ROBOT_MOTOR_CTRL"
+      },
+      "family": "Motor-System"
+    },
+    {
+      "task_id": "ose:158",
+      "public": {
+        "Id": "158",
+        "Level": "Medium",
+        "Type": "AuxPower",
+        "Task": "Design an adjustable step-down voltage regulator circuit using LM2596T-ADJ with output voltage feedback, Schottky freewheeling diodes, and filtering. Use 1 LM2596T-ADJ switching regulator, 1 L_Small power inductor, 1 R_Potentiometer_Small for output voltage adjustment, 2 D_Schottky_Small freewheeling/protection diodes, 1 D_Small signal diode, 3 C_Polarized_Small electrolytic capacitors, 3 C_Small ceramic capacitors, and 2 R_Small resistors.",
+        "InputNodes": "Supply, GND",
+        "OutputNodes": "+VOut, -Vout",
+        "InputVoltage": "12",
+        "OutputVoltage": "Adjustable",
+        "Components": "{'C_Polarized_Small': 3, 'C_Small': 3, 'R_Small': 2, 'D_Schottky_Small': 2, 'LM2596T-ADJ': 1, 'L_Small': 1, 'R_Potentiometer_Small': 1, 'D_Small': 1}",
+        "SubModuleName": "LM2596_ADJ_BUCK_REG"
+      },
+      "family": "AuxPower"
+    },
+    {
+      "task_id": "ose:167",
+      "public": {
+        "Id": "167",
+        "Level": "Medium",
+        "Type": "General",
+        "Task": "Design a digital logic signal processing board for an LED controller. The circuit uses 74-series logic ICs to generate timing and color control signals: 7 74HC04 hex inverters, 5 74LS08 quad AND gates, 5 74LS00 quad NAND gates, 3 74HC74 dual D flip-flops, 3 74LS21 dual 4-input AND gates, and 4 LM556 dual timer ICs with 4 R_Potentiometer trimpots for adjustable pulse timing (HI_PULSE, LO_PULSE). Include 1 4020 14-stage binary ripple counter for clock division, 1 WS2812B addressable RGB LED for data output (DATA_OUT, DATA_RAW, DATA_SYNC), 2 D_Schottky_Small Schottky diodes, 12 small capacitors (C_Small) for IC decoupling, 6 resistors (R), 8 TestPoints, 2 Conn_01x08, 1 Conn_01x06, 1 Conn_01x04, 1 Conn_01x03, 1 Conn_01x02, 1 Conn_01x01 connectors, 4 MountingHoles, and 1 Logo_Open_Hardware_Small.",
+        "InputNodes": "VCC, GND, CLK",
+        "OutputNodes": "DATA_OUT, COLOR_IN, COLOR_IN1, COLOR_IN2",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "12x C_Small, 8x TestPoint, 7x 74HC04, 6x R, 5x 74LS08, 5x 74LS00, 4x LM556, 4x R_Potentiometer, 4x MountingHole, 3x 74HC74, 3x 74LS21, 2x Conn_01x08, 2x D_Schottky_Small, 1x 4020, 1x Conn_01x04, 1x Conn_01x01, 1x Logo_Open_Hardware_Small, 1x WS2812B, 1x Conn_01x03, 1x Conn_01x06, 1x Conn_01x02",
+        "SubModuleName": "EXT_OPENOBLONG"
+      },
+      "family": "General"
+    },
+    {
+      "task_id": "ose:169",
+      "public": {
+        "Id": "169",
+        "Level": "Hard",
+        "Type": "IoT-System",
+        "Task": "Design an STM32-based Bluetooth-enabled motor controller board. The circuit uses an STM32F103C8Tx microcontroller with a Crystal_GND24 crystal for the system clock, an HC-05 Bluetooth module for wireless communication (BLUE_RX), and drives 2 DC motors (+M1/-M1, +M2/-M2). Power is supplied through a Screw_Terminal_01x02 and a Fuse, with an L7805 providing 5V and an AMS1117-3.3 providing 3.3V. Include 1 RS1M rectifier diode, 7 LEDs for status indication (LED1, LED2, etc.), 2 SW_Push buttons (one for BOOT0 mode selection, one for NRST reset), 2 Conn_01x06_Socket 6-pin connectors, 4 Conn_01x03_Pin 3-pin connectors, 2 Conn_01x02_Pin 2-pin connectors, 1 Conn_01x10_Socket, 1 Conn_01x04_Socket, 14 capacitors (C), 1 polarized capacitor (C_Polarized), 12 resistors (R), and 4 MountingHoles.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "+5V, +3.3V, +M1, -M1, +M2, -M2",
+        "InputVoltage": "12",
+        "OutputVoltage": "3.3",
+        "Components": "14x C, 12x R, 7x LED, 4x Conn_01x03_Pin, 4x MountingHole, 2x Conn_01x06_Socket, 2x Conn_01x02_Pin, 2x SW_Push, 1x STM32F103C8Tx, 1x RS1M, 1x Screw_Terminal_01x02, 1x C_Polarized, 1x AMS1117-3.3, 1x Crystal_GND24, 1x HC-05, 1x Conn_01x10_Socket, 1x Conn_01x04_Socket, 1x L7805, 1x Fuse",
+        "SubModuleName": "EXT_BREADBOARD_POWER_SUPPLY"
+      },
+      "family": "IoT-System"
+    },
+    {
+      "task_id": "ose:171",
+      "public": {
+        "Id": "171",
+        "Level": "Hard",
+        "Type": "MCU",
+        "Task": "Design a Z80 retrocomputer single-board computer with bus-based architecture. The circuit is built around 1 Z84C00-PLCC Z80 CPU with address bus (A0-A15) and data bus (D0-D7). Include 1 SST39SF040 512KB flash ROM for program storage, 1 AS6C4008 512KB static RAM, 1 74LS138 3-to-8 line decoder for memory/IO address decoding, 1 74LS174 hex D flip-flop for latching, 10 74LS32 quad OR gate ICs and 5 74LS00 quad NAND gate ICs for glue logic, 1 CXO_DIP8 crystal oscillator for CPU clock (CPU_CLK), 1 DS1233 power supervisor/reset IC, 1 R_Network05 5-element resistor network and 1 R_Network08 8-element resistor network for bus pull-ups, 2 Jumper_2_Bridged configuration jumpers, 1 Jumper_3_Bridged12, 1 Switch_Tactile_Vertical for manual reset, 1 Conn_02x40_Top_Bottom 80-pin bus connector (RC-bus), 10 capacitors (C) for IC decoupling, 1 polarized capacitor (C_Polarized), 1 MountingHole, 1 Logo_Open_Hardware_Large, and 1 RCBUS_Logo.",
+        "InputNodes": "VCC, GND",
+        "OutputNodes": "A0-A15, D0-D7, CPU_CLK",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "10x C, 10x 74LS32, 5x 74LS00, 2x Jumper_2_Bridged, 1x CXO_DIP8, 1x R_Network05, 1x R_Network08, 1x 74LS174, 1x Logo_Open_Hardware_Large, 1x Switch_Tactile_Vertical, 1x Jumper_3_Bridged12, 1x SST39SF040, 1x AS6C4008, 1x RCBUS_Logo, 1x 74LS138, 1x Z84C00-PLCC, 1x C_Polarized, 1x DS1233, 1x MountingHole, 1x Conn_02x40_Top_Bottom",
+        "SubModuleName": "EXT_PICO_ENCODER"
+      },
+      "family": "MCU"
+    },
+    {
+      "task_id": "ose:172",
+      "public": {
+        "Id": "172",
+        "Level": "Medium",
+        "Type": "MCU",
+        "Task": "Design an RP2040-based game controller/speed governor system with analog Hall-effect sensing and USB interface. Include 1 RP2040 microcontroller, 1 W25Q128JVS 128Mbit SPI flash for firmware storage, 1 Crystal_GND24 crystal for RP2040 clock, 1 AMS1117-3.3 LDO for 3.3V generation from USB 5V, 4 DRV5055A2xDBZxQ1 Hall-effect analog sensors for position/speed measurement, 2 MCP3002 10-bit SPI ADC ICs for analog-to-digital conversion, 2 USBLC6-2P6 USB ESD protection ICs, 2 Q_NMOS_GSD N-channel MOSFETs, 1 Q_PMOS_GSD P-channel MOSFET, 2 MBR0520 Schottky diodes, 1 D_Schottky, 2 Gamecube-MB-rescue_Slider_GCC-Gamecube_MB analog slider assemblies, 1 Gamecube-MB-rescue_Stickbox_Assembly-Gamecube_MB joystick, 1 Stickbox_Assembly_Hall_Only Hall-effect joystick, 1 USB_B_Micro USB connector, 1 TS-1187A-B-A-B tactile switch, 1 SW_DIP_x01 DIP switch, 11 SW_Push buttons, 1 Fuse, 3 Conn_01x02, 1 Conn_01x02_Male, 3 Conn_01x06, 1 Conn_01x06_Female, 1 Conn_01x01, 25 capacitors (C), 1 polarized capacitor (C_Polarized), 23 resistors (R), and 15 MountingHoles.",
+        "InputNodes": "USB_VBUS, GND",
+        "OutputNodes": "+3.3V, +1V1",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "25x C, 23x R, 15x MountingHole, 11x SW_Push, 4x DRV5055A2xDBZxQ1, 3x Conn_01x02, 3x Conn_01x06, 2x Gamecube-MB-rescue_Slider_GCC-Gamecube_MB, 2x MBR0520, 2x USBLC6-2P6, 2x MCP3002, 2x Q_NMOS_GSD, 1x Conn_01x06_Female, 1x SW_DIP_x01, 1x Gamecube-MB-rescue_Stickbox_Assembly-Gamecube_MB, 1x RP2040, 1x AMS1117-3.3, 1x D_Schottky, 1x Fuse, 1x Stickbox_Assembly_Hall_Only, 1x TS-1187A-B-A-B, 1x USB_B_Micro, 1x Conn_01x02_Male, 1x Crystal_GND24, 1x W25Q128JVS, 1x Conn_01x01, 1x Q_PMOS_GSD, 1x C_Polarized",
+        "SubModuleName": "EXT_DYNAMIC_SPEED_GOVERNOR"
+      },
+      "family": "MCU"
+    },
+    {
+      "task_id": "ose:174",
+      "public": {
+        "Id": "174",
+        "Level": "Medium",
+        "Type": "IoT-System",
+        "Task": "Design an ESP32-C3-based IoT control board with Peltier element cooling, Hall-effect sensing, and optocoupler-isolated switching. Include 1 ESP32-C3-DEVKITC-02 development module, 1 TLV1117-50 5V LDO regulator for the ESP32, 1 IRL540NSTRLPBF N-channel power MOSFET to drive 1 PeltierElement thermoelectric cooler, 1 PC817 optocoupler for isolated signal feedback, 1 A1301EUA-T linear Hall-effect sensor for position/magnetic field measurement, 1 MMBT3904 NPN transistor, 1 CMT-7525-80-SMT-TR buzzer/sounder for audio alerts, 2 ESD7351HT1G ESD protection diodes, 1 SMBJ26A TVS diode for surge protection, 1 DIODE-1N4148 signal diode, 1 D general-purpose diode, 1 Jack-DC barrel jack for 12V input, 1 Fuse for overcurrent protection, 1 SM04B-SRSS-TB(LF)(SN) 4-pin JST connector, 1 Conn_01x06_Male 6-pin and 1 Conn_01x10_Male 10-pin headers, 1 LED for status, 8 resistors (R), 3 capacitors (C), 1 polarized capacitor (C_Polarized), and 4 MountingHole_Pad for board mounting.",
+        "InputNodes": "12V, GND",
+        "OutputNodes": "3.3V, 5V, GPIO",
+        "InputVoltage": "12",
+        "OutputVoltage": "5",
+        "Components": "8x R, 4x MountingHole_Pad, 3x C, 2x ESD7351HT1G, 1x IRL540NSTRLPBF, 1x Conn_01x06_Male, 1x MMBT3904, 1x D, 1x SM04B-SRSS-TB(LF)(SN), 1x DIODE-1N4148, 1x CMT-7525-80-SMT-TR, 1x PeltierElement, 1x PC817, 1x SMBJ26A, 1x Conn_01x10_Male, 1x Jack-DC, 1x A1301EUA-T, 1x TLV1117-50, 1x C_Polarized, 1x LED, 1x ESP32-C3-DEVKITC-02, 1x Fuse",
+        "SubModuleName": "EXT_6502_MACROPROCESSOR"
+      },
+      "family": "IoT-System"
+    },
+    {
+      "task_id": "ose:175",
+      "public": {
+        "Id": "175",
+        "Level": "Medium",
+        "Type": "IoT-System",
+        "Task": "Design an ESP32-PICO-D4 based IoT development board with USB serial interface and buck converter power supply. Include 1 ESP32-PICO-D4 system-in-package WiFi/Bluetooth module, 1 CH340G USB-to-UART bridge for programming and debug, 1 MP2451 synchronous step-down DC-DC converter with 1 inductor (L) for efficient power conversion, 1 Crystal_GND24 crystal for the ESP32, 1 USB_C_Receptacle_USB2.0 USB-C connector for power and data, 2 MMBT3904 NPN transistors for auto-reset/boot mode circuitry (DTR, EN, IO0 control), 2 D_Schottky Schottky diodes for power path management, 2 SW_Push buttons (reset and boot), 1 LED for status, 1 Antenna_Shield for RF antenna, 1 SolderJumper_2_Open configuration jumper, 2 Conn_01x19 19-pin headers for GPIO breakout, 25 capacitors (C), 12 resistors (R), 2 MountingHoles, and 1 Icon logo.",
+        "InputNodes": "USB_VBUS, GND",
+        "OutputNodes": "+3V3, IO0-IO26, EN",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "25x C, 12x R, 2x D_Schottky, 2x Conn_01x19, 2x SW_Push, 2x MMBT3904, 2x MountingHole, 1x ESP32-PICO-D4, 1x MP2451, 1x CH340G, 1x Crystal_GND24, 1x USB_C_Receptacle_USB2.0, 1x L, 1x LED, 1x Antenna_Shield, 1x Icon, 1x SolderJumper_2_Open",
+        "SubModuleName": "EXT_SPARKFUN_GNSSDO"
+      },
+      "family": "IoT-System"
+    },
+    {
+      "task_id": "ose:179",
+      "public": {
+        "Id": "179",
+        "Level": "Hard",
+        "Type": "DC-DC",
+        "Task": "Design a dual-battery power switching and motor driver board for a small robotics/ECE practicum project. The circuit uses 2 Q_NPMOS_DUAL_4A_20V dual complementary MOSFET pairs for H-bridge motor driving, 2 Q_NMOS_0.2A_50V small N-channel MOSFETs for signal-level switching, 2 74LVC1G14 single Schmitt-trigger inverters and 2 74LVC1G17 single Schmitt-trigger buffers for signal conditioning, 1 74LVC1G175 single D flip-flop for edge latching, 1 SPST_Push_SMD push button (BTN) with enable logic (EN), 1 D_250mA_100V diode for protection, 1 Fuse 6V/2.0A/4.0A for overcurrent protection, 2 Conn_01x02_JST_2mm_LiPo battery connectors for dual LiPo cells, 1 Conn_01x06 programming/debug header, 2 LED_Red_0603 indicator LEDs, 2 SolderJumper_2_Bridged configuration jumpers, 4 resistors (1k_0603), 3 resistors (10k_0603), 1 resistor (100_0603), 1 resistor (200k_0603), 1 resistor (100k_0603), 2 capacitors (1.0uF_0603_16V_10%), 1 capacitor (0.1uF_0603_100V_10%), 1 bulk capacitor (47uF_3528_10V_10%), 4 Standoffs, 4 Fiducial_0.5mm alignment marks, 1 SparkFun_Logo, and 1 OSHW_Logo.",
+        "InputNodes": "VBAT1, VBAT2, GND",
+        "OutputNodes": "MOTOR_A, MOTOR_B, EN, BTN",
+        "InputVoltage": "3.7",
+        "OutputVoltage": "3.7",
+        "Components": "4x Standoff, 4x 1k_0603, 4x Fiducial_0.5mm, 3x 10k_0603, 2x Q_NMOS_0.2A_50V, 2x SolderJumper_2_Bridged, 2x 74LVC1G14, 2x 74LVC1G17, 2x 1.0uF_0603_16V_10%, 2x LED_Red_0603, 2x Q_NPMOS_DUAL_4A_20V, 2x Conn_01x02_JST_2mm_LiPo, 1x 74LVC1G175, 1x D_250mA_100V, 1x 47uF_3528_10V_10%, 1x SparkFun_Logo, 1x Conn_01x06, 1x Fuse 6V/2.0A/4.0A, 1x 100_0603, 1x SPST_Push_SMD_5.2x5.2mm_h2.5mm, 1x OSHW_Logo, 1x 200k_0603, 1x 0.1uF_0603_100V_10%, 1x 100k_0603",
+        "SubModuleName": "EXT_PRACTICUM"
+      },
+      "family": "DC-DC"
+    },
+    {
+      "task_id": "ose:183",
+      "public": {
+        "Id": "183",
+        "Level": "Easy",
+        "Type": "MCU",
+        "Task": "Design an RP2040-based keyboard/input controller with flash storage and voltage regulation. Use 1x RP2040 microcontroller, 1x W25Q128JVS SPI flash memory for program storage, 1x XC6206PxxxMR 3.3V LDO voltage regulator, 1x Crystal_GND24_Small for the RP2040 clock source. Include 7x choc_SW_HS low-profile mechanical key switches, 1x SW_Push for reset/boot, 1x JTAG_TC2030 debug connector, 1x LED_Small for status indication, 1x D_Small for USB power protection. Provide 1x Conn_01x06_MountingPin and 1x Conn_01x06 for external I/O, 1x Conn_01x14_MountingPin for expanded interface. Use 17x C_Small capacitors for decoupling, 8x R_Small resistors for pull-ups/current limiting, and 4x MountingHoles. Power rails: +5V USB, +3.3V regulated, +1V1 core. Key signals: D+/D-, CS, DATA, A, B, LS, MS.",
+        "InputNodes": "+5V, GND",
+        "OutputNodes": "GPIO",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "17x C_Small, 8x R_Small, 7x choc_SW_HS, 4x MountingHole, 1x LED_Small, 1x Conn_01x06_MountingPin, 1x Conn_01x06, 1x Conn_01x14_MountingPin, 1x XC6206PxxxMR, 1x W25Q128JVS, 1x JTAG_TC2030, 1x Crystal_GND24_Small, 1x RP2040, 1x SW_Push, 1x D_Small",
+        "SubModuleName": "EXT_NIXIE_TUBE_CLOCK"
+      },
+      "family": "MCU"
+    },
+    {
+      "task_id": "ose:188",
+      "public": {
+        "Id": "188",
+        "Level": "Medium",
+        "Type": "Communication",
+        "Task": "Design a high-speed Ethernet/IP data radio controller board for the 433 MHz HAM band using 1x STM32F103RBTx microcontroller with USB and serial interfaces. Include 1x CH340C USB-to-UART bridge, 1x LD39050PU33R 3.3V LDO regulator, 1x USB_C_Receptacle_USB2.0_16P for USB connection. Use 1x 8.000MHz_49USMX_30_50_-40+85_18pF_ATF main crystal and 1x ABS25-32.768KHZ-6-T RTC crystal for the STM32, 1x BLM18KG260TN1D ferrite bead for power filtering. Provide 1x Conn_02x12_Odd_Even (24-pin) for radio module interface, 1x Conn_02x05_Odd_Even for expansion, 2x Conn_01x04_Socket for serial COM ports, 2x Conn_01x02_Socket and 1x Conn_01x02 for auxiliary connections, 1x Conn_01x14_Socket for extended I/O, 1x Jumper_3_Open for configuration, and 1x SW_Push for reset. Use 20x C capacitors for decoupling, 10x R resistors, 2x LEDs for status, and 4x MountingHole_Pad.",
+        "InputNodes": "VBUS, GND",
+        "OutputNodes": "COM1, COM2, D+, D-",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "20x C, 10x R, 4x MountingHole_Pad, 2x Conn_01x04_Socket, 2x LED, 2x Conn_01x02_Socket, 1x SW_Push, 1x Conn_01x02, 1x Jumper_3_Open, 1x Conn_01x14_Socket, 1x 8.000MHz_49USMX_30_50_-40+85_18pF_ATF, 1x Conn_02x12_Odd_Even, 1x LD39050PU33R, 1x STM32F103RBTx, 1x BLM18KG260TN1D, 1x ABS25-32.768KHZ-6-T, 1x Conn_02x05_Odd_Even, 1x USB_C_Receptacle_USB2.0_16P, 1x CH340C",
+        "SubModuleName": "EXT_SCOMS_TACNPR"
+      },
+      "family": "Communication"
+    },
+    {
+      "task_id": "ose:189",
+      "public": {
+        "Id": "189",
+        "Level": "Easy",
+        "Type": "Motor",
+        "Task": "Design a DMX-to-AC-motor-driver interface board for controlling variable frequency drives through DMX/ArtNet protocols. Use 1x ADS1115IDGS 4-channel 16-bit ADC for analog feedback sensing, 1x ACS725xLCTR-10AU Hall-effect current sensor for line current monitoring, 1x PDS1-S3-S3-M isolated DC-DC converter for isolated power supply, and 2x ACPL-214-500E optocouplers for isolated digital signal coupling. Include 4x P_CHANNEL P-MOSFETs for relay/load switching and 2x BZX84Cxx Zener diodes for voltage clamping. Provide 6x Conn_01x02 screw terminals for motor/power connections, 1x Conn_01x04 and 1x Conn_02x10_Odd_Even for DMX/control bus interface. Use 8x R resistors, 4x C capacitors, and 4x MountingHoles. Power rails: +12V, +5V, +3.3V, +48V (motor supply).",
+        "InputNodes": "+48V, +12V, GND",
+        "OutputNodes": "A1, A2, A3",
+        "InputVoltage": "48",
+        "OutputVoltage": "3.3",
+        "Components": "8x R, 6x Conn_01x02, 4x C, 4x MountingHole, 4x P_CHANNEL, 2x ACPL-214-500E, 2x BZX84Cxx, 1x Conn_02x10_Odd_Even, 1x ADS1115IDGS, 1x ACS725xLCTR-10AU, 1x Conn_01x04, 1x PDS1-S3-S3-M",
+        "SubModuleName": "EXT_DMX2MOTION"
+      },
+      "family": "Motor"
+    },
+    {
+      "task_id": "ose:190",
+      "public": {
+        "Id": "190",
+        "Level": "Hard",
+        "Type": "IoT-System",
+        "Task": "Design a camping light relay controller using 1x ESP8266(ESP12-F) WiFi module for wireless control of an LED garland based on ambient light sensing. Include 1x SE5218 3.3V LDO voltage regulator, 1x U262-161N-4BVC11 USB micro-B connector for power/programming, and 1x MIC127-140-002 voltage supervisor/reset IC. Provide 2x easyC-SMD I2C connectors, 1x HEADER_MALE_14X1 (14-pin header) for ESP8266 module interface, 1x HEADER_MALE_2X1 (2-pin header) for auxiliary connection. Include 2x SMD-JUMPER-CONNECTED and 1x SMD-JUMPER-CONNECTED_TRACE_SLODERMASK for configuration. Use 9x 0603R resistors, 1x 0402R resistor, 3x 0603C capacitors, 1x 1206C capacitor, 1x 0402LED for status, 4x HOLE_3.2mm mounting holes, and 1x FIDUCIAL. Key signals: ADC, ADC-5V, EN, GPIO0-GPIO16.",
+        "InputNodes": "VBUS, GND",
+        "OutputNodes": "GPIO12, GPIO13, GPIO14",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "9x 0603R, 4x HOLE_3.2mm, 3x 0603C, 2x SMD-JUMPER-CONNECTED, 2x easyC-SMD, 1x 0402R, 1x HEADER_MALE_2X1, 1x SMD-JUMPER-CONNECTED_TRACE_SLODERMASK, 1x 0402LED, 1x 1206C, 1x FIDUCIAL, 1x HEADER_MALE_14X1, 1x SE5218, 1x U262-161N-4BVC11, 1x ESP8266(ESP12-F), 1x MIC127-140-002",
+        "SubModuleName": "EXT_LIGHTRELAY4CAMPING"
+      },
+      "family": "IoT-System"
+    },
+    {
+      "task_id": "ose:192",
+      "public": {
+        "Id": "192",
+        "Level": "Easy",
+        "Type": "DAQ-System",
+        "Task": "Design a front-box data acquisition PCB for an electric vehicle using 1x Pico (Raspberry Pi Pico) as the main MCU. Include 2x OPA357AIDBVR high-speed op-amps for signal conditioning, 1x TLV3201AIDBVR comparator for threshold detection, 1x MAX5026EUT_T boost converter for power supply, 1x LM4040AIM3-3_0-T precision voltage reference, 1x BAT54S Schottky diode pair for input protection, 1x 2N7002 N-MOSFET, 1x NRS4018T470MDGJ power inductor, and 1x ECHU1C471JX5 film capacitor. Provide 1x B6B-PH-K-S(LF)(SN) and 1x B4B-PH-K-S(LF)(SN) JST PH connectors, 2x 3296W-1-503LF trimmer potentiometers for calibration, 2x Jumper_2_Bridged for configuration. Use 10x R resistors, 5x CL10B104KC8NNNC (100nF) caps, 5x C capacitors, 4x CL21A475KBQNNNE (4.7uF) caps, 3x ACML-0402HC-301-T ferrite beads, 1x D diode, and 1x LTST-C190KGKT LED.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "SENSE_OUT",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "10x R, 5x CL10B104KC8NNNC, 5x C, 4x CL21A475KBQNNNE, 3x ACML-0402HC-301-T, 2x Jumper_2_Bridged, 2x 3296W-1-503LF, 2x OPA357AIDBVR, 1x B6B-PH-K-S(LF)(SN), 1x BAT54S, 1x 2N7002, 1x TLV3201AIDBVR, 1x LTST-C190KGKT, 1x D, 1x NRS4018T470MDGJ, 1x LM4040AIM3-3_0-T, 1x ECHU1C471JX5, 1x B4B-PH-K-S(LF)(SN), 1x Pico, 1x MAX5026EUT_T",
+        "SubModuleName": "EXT_PUTM_EV_FRONTBOX"
+      },
+      "family": "DAQ-System"
+    },
+    {
+      "task_id": "ose:198",
+      "public": {
+        "Id": "198",
+        "Level": "Hard",
+        "Type": "Analog",
+        "Task": "Design an arcade game analog audio/power conditioning circuit with charge pump inverter and precision amplification. Include 1x TPS60401DBV unregulated charge pump voltage inverter for generating -5V from +5V, 1x OPA210 precision low-noise op-amp for signal conditioning, 1x BAS70-00 Schottky barrier diode, and 1x MBASU105SCH100CFNA01 Schottky diode. Use precision resistors: 1x MCU08050C2209FP500 (22 ohm), 1x MCU08050C2002FP500 (20k), 1x CHP0805AFX-1002ELF (10k), 1x CRCW080591K0FKEA (91k), 1x CRCW080562K0FKEA (62k). Include 2x C1210C106J3RACTU (10uF), 2x C1206C474J5NACTU (470nF), 1x C0805C105J3RACTU (1uF), and 2x C capacitors. Provide 3x Conn_01x01 test points, 2x Conn_01x08 for audio bus, 1x Conn_01x10, 1x Conn_01x06, 1x Conn_01x03, 1x Conn_01x02, and 1x Conn_Coaxial for audio output. Power rails: +5V, +3V3, -5V.",
+        "InputNodes": "+5V, GND",
+        "OutputNodes": "-5V, AOUT",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "3x Conn_01x01, 2x Conn_01x08, 2x C1210C106J3RACTU, 2x C1206C474J5NACTU, 2x C, 1x Conn_01x10, 1x Conn_01x06, 1x Conn_Coaxial, 1x MCU08050C2209FP500, 1x MCU08050C2002FP500, 1x Conn_01x02, 1x BAS70-00, 1x CHP0805AFX-1002ELF, 1x Conn_01x03, 1x CRCW080591K0FKEA, 1x C0805C105J3RACTU, 1x TPS60401DBV, 1x CRCW080562K0FKEA, 1x OPA210, 1x MBASU105SCH100CFNA01",
+        "SubModuleName": "EXT_JTCORES"
+      },
+      "family": "Analog"
+    },
+    {
+      "task_id": "ose:202",
+      "public": {
+        "Id": "202",
+        "Level": "Easy",
+        "Type": "MCU",
+        "Task": "Design an STM32L431RCTx microcontroller power filtering and decoupling circuit using exactly 1x STM32L431RCTx MCU, 9x C decoupling capacitors, and 1x FerriteBead. The ferrite bead isolates the analog supply (+3.3VA) from the digital supply (+3.3V) to reduce noise coupling. Place decoupling capacitors on each VDD/VDDA power pin of the STM32L431RCTx. The circuit provides clean power distribution for the MCU's digital and analog domains.",
+        "InputNodes": "+3.3V, GND",
+        "OutputNodes": "+3.3VA",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "1x STM32L431RCTx, 9x C, 1x FerriteBead",
+        "SubModuleName": "STM32_DECOUPLE"
+      },
+      "family": "MCU"
+    },
+    {
+      "task_id": "ose:204",
+      "public": {
+        "Id": "204",
+        "Level": "Easy",
+        "Type": "Sensing",
+        "Task": "Design a MAX31865 RTD temperature sensor interface circuit using exactly 1x MAX31865xAP RTD-to-digital converter, 3x C decoupling capacitors, 2x R_US resistors, and 1x Conn_01x02_MountingPin 2-pin connector. The MAX31865 reads a platinum RTD sensor via the 2-pin connector and converts the resistance to a digital value over SPI. The resistors set the reference resistance and bias configuration. Decoupling capacitors filter the 3.3V supply and reference voltage.",
+        "InputNodes": "+3.3V, GND",
+        "OutputNodes": "~{CS_RTD}",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "1x MAX31865xAP, 1x Conn_01x02_MountingPin, 3x C, 2x R_US",
+        "SubModuleName": "RTD_MONITOR"
+      },
+      "family": "Sensing"
+    },
+    {
+      "task_id": "ose:216",
+      "public": {
+        "Id": "216",
+        "Level": "Easy",
+        "Type": "PowerManagement",
+        "Task": "Design a battery management system main contactor switch using exactly 2x IRLB8721PBF N-channel MOSFETs, 1x LTV-817 optocoupler, 3x R resistors, and 1x D_TVS transient voltage suppressor. The LTV-817 optocoupler provides galvanic isolation between the Arduino control signal and the battery-side switching circuit. The two MOSFETs are configured back-to-back to provide bidirectional current blocking. The TVS diode protects against voltage transients on the battery bus.",
+        "InputNodes": "U_Batt, GND",
+        "OutputNodes": "Arduino_mainswitch_gpio, Switch",
+        "InputVoltage": "12",
+        "OutputVoltage": "5",
+        "Components": "3x R, 1x D_TVS, 2x IRLB8721PBF, 1x LTV-817",
+        "SubModuleName": "BMS_SWITCH"
+      },
+      "family": "PowerManagement"
+    },
+    {
+      "task_id": "ose:221",
+      "public": {
+        "Id": "221",
+        "Level": "Easy",
+        "Type": "PowerSupply",
+        "Task": "Design an IR2110 half-bridge gate driver circuit using exactly 1x IR2110 high/low-side driver, 4x R_US resistors, 3x C_Small capacitors, 3x D diodes, 2x C_Polarized_Small electrolytic capacitors, and 1x C_Polarized bulk capacitor. The IR2110 drives high-side and low-side MOSFETs in a half-bridge topology. A bootstrap capacitor and diode charge pump provides the high-side gate supply (VBS). Gate resistors (Gh, Gl) control switching speed. Input capacitors filter the Vcc supply and decoupling prevents ground bounce at DRV_GND.",
+        "InputNodes": "Vcc, GND",
+        "OutputNodes": "HIN, Gh, Gl",
+        "InputVoltage": "12",
+        "OutputVoltage": "12",
+        "Components": "1x IR2110, 4x R_US, 3x C_Small, 3x D, 2x C_Polarized_Small, 1x C_Polarized",
+        "SubModuleName": "IR2110_GATE_DRV"
+      },
+      "family": "PowerSupply"
+    },
+    {
+      "task_id": "ose:222",
+      "public": {
+        "Id": "222",
+        "Level": "Easy",
+        "Type": "IoT",
+        "Task": "Design a WS2812B addressable LED interface module using exactly 1x SK6812 RGB LED and 1x Conn_01x04 4-pin connector. The SK6812 receives serial data from the nRF52840 wireless controller via the 4-pin connector which carries VDD, GND, data in, and data out signals.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "OUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "1x Conn_01x04, 1x SK6812",
+        "SubModuleName": "WWW_LED"
+      },
+      "family": "IoT"
+    },
+    {
+      "task_id": "ose:224",
+      "public": {
+        "Id": "224",
+        "Level": "Easy",
+        "Type": "General",
+        "Task": "Design a PCB reference/logo panel using exactly 4x MountingHole mechanical mounting holes, 1x Logo_Open_Hardware_Small open-source hardware logo, and 2x LordsBoardsLogo custom logo graphics. The mounting holes define the board outline attachment points and the logos provide identification markings.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "OUT",
+        "InputVoltage": "0",
+        "OutputVoltage": "0",
+        "Components": "4x MountingHole, 1x Logo_Open_Hardware_Small, 2x LordsBoardsLogo",
+        "SubModuleName": "KICAD_DEMO"
+      },
+      "family": "General"
+    },
+    {
+      "task_id": "ose:227",
+      "public": {
+        "Id": "227",
+        "Level": "Easy",
+        "Type": "General",
+        "Task": "Design a 40-pin breakout interface using exactly 1x CONN_1x40-lsts-conn 40-pin header connector. This connector module provides a single point of connection for the intertidal chamber sensor array, breaking out all 40 I/O signals to the main controller board.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "OUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "1x CONN_1x40-lsts-conn",
+        "SubModuleName": "INTERTIDAL_CONN"
+      },
+      "family": "General"
+    },
+    {
+      "task_id": "ose:228",
+      "public": {
+        "Id": "228",
+        "Level": "Easy",
+        "Type": "General",
+        "Task": "Design a basic RC filter with diode protection circuit using exactly 1x VSOURCE voltage source, 2x R resistors, 1x D diode, and 1x C capacitor. The voltage source drives a resistive divider, with the diode providing reverse-polarity protection and the capacitor filtering the output.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "OUT",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "1x VSOURCE, 2x R, 1x D, 1x C",
+        "SubModuleName": "SPICE_TEST"
+      },
+      "family": "General"
+    },
+    {
+      "task_id": "ose:234",
+      "public": {
+        "Id": "234",
+        "Level": "Easy",
+        "Type": "Computing",
+        "Task": "Design a VMEbus backplane interface for a Motorola 68000 computer using exactly 3x DIN41612_03x32_ABC_VMEbus 96-pin VME connectors, 5x Jumper_2_Open configuration jumpers, and 1x C decoupling capacitor. The DIN41612 connectors implement the VMEbus standard backplane carrying address bus (A1-A23), data bus, and control signals. Jumpers configure board address selection and interrupt routing. The capacitor decouples the +5V bus power.",
+        "InputNodes": "+5V, GND",
+        "OutputNodes": "A1, A10, A11",
+        "InputVoltage": "12",
+        "OutputVoltage": "5",
+        "Components": "5x Jumper_2_Open, 3x DIN41612_03x32_ABC_VMEbus, 1x C",
+        "SubModuleName": "COMET_VMEBUS"
+      },
+      "family": "Computing"
+    },
+    {
+      "task_id": "ose:241",
+      "public": {
+        "Id": "241",
+        "Level": "Easy",
+        "Type": "Audio",
+        "Task": "Design a dual-FPGA system-on-module interconnect using exactly 2x ECP5-BGA256 Lattice ECP5 FPGAs. The two ECP5 FPGAs are connected via high-speed differential I/O pairs for parallel processing in audio and USB applications. Shared configuration and clock signals synchronize the two devices.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "OUT",
+        "InputVoltage": "3.3",
+        "OutputVoltage": "3.3",
+        "Components": "2x ECP5-BGA256",
+        "SubModuleName": "SOLDIERCRAB_FPGA"
+      },
+      "family": "Audio"
+    },
+    {
+      "task_id": "ose:246",
+      "public": {
+        "Id": "246",
+        "Level": "Medium",
+        "Type": "Communication",
+        "Task": "Design a USB-C interface circuit with ESD protection and signal multiplexing using exactly 1x PI3USB4000AZM USB 2.0 signal mux/demux, 1x USBLC6-2P6 ESD protection IC, 1x AP2171W USB power switch, 1x FerriteBead_Small EMI filter, 1x D_Schottky_Small Schottky diode, 3x R resistors, and 2x C capacitors. The PI3USB4000AZM multiplexes USB data lines based on the USB_SEL signal for CC orientation detection. The USBLC6-2P6 protects D+/D- from ESD. The AP2171W controls VBUS power delivery with overcurrent protection.",
+        "InputNodes": "VBUS, GND",
+        "OutputNodes": "CC1, CC2, USB_SEL",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "1x FerriteBead_Small, 3x R, 1x AP2171W, 2x C, 1x D_Schottky_Small, 1x USBLC6-2P6, 1x PI3USB4000AZM",
+        "SubModuleName": "USB_C_INTERFACE"
+      },
+      "family": "Communication"
+    },
+    {
+      "task_id": "ose:249",
+      "public": {
+        "Id": "249",
+        "Level": "Medium",
+        "Type": "PowerManagement",
+        "Task": "Design an autonomous flame-effect LED lamp controller using exactly 1x ATtiny212-SS microcontroller, 6x WS2812B addressable RGB LEDs, 1x 74LVC1G17 Schmitt-trigger buffer, 7x C capacitors, 1x C_Polarized bulk capacitor, 7x R resistors, 1x D_Schottky reverse-polarity protection diode, and 1x SW_Push mode selection button. The ATtiny212 generates flame animation patterns on the WS2812B LED ring via single-wire serial (LED_DIN). The 74LVC1G17 buffers the data signal for signal integrity. The button cycles through animation modes. Charging status signals (~{CHRG}, ~{STBY}) connect from a Qi receiver.",
+        "InputNodes": "VCC, GND",
+        "OutputNodes": "LED_DIN, SSW, UPDI",
+        "InputVoltage": "5",
+        "OutputVoltage": "5",
+        "Components": "7x C, 1x C_Polarized, 7x R, 1x D_Schottky, 1x 74LVC1G17, 6x WS2812B, 1x ATtiny212-SS, 1x SW_Push",
+        "SubModuleName": "IGNIS_LED_LAMP"
+      },
+      "family": "PowerManagement"
+    },
+    {
+      "task_id": "ose:251",
+      "public": {
+        "Id": "251",
+        "Level": "Medium",
+        "Type": "HID",
+        "Task": "Design a 7-key macropad with LED indicators using exactly 1x Seeed Studio XIAO SAMD21 microcontroller, 7x SW_Push mechanical key switches, 6x 1N4148 anti-ghosting diodes, 4x LED status indicators, 4x MountingHole mounting holes, and 1x R current-limiting resistor. The keys are arranged in a 3-row matrix (Row1-Row3) scanned by the XIAO SAMD21. Each key (except one) has a 1N4148 diode for anti-ghosting in the matrix. LEDs indicate layer or mode status.",
+        "InputNodes": "+5V, GND",
+        "OutputNodes": "Row1, Row2, Row3",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "7x SW_Push, 4x LED, 4x MountingHole, 6x 1N4148, 1x Seeed Studio XIAO SAMD21, 1x R",
+        "SubModuleName": "HACKPAD_7KEY"
+      },
+      "family": "HID"
+    },
+    {
+      "task_id": "ose:258",
+      "public": {
+        "Id": "258",
+        "Level": "Medium",
+        "Type": "Audio",
+        "Task": "Design a Eurorack synthesizer module front panel interface using exactly 1x Eurorack_2x8_Power 16-pin Eurorack power connector, 2x Conn_02x05_Odd_Even 10-pin headers, 2x Conn_01x08_Pin 8-pin headers, 3x C_Polarized_US electrolytic capacitors, 1x RotaryEncoder_Switch rotary encoder with push switch, 2x R_Potentiometer potentiometers, 3x LED indicators, 1x SW_SPST toggle switch, 2x THONKICONN 3.5mm jack sockets, 3x R resistors, and 2x MountingHole mounting holes. The Eurorack power connector provides +12V/-12V/+5V rails. Potentiometers and encoder provide user parameter control. THONKICONN jacks carry CV/audio signals.",
+        "InputNodes": "+12V, GND",
+        "OutputNodes": "OUT",
+        "InputVoltage": "12",
+        "OutputVoltage": "5",
+        "Components": "3x C_Polarized_US, 1x Eurorack_2x8_Power, 2x Conn_02x05_Odd_Even, 2x MountingHole, 3x LED, 2x Conn_01x08_Pin, 1x SW_SPST, 2x R_Potentiometer, 3x R, 2x THONKICONN, 1x RotaryEncoder_Switch",
+        "SubModuleName": "EURORACK_SYNTH"
+      },
+      "family": "Audio"
+    },
+    {
+      "task_id": "ose:262",
+      "public": {
+        "Id": "262",
+        "Level": "Medium",
+        "Type": "Aerospace",
+        "Task": "Design a multi-output power management system for a cubesat computer using exactly 1x TPS65400RGZT quad-output DC-DC converter, 1x TPS7A4501DCQT LDO regulator, 1x NDS8434 P-channel MOSFET load switch, 1x IRLML2803TRPBF N-channel MOSFET, 6x R_Small feedback/configuration resistors, and 5x C_Small decoupling capacitors. The TPS65400 generates multiple regulated rails (3.3V, VDDD) from the solar panel bus. The TPS7A4501 provides a clean analog supply. MOSFETs enable/disable GPS (V_GPS) and RF (V_RF) subsystem power based on MCU control signals (GPS_EN, RF_EN). PGOOD indicates supply stability.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "GPS_EN, PGOOD, RF_EN",
+        "InputVoltage": "5",
+        "OutputVoltage": "3.3",
+        "Components": "6x R_Small, 5x C_Small, 1x NDS8434, 1x IRLML2803TRPBF, 1x TPS65400RGZT, 1x TPS7A4501DCQT",
+        "SubModuleName": "CUBESAT_PMIC"
+      },
+      "family": "Aerospace"
+    },
+    {
+      "task_id": "ose:263",
+      "public": {
+        "Id": "263",
+        "Level": "Medium",
+        "Type": "Sensing",
+        "Task": "Design a PIC16LF19156-based non-contact IR thermometer using exactly 1x PIC16LF19156-I_SP-PIC16LF19156-I_SP-NC_Thermometer-rescue microcontroller, 1x 1747-1747 MLX90614 IR temperature sensor module, 1x LCD-S401M16KR-LCD-S401M16KR segment LCD display, 2x C decoupling capacitors, 6x R resistors, 1x Q_PMOS_GDS P-channel power MOSFET, 1x Battery coin cell, 2x SW_Push push buttons, 1x LED backlight indicator, 1x Conn_01x06_Female 6-pin ICSP programming header, 1x Conn_01x04_Male 4-pin I2C connector, and 1x Conn_01x04_Female 4-pin connector. The PIC16LF19156 reads temperature from the MLX90614 via I2C and displays on the segment LCD. Push buttons trigger measurement (SW1) and mode selection (SW2). The PMOS controls battery power to the circuit for auto-shutdown.",
+        "InputNodes": "VIN, GND",
+        "OutputNodes": "I2C_SCL, LED, SW1",
+        "InputVoltage": "3",
+        "OutputVoltage": "3.3",
+        "Components": "1x PIC16LF19156-I_SP-PIC16LF19156-I_SP-NC_Thermometer-rescue, 1x 1747-1747, 1x LCD-S401M16KR-LCD-S401M16KR, 2x C, 1x Conn_01x06_Female, 2x SW_Push, 6x R, 1x Q_PMOS_GDS, 1x Battery, 1x Conn_01x04_Male, 1x Conn_01x04_Female, 1x LED",
+        "SubModuleName": "IR_THERMOMETER"
+      },
+      "family": "Sensing"
+    }
+  ]
+}

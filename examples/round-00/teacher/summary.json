@@ -1,0 +1,4145 @@
+{
+  "arm": "h0",
+  "candidate_id": "23aa99b2bb11184ed2fc8213b270b3181ccd0273cf474ed6fff97d5d030c4ab4",
+  "rows": [
+    {
+      "task_id": "pcbb:1",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 2842
+      },
+      "transport_calls": 4,
+      "input_tokens": 54962
+    },
+    {
+      "task_id": "pcbb:13",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6166
+      },
+      "transport_calls": 4,
+      "input_tokens": 56167
+    },
+    {
+      "task_id": "pcbb:11",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6575
+      },
+      "transport_calls": 4,
+      "input_tokens": 57308
+    },
+    {
+      "task_id": "pcbb:57",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 22140
+      },
+      "transport_calls": 4,
+      "input_tokens": 57509
+    },
+    {
+      "task_id": "pcbb:22",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 33631
+      },
+      "transport_calls": 4,
+      "input_tokens": 67192
+    },
+    {
+      "task_id": "pcbb:29",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11745
+      },
+      "transport_calls": 4,
+      "input_tokens": 57279
+    },
+    {
+      "task_id": "pcbb:12",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6065
+      },
+      "transport_calls": 4,
+      "input_tokens": 56153
+    },
+    {
+      "task_id": "pcbb:19",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26069
+      },
+      "transport_calls": 4,
+      "input_tokens": 62918
+    },
+    {
+      "task_id": "pcbb:62",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 30535
+      },
+      "transport_calls": 4,
+      "input_tokens": 61685
+    },
+    {
+      "task_id": "pcbb:32",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5461
+      },
+      "transport_calls": 4,
+      "input_tokens": 57276
+    },
+    {
+      "task_id": "pcbb:58",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7588
+      },
+      "transport_calls": 4,
+      "input_tokens": 56076
+    },
+    {
+      "task_id": "pcbb:23",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 32816
+      },
+      "transport_calls": 4,
+      "input_tokens": 62785
+    },
+    {
+      "task_id": "pcbb:41",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3769
+      },
+      "transport_calls": 4,
+      "input_tokens": 55715
+    },
+    {
+      "task_id": "pcbb:24",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9738
+      },
+      "transport_calls": 4,
+      "input_tokens": 56137
+    },
+    {
+      "task_id": "pcbb:14",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5215
+      },
+      "transport_calls": 4,
+      "input_tokens": 57124
+    },
+    {
+      "task_id": "pcbb:31",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8555
+      },
+      "transport_calls": 4,
+      "input_tokens": 56477
+    },
+    {
+      "task_id": "pcbb:5",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4009
+      },
+      "transport_calls": 4,
+      "input_tokens": 55418
+    },
+    {
+      "task_id": "pcbb:2",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12606
+      },
+      "transport_calls": 4,
+      "input_tokens": 55978
+    },
+    {
+      "task_id": "pcbb:64",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 35357
+      },
+      "transport_calls": 4,
+      "input_tokens": 66411
+    },
+    {
+      "task_id": "pcbb:60",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12362
+      },
+      "transport_calls": 4,
+      "input_tokens": 56043
+    },
+    {
+      "task_id": "pcbb:37",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6271
+      },
+      "transport_calls": 4,
+      "input_tokens": 55818
+    },
+    {
+      "task_id": "pcbb:7",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5540
+      },
+      "transport_calls": 4,
+      "input_tokens": 55929
+    },
+    {
+      "task_id": "pcbb:43",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6534
+      },
+      "transport_calls": 4,
+      "input_tokens": 56353
+    },
+    {
+      "task_id": "pcbb:25",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7362
+      },
+      "transport_calls": 4,
+      "input_tokens": 56375
+    },
+    {
+      "task_id": "pcbb:50",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 31397
+      },
+      "transport_calls": 4,
+      "input_tokens": 61478
+    },
+    {
+      "task_id": "pcbb:9",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8381
+      },
+      "transport_calls": 4,
+      "input_tokens": 57101
+    },
+    {
+      "task_id": "pcbb:51",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18685
+      },
+      "transport_calls": 4,
+      "input_tokens": 59301
+    },
+    {
+      "task_id": "pcbb:35",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10591
+      },
+      "transport_calls": 4,
+      "input_tokens": 58103
+    },
+    {
+      "task_id": "pcbb:8",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6521
+      },
+      "transport_calls": 4,
+      "input_tokens": 57037
+    },
+    {
+      "task_id": "pcbb:65",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 37808
+      },
+      "transport_calls": 4,
+      "input_tokens": 63357
+    },
+    {
+      "task_id": "pcbb:16",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18440
+      },
+      "transport_calls": 4,
+      "input_tokens": 57490
+    },
+    {
+      "task_id": "pcbb:59",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11412
+      },
+      "transport_calls": 4,
+      "input_tokens": 57533
+    },
+    {
+      "task_id": "pcbb:17",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 32146
+      },
+      "transport_calls": 4,
+      "input_tokens": 59788
+    },
+    {
+      "task_id": "pcbb:30",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3100
+      },
+      "transport_calls": 4,
+      "input_tokens": 55518
+    },
+    {
+      "task_id": "pcbb:28",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6775
+      },
+      "transport_calls": 4,
+      "input_tokens": 55682
+    },
+    {
+      "task_id": "pcbb:47",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 22121
+      },
+      "transport_calls": 4,
+      "input_tokens": 60252
+    },
+    {
+      "task_id": "pcbb:54",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 21846
+      },
+      "transport_calls": 4,
+      "input_tokens": 58761
+    },
+    {
+      "task_id": "pcbb:44",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9926
+      },
+      "transport_calls": 4,
+      "input_tokens": 56626
+    },
+    {
+      "task_id": "pcbb:36",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7990
+      },
+      "transport_calls": 4,
+      "input_tokens": 55776
+    },
+    {
+      "task_id": "pcbb:3",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7464
+      },
+      "transport_calls": 4,
+      "input_tokens": 56497
+    },
+    {
+      "task_id": "pcbb:26",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4560
+      },
+      "transport_calls": 4,
+      "input_tokens": 55244
+    },
+    {
+      "task_id": "pcbb:52",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 15379
+      },
+      "transport_calls": 4,
+      "input_tokens": 58579
+    },
+    {
+      "task_id": "pcbb:15",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5229
+      },
+      "transport_calls": 4,
+      "input_tokens": 56249
+    },
+    {
+      "task_id": "pcbb:27",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 13088
+      },
+      "transport_calls": 4,
+      "input_tokens": 57299
+    },
+    {
+      "task_id": "pcbb:20",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 47268
+      },
+      "transport_calls": 4,
+      "input_tokens": 71528
+    },
+    {
+      "task_id": "pcbb:21",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 32642
+      },
+      "transport_calls": 4,
+      "input_tokens": 62430
+    },
+    {
+      "task_id": "pcbb:10",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5830
+      },
+      "transport_calls": 4,
+      "input_tokens": 56990
+    },
+    {
+      "task_id": "pcbb:6",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5144
+      },
+      "transport_calls": 4,
+      "input_tokens": 55728
+    },
+    {
+      "task_id": "pcbb:40",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11109
+      },
+      "transport_calls": 4,
+      "input_tokens": 56908
+    },
+    {
+      "task_id": "pcbb:18",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 42853
+      },
+      "transport_calls": 4,
+      "input_tokens": 60261
+    },
+    {
+      "task_id": "pcbb:4",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6768
+      },
+      "transport_calls": 4,
+      "input_tokens": 55433
+    },
+    {
+      "task_id": "pcbb:45",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12648
+      },
+      "transport_calls": 4,
+      "input_tokens": 56714
+    },
+    {
+      "task_id": "pcbb:38",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9354
+      },
+      "transport_calls": 4,
+      "input_tokens": 56457
+    },
+    {
+      "task_id": "pcbb:55",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 40835
+      },
+      "transport_calls": 4,
+      "input_tokens": 60393
+    },
+    {
+      "task_id": "pcbb:56",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 17497
+      },
+      "transport_calls": 4,
+      "input_tokens": 58458
+    },
+    {
+      "task_id": "pcbb:42",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4846
+      },
+      "transport_calls": 4,
+      "input_tokens": 56222
+    },
+    {
+      "task_id": "pcbb:34",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 15404
+      },
+      "transport_calls": 4,
+      "input_tokens": 58754
+    },
+    {
+      "task_id": "pcbb:61",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 16081
+      },
+      "transport_calls": 4,
+      "input_tokens": 56536
+    },
+    {
+      "task_id": "pcbb:46",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9572
+      },
+      "transport_calls": 4,
+      "input_tokens": 57435
+    },
+    {
+      "task_id": "pcbb:33",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3664
+      },
+      "transport_calls": 4,
+      "input_tokens": 55563
+    },
+    {
+      "task_id": "pcbb:49",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 25584
+      },
+      "transport_calls": 4,
+      "input_tokens": 58244
+    },
+    {
+      "task_id": "pcbb:39",
+      "repeat": 0,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12988
+      },
+      "transport_calls": 4,
+      "input_tokens": 57313
+    },
+    {
+      "task_id": "pcbb:1",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3499
+      },
+      "transport_calls": 4,
+      "input_tokens": 55404
+    },
+    {
+      "task_id": "pcbb:13",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8411
+      },
+      "transport_calls": 4,
+      "input_tokens": 55526
+    },
+    {
+      "task_id": "pcbb:11",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10839
+      },
+      "transport_calls": 4,
+      "input_tokens": 57918
+    },
+    {
+      "task_id": "pcbb:57",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 17120
+      },
+      "transport_calls": 4,
+      "input_tokens": 58868
+    },
+    {
+      "task_id": "pcbb:22",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 42877
+      },
+      "transport_calls": 4,
+      "input_tokens": 65012
+    },
+    {
+      "task_id": "pcbb:29",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 30182
+      },
+      "transport_calls": 4,
+      "input_tokens": 57602
+    },
+    {
+      "task_id": "pcbb:12",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8447
+      },
+      "transport_calls": 4,
+      "input_tokens": 57178
+    },
+    {
+      "task_id": "pcbb:19",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 35754
+      },
+      "transport_calls": 4,
+      "input_tokens": 62487
+    },
+    {
+      "task_id": "pcbb:62",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 32527
+      },
+      "transport_calls": 4,
+      "input_tokens": 60702
+    },
+    {
+      "task_id": "pcbb:32",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5291
+      },
+      "transport_calls": 4,
+      "input_tokens": 56837
+    },
+    {
+      "task_id": "pcbb:58",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9388
+      },
+      "transport_calls": 4,
+      "input_tokens": 56170
+    },
+    {
+      "task_id": "pcbb:23",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 25757
+      },
+      "transport_calls": 4,
+      "input_tokens": 62071
+    },
+    {
+      "task_id": "pcbb:41",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6090
+      },
+      "transport_calls": 4,
+      "input_tokens": 56589
+    },
+    {
+      "task_id": "pcbb:24",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8715
+      },
+      "transport_calls": 4,
+      "input_tokens": 56530
+    },
+    {
+      "task_id": "pcbb:14",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6586
+      },
+      "transport_calls": 4,
+      "input_tokens": 57242
+    },
+    {
+      "task_id": "pcbb:31",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6530
+      },
+      "transport_calls": 4,
+      "input_tokens": 56217
+    },
+    {
+      "task_id": "pcbb:5",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3500
+      },
+      "transport_calls": 4,
+      "input_tokens": 55824
+    },
+    {
+      "task_id": "pcbb:2",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11030
+      },
+      "transport_calls": 4,
+      "input_tokens": 56321
+    },
+    {
+      "task_id": "pcbb:64",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 42483
+      },
+      "transport_calls": 4,
+      "input_tokens": 65727
+    },
+    {
+      "task_id": "pcbb:60",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11727
+      },
+      "transport_calls": 4,
+      "input_tokens": 57229
+    },
+    {
+      "task_id": "pcbb:37",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3795
+      },
+      "transport_calls": 4,
+      "input_tokens": 56362
+    },
+    {
+      "task_id": "pcbb:7",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5380
+      },
+      "transport_calls": 4,
+      "input_tokens": 56202
+    },
+    {
+      "task_id": "pcbb:43",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5871
+      },
+      "transport_calls": 4,
+      "input_tokens": 55898
+    },
+    {
+      "task_id": "pcbb:25",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7423
+      },
+      "transport_calls": 4,
+      "input_tokens": 55796
+    },
+    {
+      "task_id": "pcbb:50",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 34060
+      },
+      "transport_calls": 4,
+      "input_tokens": 62621
+    },
+    {
+      "task_id": "pcbb:9",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8972
+      },
+      "transport_calls": 4,
+      "input_tokens": 56508
+    },
+    {
+      "task_id": "pcbb:51",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 14552
+      },
+      "transport_calls": 4,
+      "input_tokens": 59521
+    },
+    {
+      "task_id": "pcbb:35",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 14448
+      },
+      "transport_calls": 4,
+      "input_tokens": 59482
+    },
+    {
+      "task_id": "pcbb:8",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6723
+      },
+      "transport_calls": 4,
+      "input_tokens": 56716
+    },
+    {
+      "task_id": "pcbb:65",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 30437
+      },
+      "transport_calls": 4,
+      "input_tokens": 62628
+    },
+    {
+      "task_id": "pcbb:16",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18198
+      },
+      "transport_calls": 4,
+      "input_tokens": 57008
+    },
+    {
+      "task_id": "pcbb:59",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 14215
+      },
+      "transport_calls": 4,
+      "input_tokens": 58848
+    },
+    {
+      "task_id": "pcbb:17",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26448
+      },
+      "transport_calls": 4,
+      "input_tokens": 61165
+    },
+    {
+      "task_id": "pcbb:30",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4013
+      },
+      "transport_calls": 4,
+      "input_tokens": 55723
+    },
+    {
+      "task_id": "pcbb:28",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4836
+      },
+      "transport_calls": 4,
+      "input_tokens": 56442
+    },
+    {
+      "task_id": "pcbb:47",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18765
+      },
+      "transport_calls": 4,
+      "input_tokens": 59677
+    },
+    {
+      "task_id": "pcbb:54",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 19938
+      },
+      "transport_calls": 4,
+      "input_tokens": 59127
+    },
+    {
+      "task_id": "pcbb:44",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11963
+      },
+      "transport_calls": 4,
+      "input_tokens": 56849
+    },
+    {
+      "task_id": "pcbb:36",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7775
+      },
+      "transport_calls": 4,
+      "input_tokens": 55870
+    },
+    {
+      "task_id": "pcbb:3",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6208
+      },
+      "transport_calls": 4,
+      "input_tokens": 56267
+    },
+    {
+      "task_id": "pcbb:26",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7210
+      },
+      "transport_calls": 4,
+      "input_tokens": 55187
+    },
+    {
+      "task_id": "pcbb:52",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18498
+      },
+      "transport_calls": 4,
+      "input_tokens": 58435
+    },
+    {
+      "task_id": "pcbb:15",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6118
+      },
+      "transport_calls": 4,
+      "input_tokens": 56791
+    },
+    {
+      "task_id": "pcbb:27",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7523
+      },
+      "transport_calls": 4,
+      "input_tokens": 56259
+    },
+    {
+      "task_id": "pcbb:20",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 44187
+      },
+      "transport_calls": 4,
+      "input_tokens": 67650
+    },
+    {
+      "task_id": "pcbb:21",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 41295
+      },
+      "transport_calls": 4,
+      "input_tokens": 61916
+    },
+    {
+      "task_id": "pcbb:10",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7647
+      },
+      "transport_calls": 4,
+      "input_tokens": 57251
+    },
+    {
+      "task_id": "pcbb:6",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7852
+      },
+      "transport_calls": 4,
+      "input_tokens": 56033
+    },
+    {
+      "task_id": "pcbb:40",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 13002
+      },
+      "transport_calls": 4,
+      "input_tokens": 57819
+    },
+    {
+      "task_id": "pcbb:18",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26833
+      },
+      "transport_calls": 4,
+      "input_tokens": 59499
+    },
+    {
+      "task_id": "pcbb:4",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9648
+      },
+      "transport_calls": 4,
+      "input_tokens": 55399
+    },
+    {
+      "task_id": "pcbb:45",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 15137
+      },
+      "transport_calls": 4,
+      "input_tokens": 56595
+    },
+    {
+      "task_id": "pcbb:38",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8300
+      },
+      "transport_calls": 4,
+      "input_tokens": 56091
+    },
+    {
+      "task_id": "pcbb:55",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 38410
+      },
+      "transport_calls": 4,
+      "input_tokens": 66424
+    },
+    {
+      "task_id": "pcbb:56",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 15126
+      },
+      "transport_calls": 4,
+      "input_tokens": 58419
+    },
+    {
+      "task_id": "pcbb:42",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4347
+      },
+      "transport_calls": 4,
+      "input_tokens": 56093
+    },
+    {
+      "task_id": "pcbb:34",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18334
+      },
+      "transport_calls": 4,
+      "input_tokens": 58200
+    },
+    {
+      "task_id": "pcbb:61",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 16154
+      },
+      "transport_calls": 4,
+      "input_tokens": 57284
+    },
+    {
+      "task_id": "pcbb:46",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11738
+      },
+      "transport_calls": 4,
+      "input_tokens": 57915
+    },
+    {
+      "task_id": "pcbb:33",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3149
+      },
+      "transport_calls": 4,
+      "input_tokens": 55331
+    },
+    {
+      "task_id": "pcbb:49",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 19531
+      },
+      "transport_calls": 4,
+      "input_tokens": 58145
+    },
+    {
+      "task_id": "pcbb:39",
+      "repeat": 1,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11174
+      },
+      "transport_calls": 4,
+      "input_tokens": 57238
+    },
+    {
+      "task_id": "pcbb:1",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4175
+      },
+      "transport_calls": 4,
+      "input_tokens": 55244
+    },
+    {
+      "task_id": "pcbb:13",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7032
+      },
+      "transport_calls": 4,
+      "input_tokens": 55891
+    },
+    {
+      "task_id": "pcbb:11",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9598
+      },
+      "transport_calls": 4,
+      "input_tokens": 57591
+    },
+    {
+      "task_id": "pcbb:57",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 19820
+      },
+      "transport_calls": 4,
+      "input_tokens": 58312
+    },
+    {
+      "task_id": "pcbb:22",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 48975
+      },
+      "transport_calls": 4,
+      "input_tokens": 66565
+    },
+    {
+      "task_id": "pcbb:29",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18158
+      },
+      "transport_calls": 4,
+      "input_tokens": 56791
+    },
+    {
+      "task_id": "pcbb:12",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7575
+      },
+      "transport_calls": 4,
+      "input_tokens": 57116
+    },
+    {
+      "task_id": "pcbb:19",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 35922
+      },
+      "transport_calls": 4,
+      "input_tokens": 61765
+    },
+    {
+      "task_id": "pcbb:62",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26215
+      },
+      "transport_calls": 4,
+      "input_tokens": 61191
+    },
+    {
+      "task_id": "pcbb:32",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5665
+      },
+      "transport_calls": 4,
+      "input_tokens": 56696
+    },
+    {
+      "task_id": "pcbb:58",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5763
+      },
+      "transport_calls": 4,
+      "input_tokens": 56063
+    },
+    {
+      "task_id": "pcbb:23",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 37922
+      },
+      "transport_calls": 4,
+      "input_tokens": 62913
+    },
+    {
+      "task_id": "pcbb:41",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4369
+      },
+      "transport_calls": 4,
+      "input_tokens": 56963
+    },
+    {
+      "task_id": "pcbb:24",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7283
+      },
+      "transport_calls": 4,
+      "input_tokens": 56181
+    },
+    {
+      "task_id": "pcbb:14",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5562
+      },
+      "transport_calls": 4,
+      "input_tokens": 56848
+    },
+    {
+      "task_id": "pcbb:31",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6204
+      },
+      "transport_calls": 4,
+      "input_tokens": 56386
+    },
+    {
+      "task_id": "pcbb:5",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 2570
+      },
+      "transport_calls": 4,
+      "input_tokens": 55226
+    },
+    {
+      "task_id": "pcbb:2",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8107
+      },
+      "transport_calls": 4,
+      "input_tokens": 55822
+    },
+    {
+      "task_id": "pcbb:64",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 46645
+      },
+      "transport_calls": 4,
+      "input_tokens": 66538
+    },
+    {
+      "task_id": "pcbb:60",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9657
+      },
+      "transport_calls": 4,
+      "input_tokens": 56403
+    },
+    {
+      "task_id": "pcbb:37",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5419
+      },
+      "transport_calls": 4,
+      "input_tokens": 56699
+    },
+    {
+      "task_id": "pcbb:7",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4826
+      },
+      "transport_calls": 4,
+      "input_tokens": 56214
+    },
+    {
+      "task_id": "pcbb:43",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7160
+      },
+      "transport_calls": 4,
+      "input_tokens": 56411
+    },
+    {
+      "task_id": "pcbb:25",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7411
+      },
+      "transport_calls": 4,
+      "input_tokens": 55734
+    },
+    {
+      "task_id": "pcbb:50",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 28063
+      },
+      "transport_calls": 4,
+      "input_tokens": 60915
+    },
+    {
+      "task_id": "pcbb:9",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8220
+      },
+      "transport_calls": 4,
+      "input_tokens": 57733
+    },
+    {
+      "task_id": "pcbb:51",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 25597
+      },
+      "transport_calls": 4,
+      "input_tokens": 59064
+    },
+    {
+      "task_id": "pcbb:35",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12592
+      },
+      "transport_calls": 4,
+      "input_tokens": 57652
+    },
+    {
+      "task_id": "pcbb:8",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9330
+      },
+      "transport_calls": 4,
+      "input_tokens": 56343
+    },
+    {
+      "task_id": "pcbb:65",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 15371
+      },
+      "transport_calls": 4,
+      "input_tokens": 61884
+    },
+    {
+      "task_id": "pcbb:16",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18433
+      },
+      "transport_calls": 4,
+      "input_tokens": 57031
+    },
+    {
+      "task_id": "pcbb:59",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12306
+      },
+      "transport_calls": 4,
+      "input_tokens": 58485
+    },
+    {
+      "task_id": "pcbb:17",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 25932
+      },
+      "transport_calls": 4,
+      "input_tokens": 59701
+    },
+    {
+      "task_id": "pcbb:30",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4061
+      },
+      "transport_calls": 4,
+      "input_tokens": 55530
+    },
+    {
+      "task_id": "pcbb:28",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4906
+      },
+      "transport_calls": 4,
+      "input_tokens": 55506
+    },
+    {
+      "task_id": "pcbb:47",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 19362
+      },
+      "transport_calls": 4,
+      "input_tokens": 58885
+    },
+    {
+      "task_id": "pcbb:54",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 17110
+      },
+      "transport_calls": 4,
+      "input_tokens": 58650
+    },
+    {
+      "task_id": "pcbb:44",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12096
+      },
+      "transport_calls": 4,
+      "input_tokens": 56749
+    },
+    {
+      "task_id": "pcbb:36",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6480
+      },
+      "transport_calls": 4,
+      "input_tokens": 55697
+    },
+    {
+      "task_id": "pcbb:3",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4682
+      },
+      "transport_calls": 4,
+      "input_tokens": 56094
+    },
+    {
+      "task_id": "pcbb:26",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4469
+      },
+      "transport_calls": 4,
+      "input_tokens": 55551
+    },
+    {
+      "task_id": "pcbb:52",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12997
+      },
+      "transport_calls": 4,
+      "input_tokens": 57599
+    },
+    {
+      "task_id": "pcbb:15",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6651
+      },
+      "transport_calls": 4,
+      "input_tokens": 56132
+    },
+    {
+      "task_id": "pcbb:27",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6456
+      },
+      "transport_calls": 4,
+      "input_tokens": 56574
+    },
+    {
+      "task_id": "pcbb:20",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 40844
+      },
+      "transport_calls": 4,
+      "input_tokens": 65853
+    },
+    {
+      "task_id": "pcbb:21",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 31152
+      },
+      "transport_calls": 4,
+      "input_tokens": 60519
+    },
+    {
+      "task_id": "pcbb:10",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10109
+      },
+      "transport_calls": 4,
+      "input_tokens": 57312
+    },
+    {
+      "task_id": "pcbb:6",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4748
+      },
+      "transport_calls": 4,
+      "input_tokens": 55550
+    },
+    {
+      "task_id": "pcbb:40",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12244
+      },
+      "transport_calls": 4,
+      "input_tokens": 57473
+    },
+    {
+      "task_id": "pcbb:18",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 27460
+      },
+      "transport_calls": 4,
+      "input_tokens": 60618
+    },
+    {
+      "task_id": "pcbb:4",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8429
+      },
+      "transport_calls": 4,
+      "input_tokens": 55985
+    },
+    {
+      "task_id": "pcbb:45",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10998
+      },
+      "transport_calls": 4,
+      "input_tokens": 56826
+    },
+    {
+      "task_id": "pcbb:38",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10746
+      },
+      "transport_calls": 4,
+      "input_tokens": 56148
+    },
+    {
+      "task_id": "pcbb:55",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 41056
+      },
+      "transport_calls": 4,
+      "input_tokens": 65623
+    },
+    {
+      "task_id": "pcbb:56",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 17553
+      },
+      "transport_calls": 4,
+      "input_tokens": 56625
+    },
+    {
+      "task_id": "pcbb:42",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6502
+      },
+      "transport_calls": 4,
+      "input_tokens": 56719
+    },
+    {
+      "task_id": "pcbb:34",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11781
+      },
+      "transport_calls": 4,
+      "input_tokens": 58241
+    },
+    {
+      "task_id": "pcbb:61",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12036
+      },
+      "transport_calls": 4,
+      "input_tokens": 56832
+    },
+    {
+      "task_id": "pcbb:46",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11947
+      },
+      "transport_calls": 4,
+      "input_tokens": 57365
+    },
+    {
+      "task_id": "pcbb:33",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3494
+      },
+      "transport_calls": 4,
+      "input_tokens": 55463
+    },
+    {
+      "task_id": "pcbb:49",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 15655
+      },
+      "transport_calls": 4,
+      "input_tokens": 59165
+    },
+    {
+      "task_id": "pcbb:39",
+      "repeat": 2,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 13940
+      },
+      "transport_calls": 4,
+      "input_tokens": 57138
+    },
+    {
+      "task_id": "pcbb:1",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3168
+      },
+      "transport_calls": 4,
+      "input_tokens": 55592
+    },
+    {
+      "task_id": "pcbb:13",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7990
+      },
+      "transport_calls": 4,
+      "input_tokens": 55817
+    },
+    {
+      "task_id": "pcbb:11",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8946
+      },
+      "transport_calls": 4,
+      "input_tokens": 57555
+    },
+    {
+      "task_id": "pcbb:57",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 16048
+      },
+      "transport_calls": 4,
+      "input_tokens": 57767
+    },
+    {
+      "task_id": "pcbb:22",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 22961
+      },
+      "transport_calls": 4,
+      "input_tokens": 64501
+    },
+    {
+      "task_id": "pcbb:29",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26509
+      },
+      "transport_calls": 4,
+      "input_tokens": 56586
+    },
+    {
+      "task_id": "pcbb:12",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10046
+      },
+      "transport_calls": 4,
+      "input_tokens": 56992
+    },
+    {
+      "task_id": "pcbb:19",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 30331
+      },
+      "transport_calls": 4,
+      "input_tokens": 63218
+    },
+    {
+      "task_id": "pcbb:62",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26024
+      },
+      "transport_calls": 4,
+      "input_tokens": 60096
+    },
+    {
+      "task_id": "pcbb:32",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9000
+      },
+      "transport_calls": 4,
+      "input_tokens": 56340
+    },
+    {
+      "task_id": "pcbb:58",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7470
+      },
+      "transport_calls": 4,
+      "input_tokens": 55916
+    },
+    {
+      "task_id": "pcbb:23",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 47589
+      },
+      "transport_calls": 4,
+      "input_tokens": 64188
+    },
+    {
+      "task_id": "pcbb:41",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6450
+      },
+      "transport_calls": 4,
+      "input_tokens": 56418
+    },
+    {
+      "task_id": "pcbb:24",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9016
+      },
+      "transport_calls": 4,
+      "input_tokens": 55666
+    },
+    {
+      "task_id": "pcbb:14",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7701
+      },
+      "transport_calls": 4,
+      "input_tokens": 57326
+    },
+    {
+      "task_id": "pcbb:31",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6750
+      },
+      "transport_calls": 4,
+      "input_tokens": 56602
+    },
+    {
+      "task_id": "pcbb:5",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 2708
+      },
+      "transport_calls": 4,
+      "input_tokens": 55571
+    },
+    {
+      "task_id": "pcbb:2",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8032
+      },
+      "transport_calls": 4,
+      "input_tokens": 56347
+    },
+    {
+      "task_id": "pcbb:64",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 43412
+      },
+      "transport_calls": 4,
+      "input_tokens": 66676
+    },
+    {
+      "task_id": "pcbb:60",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10004
+      },
+      "transport_calls": 4,
+      "input_tokens": 56769
+    },
+    {
+      "task_id": "pcbb:37",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4929
+      },
+      "transport_calls": 4,
+      "input_tokens": 56177
+    },
+    {
+      "task_id": "pcbb:7",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5086
+      },
+      "transport_calls": 4,
+      "input_tokens": 56038
+    },
+    {
+      "task_id": "pcbb:43",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4595
+      },
+      "transport_calls": 4,
+      "input_tokens": 55936
+    },
+    {
+      "task_id": "pcbb:25",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9929
+      },
+      "transport_calls": 4,
+      "input_tokens": 56179
+    },
+    {
+      "task_id": "pcbb:50",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 35982
+      },
+      "transport_calls": 4,
+      "input_tokens": 62933
+    },
+    {
+      "task_id": "pcbb:9",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7494
+      },
+      "transport_calls": 4,
+      "input_tokens": 57159
+    },
+    {
+      "task_id": "pcbb:51",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 21620
+      },
+      "transport_calls": 4,
+      "input_tokens": 58956
+    },
+    {
+      "task_id": "pcbb:35",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 13898
+      },
+      "transport_calls": 4,
+      "input_tokens": 57621
+    },
+    {
+      "task_id": "pcbb:8",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8279
+      },
+      "transport_calls": 4,
+      "input_tokens": 56278
+    },
+    {
+      "task_id": "pcbb:65",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26588
+      },
+      "transport_calls": 4,
+      "input_tokens": 62269
+    },
+    {
+      "task_id": "pcbb:16",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 22124
+      },
+      "transport_calls": 4,
+      "input_tokens": 57691
+    },
+    {
+      "task_id": "pcbb:59",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 14089
+      },
+      "transport_calls": 4,
+      "input_tokens": 57846
+    },
+    {
+      "task_id": "pcbb:17",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 23117
+      },
+      "transport_calls": 4,
+      "input_tokens": 61223
+    },
+    {
+      "task_id": "pcbb:30",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3676
+      },
+      "transport_calls": 4,
+      "input_tokens": 55623
+    },
+    {
+      "task_id": "pcbb:28",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3395
+      },
+      "transport_calls": 4,
+      "input_tokens": 56037
+    },
+    {
+      "task_id": "pcbb:47",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 22486
+      },
+      "transport_calls": 4,
+      "input_tokens": 59254
+    },
+    {
+      "task_id": "pcbb:54",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 17825
+      },
+      "transport_calls": 4,
+      "input_tokens": 58021
+    },
+    {
+      "task_id": "pcbb:44",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 13123
+      },
+      "transport_calls": 4,
+      "input_tokens": 56506
+    },
+    {
+      "task_id": "pcbb:36",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6233
+      },
+      "transport_calls": 4,
+      "input_tokens": 55450
+    },
+    {
+      "task_id": "pcbb:3",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7564
+      },
+      "transport_calls": 4,
+      "input_tokens": 56525
+    },
+    {
+      "task_id": "pcbb:26",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6257
+      },
+      "transport_calls": 4,
+      "input_tokens": 55758
+    },
+    {
+      "task_id": "pcbb:52",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 20008
+      },
+      "transport_calls": 4,
+      "input_tokens": 58569
+    },
+    {
+      "task_id": "pcbb:15",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4246
+      },
+      "transport_calls": 4,
+      "input_tokens": 56166
+    },
+    {
+      "task_id": "pcbb:27",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10532
+      },
+      "transport_calls": 4,
+      "input_tokens": 57076
+    },
+    {
+      "task_id": "pcbb:20",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 49152
+      },
+      "transport_calls": 4,
+      "input_tokens": 73205
+    },
+    {
+      "task_id": "pcbb:21",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 34199
+      },
+      "transport_calls": 4,
+      "input_tokens": 60398
+    },
+    {
+      "task_id": "pcbb:10",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8502
+      },
+      "transport_calls": 4,
+      "input_tokens": 57822
+    },
+    {
+      "task_id": "pcbb:6",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9770
+      },
+      "transport_calls": 4,
+      "input_tokens": 56644
+    },
+    {
+      "task_id": "pcbb:40",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10440
+      },
+      "transport_calls": 4,
+      "input_tokens": 57041
+    },
+    {
+      "task_id": "pcbb:18",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 26078
+      },
+      "transport_calls": 4,
+      "input_tokens": 59067
+    },
+    {
+      "task_id": "pcbb:4",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10295
+      },
+      "transport_calls": 4,
+      "input_tokens": 55942
+    },
+    {
+      "task_id": "pcbb:45",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 13069
+      },
+      "transport_calls": 4,
+      "input_tokens": 56654
+    },
+    {
+      "task_id": "pcbb:38",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9370
+      },
+      "transport_calls": 4,
+      "input_tokens": 56276
+    },
+    {
+      "task_id": "pcbb:55",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 47878
+      },
+      "transport_calls": 4,
+      "input_tokens": 66332
+    },
+    {
+      "task_id": "pcbb:56",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 20079
+      },
+      "transport_calls": 4,
+      "input_tokens": 57957
+    },
+    {
+      "task_id": "pcbb:42",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5976
+      },
+      "transport_calls": 4,
+      "input_tokens": 56789
+    },
+    {
+      "task_id": "pcbb:34",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 14894
+      },
+      "transport_calls": 4,
+      "input_tokens": 56955
+    },
+    {
+      "task_id": "pcbb:61",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11910
+      },
+      "transport_calls": 4,
+      "input_tokens": 56733
+    },
+    {
+      "task_id": "pcbb:46",
+      "repeat": 3,
+      "status": "ambiguous_execution",
+      "eligible": false,
+      "usage": {
+        "model_calls": 1,
+        "verifier_calls": 0,
+        "output_tokens": 0
+      },
+      "transport_calls": 1,
+      "input_tokens": 0
+    },
+    {
+      "task_id": "pcbb:33",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3668
+      },
+      "transport_calls": 4,
+      "input_tokens": 55227
+    },
+    {
+      "task_id": "pcbb:49",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 24503
+      },
+      "transport_calls": 4,
+      "input_tokens": 59293
+    },
+    {
+      "task_id": "pcbb:39",
+      "repeat": 3,
+      "status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11886
+      },
+      "transport_calls": 4,
+      "input_tokens": 57050
+    },
+    {
+      "task_id": "pcbb:1",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4039
+      },
+      "transport_calls": 4,
+      "input_tokens": 55415
+    },
+    {
+      "task_id": "pcbb:13",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7729
+      },
+      "transport_calls": 4,
+      "input_tokens": 55461
+    },
+    {
+      "task_id": "pcbb:11",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7595
+      },
+      "transport_calls": 4,
+      "input_tokens": 57369
+    },
+    {
+      "task_id": "pcbb:57",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 18190
+      },
+      "transport_calls": 4,
+      "input_tokens": 56913
+    },
+    {
+      "task_id": "pcbb:22",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 45156
+      },
+      "transport_calls": 4,
+      "input_tokens": 67954
+    },
+    {
+      "task_id": "pcbb:29",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 10005
+      },
+      "transport_calls": 4,
+      "input_tokens": 56161
+    },
+    {
+      "task_id": "pcbb:12",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7991
+      },
+      "transport_calls": 4,
+      "input_tokens": 56543
+    },
+    {
+      "task_id": "pcbb:19",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 34020
+      },
+      "transport_calls": 4,
+      "input_tokens": 64621
+    },
+    {
+      "task_id": "pcbb:62",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 34922
+      },
+      "transport_calls": 4,
+      "input_tokens": 60140
+    },
+    {
+      "task_id": "pcbb:32",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7238
+      },
+      "transport_calls": 4,
+      "input_tokens": 56832
+    },
+    {
+      "task_id": "pcbb:58",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11567
+      },
+      "transport_calls": 4,
+      "input_tokens": 56541
+    },
+    {
+      "task_id": "pcbb:23",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 36546
+      },
+      "transport_calls": 4,
+      "input_tokens": 64535
+    },
+    {
+      "task_id": "pcbb:41",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4721
+      },
+      "transport_calls": 4,
+      "input_tokens": 56239
+    },
+    {
+      "task_id": "pcbb:24",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6631
+      },
+      "transport_calls": 4,
+      "input_tokens": 56071
+    },
+    {
+      "task_id": "pcbb:14",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4829
+      },
+      "transport_calls": 4,
+      "input_tokens": 56781
+    },
+    {
+      "task_id": "pcbb:31",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5055
+      },
+      "transport_calls": 4,
+      "input_tokens": 55867
+    },
+    {
+      "task_id": "pcbb:5",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3930
+      },
+      "transport_calls": 4,
+      "input_tokens": 56302
+    },
+    {
+      "task_id": "pcbb:2",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11465
+      },
+      "transport_calls": 4,
+      "input_tokens": 56441
+    },
+    {
+      "task_id": "pcbb:64",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 43908
+      },
+      "transport_calls": 4,
+      "input_tokens": 66795
+    },
+    {
+      "task_id": "pcbb:60",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12163
+      },
+      "transport_calls": 4,
+      "input_tokens": 57263
+    },
+    {
+      "task_id": "pcbb:37",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3579
+      },
+      "transport_calls": 4,
+      "input_tokens": 56043
+    },
+    {
+      "task_id": "pcbb:7",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4788
+      },
+      "transport_calls": 4,
+      "input_tokens": 55946
+    },
+    {
+      "task_id": "pcbb:43",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3262
+      },
+      "transport_calls": 4,
+      "input_tokens": 56152
+    },
+    {
+      "task_id": "pcbb:25",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9178
+      },
+      "transport_calls": 4,
+      "input_tokens": 55992
+    },
+    {
+      "task_id": "pcbb:50",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 36542
+      },
+      "transport_calls": 4,
+      "input_tokens": 62718
+    },
+    {
+      "task_id": "pcbb:9",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6807
+      },
+      "transport_calls": 4,
+      "input_tokens": 56588
+    },
+    {
+      "task_id": "pcbb:51",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 27082
+      },
+      "transport_calls": 4,
+      "input_tokens": 60133
+    },
+    {
+      "task_id": "pcbb:35",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 14305
+      },
+      "transport_calls": 4,
+      "input_tokens": 59122
+    },
+    {
+      "task_id": "pcbb:8",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7241
+      },
+      "transport_calls": 4,
+      "input_tokens": 56718
+    },
+    {
+      "task_id": "pcbb:65",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 29131
+      },
+      "transport_calls": 4,
+      "input_tokens": 63356
+    },
+    {
+      "task_id": "pcbb:16",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 24332
+      },
+      "transport_calls": 4,
+      "input_tokens": 56765
+    },
+    {
+      "task_id": "pcbb:59",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12435
+      },
+      "transport_calls": 4,
+      "input_tokens": 58127
+    },
+    {
+      "task_id": "pcbb:17",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 35057
+      },
+      "transport_calls": 4,
+      "input_tokens": 60041
+    },
+    {
+      "task_id": "pcbb:30",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 3604
+      },
+      "transport_calls": 4,
+      "input_tokens": 55467
+    },
+    {
+      "task_id": "pcbb:28",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6598
+      },
+      "transport_calls": 4,
+      "input_tokens": 55446
+    },
+    {
+      "task_id": "pcbb:47",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 17336
+      },
+      "transport_calls": 4,
+      "input_tokens": 58810
+    },
+    {
+      "task_id": "pcbb:54",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 25613
+      },
+      "transport_calls": 4,
+      "input_tokens": 57973
+    },
+    {
+      "task_id": "pcbb:44",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9599
+      },
+      "transport_calls": 4,
+      "input_tokens": 56722
+    },
+    {
+      "task_id": "pcbb:36",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11271
+      },
+      "transport_calls": 4,
+      "input_tokens": 55418
+    },
+    {
+      "task_id": "pcbb:3",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6582
+      },
+      "transport_calls": 4,
+      "input_tokens": 56247
+    },
+    {
+      "task_id": "pcbb:26",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6759
+      },
+      "transport_calls": 4,
+      "input_tokens": 55552
+    },
+    {
+      "task_id": "pcbb:52",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 21829
+      },
+      "transport_calls": 4,
+      "input_tokens": 57938
+    },
+    {
+      "task_id": "pcbb:15",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9698
+      },
+      "transport_calls": 4,
+      "input_tokens": 56234
+    },
+    {
+      "task_id": "pcbb:27",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8552
+      },
+      "transport_calls": 4,
+      "input_tokens": 57058
+    },
+    {
+      "task_id": "pcbb:20",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 39179
+      },
+      "transport_calls": 4,
+      "input_tokens": 65965
+    },
+    {
+      "task_id": "pcbb:21",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 36512
+      },
+      "transport_calls": 4,
+      "input_tokens": 62253
+    },
+    {
+      "task_id": "pcbb:10",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 8698
+      },
+      "transport_calls": 4,
+      "input_tokens": 57572
+    },
+    {
+      "task_id": "pcbb:6",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 6711
+      },
+      "transport_calls": 4,
+      "input_tokens": 55952
+    },
+    {
+      "task_id": "pcbb:40",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9113
+      },
+      "transport_calls": 4,
+      "input_tokens": 56371
+    },
+    {
+      "task_id": "pcbb:18",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 44106
+      },
+      "transport_calls": 4,
+      "input_tokens": 60898
+    },
+    {
+      "task_id": "pcbb:4",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 9550
+      },
+      "transport_calls": 4,
+      "input_tokens": 55673
+    },
+    {
+      "task_id": "pcbb:45",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12857
+      },
+      "transport_calls": 4,
+      "input_tokens": 56988
+    },
+    {
+      "task_id": "pcbb:38",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 7953
+      },
+      "transport_calls": 4,
+      "input_tokens": 56342
+    },
+    {
+      "task_id": "pcbb:55",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 34442
+      },
+      "transport_calls": 4,
+      "input_tokens": 65874
+    },
+    {
+      "task_id": "pcbb:56",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 20583
+      },
+      "transport_calls": 4,
+      "input_tokens": 59503
+    },
+    {
+      "task_id": "pcbb:42",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 5040
+      },
+      "transport_calls": 4,
+      "input_tokens": 56227
+    },
+    {
+      "task_id": "pcbb:34",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 11583
+      },
+      "transport_calls": 4,
+      "input_tokens": 57851
+    },
+    {
+      "task_id": "pcbb:61",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 19325
+      },
+      "transport_calls": 4,
+      "input_tokens": 56854
+    },
+    {
+      "task_id": "pcbb:46",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 12314
+      },
+      "transport_calls": 4,
+      "input_tokens": 57470
+    },
+    {
+      "task_id": "pcbb:33",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 4212
+      },
+      "transport_calls": 4,
+      "input_tokens": 55187
+    },
+    {
+      "task_id": "pcbb:49",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": false,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 29740
+      },
+      "transport_calls": 4,
+      "input_tokens": 58358
+    },
+    {
+      "task_id": "pcbb:39",
+      "repeat": 4,
+      "status": "completed",
+      "trace_terminal_status": "completed",
+      "eligible": true,
+      "usage": {
+        "model_calls": 4,
+        "verifier_calls": 2,
+        "output_tokens": 15204
+      },
+      "transport_calls": 4,
+      "input_tokens": 57248
+    }
+  ],
+  "statuses": {
+    "completed": 309,
+    "ambiguous_execution": 1
+  },
+  "eligible": 263,
+  "eligible_task_count": 62,
+  "transport_calls": 1237,
+  "input_tokens": 17949072,
+  "output_tokens": 4672625,
+  "finished_at": "2026-11-19T00:52:03.485469+00:00",
+  "source_slices": [
+    {
+      "plan_sha256": "a410098e39823422fdd78492a9f76a4abed192ea3586a90df332ee20c7579913",
+      "summary_sha256": "2a63badccda7cd15da9a10107ec75635c7f0da1777f6f5f8f1e65978053bee07",
+      "summary_path": "/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0/teacher-runs/h0/summary.json",
+      "path": "/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0",
+      "repeats": [
+        0,
+        1,
+        2
+      ],
+      "attempted_trajectories": 186,
+      "archived_undispatched_placeholders": 0
+    },
+    {
+      "plan_sha256": "ab3d6e43dd8e44fa14ef9c24e141a1b969e204bb98ae84b28b171ee67082ff03",
+      "summary_sha256": "76063a511cdeadaed4af00ab1a36b15daf88456ae9393f9404b463c4430ec276",
+      "summary_path": "/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0-extra/teacher-runs/h0/incomplete-summary.json",
+      "path": "/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0-extra",
+      "repeats": [
+        3
+      ],
+      "attempted_trajectories": 62,
+      "archived_undispatched_placeholders": 62
+    },
+    {
+      "plan_sha256": "085d1873a71ef55e477f9980ab22e5e425c5fe9ed44beed34b2b5081e5458c1d",
+      "summary_sha256": "37488b992736748e20f33ef1df80df0973d393440364a1198ee94e41d0b27809",
+      "summary_path": "/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0-repeat5/teacher-runs/h0/summary.json",
+      "path": "/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0-repeat5",
+      "repeats": [
+        4
+      ],
+      "attempted_trajectories": 62,
+      "archived_undispatched_placeholders": 0
+    }
+  ]
+}

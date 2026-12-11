@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "question": "验证器、成败对照和主动干预各能提供哪些有效教师 edit？固定纠正目标时，监督上下文如何影响学生的首答与修复？",
+  "stage": ["分路线独立校准和筛选", "独立 FIT 审计或同目标监督核验", "配对学生评估"],
+  "treatment": {
+    "routes": {
+      "A": {
+        "name": "验证器与工件差分",
+        "contrast": "只用错误类别 vs 事件证据加产物差分；共用菜单。",
+        "candidate": "基于明确违规及残留，编辑证据、规则或检查顺序。",
+        "screening": "首错命中、成功误报；独立 FIT 的违规清除、整题通过及回退。"
+      },
+      "B": {
+        "name": "成败轨迹对照",
+        "contrast": "同一诊断器和编辑范围下，有无相匹配的合法成功参考。",
+        "candidate": "验证跨合法路径的过程差异，改证据时机、教师检查或纠正步骤。",
+        "screening": "保留已通过约束，检查独立 FIT 整题恢复和回退。"
+      },
+      "C": {
+        "name": "同状态主动干预",
+        "contrast": "固定菜单和 proposer，比较有无校准组探针回执。",
+        "pilot_student_arms": ["原反馈", "只加真实拒绝位置", "只加公开规则", "位置加规则"],
+        "pilot_teacher_menu": ["KEEP", "G2 加可核验位置", "G2 同类规则复查"],
+        "candidate": "根据竞争解释的配对结果生成证据、规则或可执行示范 edit。",
+        "screening": "操纵生效、配对净救回及回退，确认组独立于九状态。"
+      },
+      "D": {
+        "name": "监督上下文配对",
+        "contrast": "真实首答请求 vs 真实失败和反馈前缀，固定最终代码和其他训练材料。",
+        "candidate": "复用已准备的九对 FIT，统一资格和真实 mask；由合作者成对训练。",
+        "screening": "来源、功能、前缀真实性、目标可执行性及有效监督一致性。",
+        "primary_metric": "开发集首答配对非空结构通过率。"
+      }
+    },
+    "optional_probe_ranking": {
+      "required": false,
+      "baseline": "公开阶段、历史回执和剩余预算",
+      "alternatives": ["同前缀语义分歧", "执行前局部 logprob"],
+      "metric": "同总调用预算下的整题净救回与回退；特征仅使用截止时点已知内容。"
+    }
+  },
+  "controls": [
+    "A–C 路线内固定菜单与 proposer；路线间允许不同候选，固定父代及搜索和执行成本上限。",
+    "A–C 共享独立 FIT 可比子集，在确认组隐藏候选结果。重复 edit 和合法相同回执去重。",
+    "A–C 用 KEEP 和等预算 Teach-blind 作学生参照。D 只比较配对监督前缀，独立报告。",
+    "所有学生候选从共同 S0 独立初始化，固定部署、评分器和预算，配对种子。"
+  ],
+  "teacher": {
+    "intended_family": null,
+    "endpoint": null,
+    "served_model_version": null,
+    "generation_settings": {},
+    "credential_env_name": null
+  },
+  "student": {
+    "intended_family": "Qwen3.5-9B",
+    "model_id": null,
+    "revision": null,
+    "initial_checkpoint_hash": null,
+    "reset_per_candidate_and_seed": true,
+    "training_config": null,
+    "training_seeds": []
+  },
+  "data": {
+    "source_root": null,
+    "split_manifest": null,
+    "split_manifest_sha256": null,
+    "group_and_deduplication_rule": "按任务或设计族分组，FIT 校准与确认分离，同题重试留在同组。",
+    "input_contract": "真实学生前缀、动作、回执和可见约束；D 的配对 FIT 来源由合作者核验。",
+    "output_schema": ["证据与候选", "实际请求与验证回执", "真实监督和覆盖差分", "配对学生结果"],
+    "curation_policy": "FIT 用于探针和 SFT；开发轨迹只供诊断或选择；封存测试独立。A–C 固定采集和策展基线，D 仅改变真实监督前缀。"
+  },
+  "evaluation": {
+    "student_runtime_config": null,
+    "image_preprocessing": null,
+    "decoding_and_thinking_settings": null,
+    "primary_metric": "共同终点为固定部署、完整预算下的开发集逐题配对非空结构通过率。",
+    "secondary_metrics": [
+      "首答与可比失败状态的恢复",
+      "独立 FIT 两类独过和回退",
+      "合格训练覆盖与有效监督",
+      "学生生成、教师生成和工具调用",
+      "样本、处理与监督 token、GPU 成本"
+    ],
+    "evaluator_version": null,
+    "matching_and_failure_rules": "同评分器与预算。独立 FIT 使用共同适用子集，路线额外覆盖及不可判或缺失另报。",
+    "paired_comparison_and_uncertainty": "按题或设计族报告两类独过与回退，冻结确认预算、参考候选、门槛和配对复测种子。",
+    "test_feedback_to_search": false
+  },
+  "budgets": {
+    "teacher_collection": {
+      "C_pilot_max_new_generations_if_keep_and_p1_reusable": 54,
+      "other_route_caps": null
+    },
+    "student_training": null,
+    "student_evaluation": {
+      "C_pilot_max_new_generations_if_original_reusable_once_per_arm": 27,
+      "full_evaluation": null
+    },
+    "search_candidates": {
+      "A_diagnostic_pilot_episodes": [
+        24,
+        36
+      ],
+      "C_mechanism_fit_states": 9,
+      "D_available_draft_pairs": 9,
+      "comparable_candidate_and_validation_caps": null
+    },
+    "retry_limits": null,
+    "stop_conditions": ["A–C 在独立 FIT 上未达预设收益或回退要求，或无实际监督变化。", "D 缺合格匹配、真实前缀或一致的有效监督。", "使用完冻结预算。"]
+  },
+  "execution": {
+    "host_and_scheduler": null,
+    "environment_lock": null,
+    "commands": [],
+    "checkpoint_storage": null,
+    "resume_contract": "保存冻结状态与对照、证据可见性、实际请求、验证回执及入训索引。"
+  },
+  "readiness_evidence": ["现有四轮 PCB 轨迹可做 A/B 回放。已有 C 的九个 FIT 状态与 D 的九对草案记录。"],
+  "not_applicable_fields_with_reasons": {
+    "evaluation.image_preprocessing": "PCB 以文本、代码和工具事件作为输入。"
+  },
+  "unresolved": ["冻结本地轨迹归档路径、共同及各路线独立 FIT 审计组、编辑权限、真实采集合同和成本上限。", "核验 D 的真实配对工件和监督；由合作者冻结 S0、训练、学生部署及复测合同。"]
+}

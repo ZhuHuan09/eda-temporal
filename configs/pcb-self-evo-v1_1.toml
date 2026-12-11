@@ -1,0 +1,47 @@
+# Human-reviewed design defaults. Actual frozen run contracts are local JSON.
+version = "pcb-self-evo-1.1"
+status = "implementation_available_external_training_contract_required"
+rounds = 3
+proposal_slots_per_round = 3
+structural_profiles = 24
+max_model_calls_per_episode = 4
+max_verifier_calls_per_episode = 3
+max_proposer_calls_per_slot = 1
+max_proposer_output_tokens = 1024
+default_fidelity = "full"
+student_family_from_latest_pcb_records = "Qwen3.5-9B"
+proposed_full_supervised_tokens = 393216
+fit_repeats = 3
+curation_policy = "C_star-native-verified"
+full_budget_requires_collaborator_freeze = true
+parent_pool_limit = 3
+gpu_limit = 4
+
+[search]
+skeleton = ["plan_then_repair", "independent_candidates", "sequential_repair"]
+review = ["narrative", "evidence_bound"]
+context = ["all_allowed_ancestors", "focused_artifacts"]
+teaching_style = ["concise", "diagnostic"]
+note_slots = ["design", "review", "revise"]
+max_note_words = 128
+max_note_utf8_bytes = 2048
+live_notes_require_semantic_review = true
+
+[fidelity]
+budget_divisors = [8, 2, 1]
+nominal_survivors = [3, 2, 1]
+cutoff_margin_tasks = 1
+ties_retain_all = true
+minimum_calibration_anchors = 6
+calibration_seeds = 2
+minimum_empirical_winner_retention = 0.95
+maximum_calibration_regret_tasks = 1
+random_audit_rounds_per_search = 1
+suspend_on_audit_missed_gain_tasks = 2
+
+[promotion]
+minimum_first_seed_gain_tasks = 2
+minimum_second_seed_gain_tasks = 1
+minimum_two_seed_total_gain_tasks = 4
+short_probes_can_promote = false
+tests_can_enter_search = false

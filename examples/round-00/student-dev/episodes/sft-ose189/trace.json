@@ -1,0 +1,1925 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "NC is a reserved SKiDL no-connect object: never assign NC = Net(...); use pin += NC. Generate a complete PCB schematic as straight-line SKiDL Python. Return JSON {\"code\":\"complete Python source\"}. Use from skidl import *; Part(\"test\", component_id, ref=\"...\", value=\"...\"); Net(\"...\"); and numeric pin connections p[\"1\"] += net. No loops, functions, attribute access, printing, imports other than skidl, files, or external programs. Unroll repeated components. Use declared input/output net names. For six pilot tasks use GND; P3 supply VDD, P37 supply VCC. Full code on each revision, not patches. Do not output private reasoning. Use actual device pin numbers from catalog. The official structural checker is incomplete: satisfy the original task even if it passes. No reference solutions are provided."
+    },
+    {
+      "role": "user",
+      "content": "{\"original_task\": {\"Id\": \"189\", \"Level\": \"Easy\", \"Type\": \"Motor\", \"Task\": \"Design a DMX-to-AC-motor-driver interface board for controlling variable frequency drives through DMX/ArtNet protocols. Use 1x ADS1115IDGS 4-channel 16-bit ADC for analog feedback sensing, 1x ACS725xLCTR-10AU Hall-effect current sensor for line current monitoring, 1x PDS1-S3-S3-M isolated DC-DC converter for isolated power supply, and 2x ACPL-214-500E optocouplers for isolated digital signal coupling. Include 4x P_CHANNEL P-MOSFETs for relay/load switching and 2x BZX84Cxx Zener diodes for voltage clamping. Provide 6x Conn_01x02 screw terminals for motor/power connections, 1x Conn_01x04 and 1x Conn_02x10_Odd_Even for DMX/control bus interface. Use 8x R resistors, 4x C capacitors, and 4x MountingHoles. Power rails: +12V, +5V, +3.3V, +48V (motor supply).\", \"InputNodes\": \"+48V, +12V, GND\", \"OutputNodes\": \"A1, A2, A3\", \"InputVoltage\": \"48\", \"OutputVoltage\": \"3.3\", \"Components\": \"8x R, 6x Conn_01x02, 4x C, 4x MountingHole, 4x P_CHANNEL, 2x ACPL-214-500E, 2x BZX84Cxx, 1x Conn_02x10_Odd_Even, 1x ADS1115IDGS, 1x ACS725xLCTR-10AU, 1x Conn_01x04, 1x PDS1-S3-S3-M\", \"SubModuleName\": \"EXT_DMX2MOTION\"}, \"component_catalog\": {\"components\": [{\"id\": \"R\", \"category\": \"passive\", \"footprint\": \"R_0805\", \"note\": \"Generic SMD resistor\", \"pins\": [{\"num\": 1, \"name\": \"~\", \"description\": \"Terminal 1\"}, {\"num\": 2, \"name\": \"~\", \"description\": \"Terminal 2\"}]}, {\"id\": \"C\", \"category\": \"passive\", \"footprint\": \"C_0805\", \"note\": \"Generic SMD capacitor\", \"pins\": [{\"num\": 1, \"name\": \"~\", \"description\": \"Terminal 1\"}, {\"num\": 2, \"name\": \"~\", \"description\": \"Terminal 2\"}]}, {\"id\": \"L\", \"category\": \"passive\", \"footprint\": \"L_0805\", \"note\": \"Generic SMD inductor\", \"pins\": [{\"num\": 1, \"name\": \"1\", \"description\": \"Terminal 1\"}, {\"num\": 2, \"name\": \"2\", \"description\": \"Terminal 2\"}]}, {\"id\": \"D\", \"category\": \"passive\", \"footprint\": \"BAT165\", \"note\": \"Generic Schottky diode\", \"pins\": [{\"num\": 1, \"name\": \"K\", \"description\": \"Anode\"}, {\"num\": 2, \"name\": \"A\", \"description\": \"Cathode\"}]}, {\"id\": \"ACPL-214-500E\", \"category\": \"ic\", \"pins\": [{\"num\": 1, \"name\": \"~\"}, {\"num\": 2, \"name\": \"~\"}, {\"num\": 3, \"name\": \"~\"}, {\"num\": 4, \"name\": \"~\"}]}, {\"id\": \"ACS725xLCTR-10AU\", \"category\": \"ic\", \"pins\": [{\"num\": 1, \"name\": \"IP+\"}, {\"num\": 2, \"name\": \"IP+\"}, {\"num\": 3, \"name\": \"IP-\"}, {\"num\": 4, \"name\": \"IP-\"}, {\"num\": 5, \"name\": \"GND\"}, {\"num\": 6, \"name\": \"FILTER\"}, {\"num\": 7, \"name\": \"VIOUT\"}, {\"num\": 8, \"name\": \"VCC\"}]}, {\"id\": \"ADS1115IDGS\", \"category\": \"ic\", \"pins\": [{\"num\": 1, \"name\": \"ADDR\"}, {\"num\": 2, \"name\": \"ALERT/RDY\"}, {\"num\": 3, \"name\": \"GND\"}, {\"num\": 4, \"name\": \"AIN0\"}, {\"num\": 5, \"name\": \"AIN1\"}, {\"num\": 6, \"name\": \"AIN2\"}, {\"num\": 7, \"name\": \"AIN3\"}, {\"num\": 8, \"name\": \"VDD\"}, {\"num\": 9, \"name\": \"SDA\"}, {\"num\": 10, \"name\": \"SCL\"}]}, {\"id\": \"BZX84Cxx\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"K\"}, {\"num\": 2, \"name\": \"A\"}]}, {\"id\": \"C_Small\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"~\"}, {\"num\": 2, \"name\": \"~\"}]}, {\"id\": \"Conn_01x02\", \"category\": \"connector\", \"pins\": [{\"num\": 1, \"name\": \"Pin_1\"}, {\"num\": 2, \"name\": \"Pin_2\"}]}, {\"id\": \"Conn_01x04\", \"category\": \"connector\", \"pins\": [{\"num\": 1, \"name\": \"Pin_1\"}, {\"num\": 2, \"name\": \"Pin_2\"}, {\"num\": 3, \"name\": \"Pin_3\"}, {\"num\": 4, \"name\": \"Pin_4\"}]}, {\"id\": \"Conn_02x10_Odd_Even\", \"category\": \"connector\", \"pins\": [{\"num\": 1, \"name\": \"Pin_1\"}, {\"num\": 2, \"name\": \"Pin_2\"}, {\"num\": 3, \"name\": \"Pin_3\"}, {\"num\": 4, \"name\": \"Pin_4\"}, {\"num\": 5, \"name\": \"Pin_5\"}, {\"num\": 6, \"name\": \"Pin_6\"}, {\"num\": 7, \"name\": \"Pin_7\"}, {\"num\": 8, \"name\": \"Pin_8\"}, {\"num\": 9, \"name\": \"Pin_9\"}, {\"num\": 10, \"name\": \"Pin_10\"}, {\"num\": 11, \"name\": \"Pin_11\"}, {\"num\": 12, \"name\": \"Pin_12\"}, {\"num\": 13, \"name\": \"Pin_13\"}, {\"num\": 14, \"name\": \"Pin_14\"}, {\"num\": 15, \"name\": \"Pin_15\"}, {\"num\": 16, \"name\": \"Pin_16\"}, {\"num\": 17, \"name\": \"Pin_17\"}, {\"num\": 18, \"name\": \"Pin_18\"}, {\"num\": 19, \"name\": \"Pin_19\"}, {\"num\": 20, \"name\": \"Pin_20\"}]}, {\"id\": \"D_Schottky\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"K\"}, {\"num\": 2, \"name\": \"A\"}]}, {\"id\": \"D_Zener\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"K\"}, {\"num\": 2, \"name\": \"A\"}]}, {\"id\": \"FerriteBead\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"~\"}, {\"num\": 2, \"name\": \"~\"}]}, {\"id\": \"LED\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"K\"}, {\"num\": 2, \"name\": \"A\"}]}, {\"id\": \"MountingHole\", \"category\": \"passive\", \"pins\": []}, {\"id\": \"PDS1-S3-S3-M\", \"category\": \"ic\", \"pins\": [{\"num\": 1, \"name\": \"GND\"}, {\"num\": 2, \"name\": \"VIN\"}, {\"num\": 4, \"name\": \"0V\"}, {\"num\": 5, \"name\": \"+VO\"}]}, {\"id\": \"P_CHANNEL\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"G\"}, {\"num\": 3, \"name\": \"S\"}, {\"num\": 4, \"name\": \"D\"}]}, {\"id\": \"R_Small\", \"category\": \"passive\", \"pins\": [{\"num\": 1, \"name\": \"~\"}, {\"num\": 2, \"name\": \"~\"}]}, {\"id\": \"TestPoint\", \"category\": \"connector\", \"pins\": [{\"num\": 1, \"name\": \"1\"}]}]}}"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"code\":\"from skidl import *\\n\\nN_48V = Net(\\\"+48V\\\")\\nN_12V = Net(\\\"+12V\\\")\\nN_5V = Net(\\\"+5V\\\")\\nN_33V = Net(\\\"+3.3V\\\")\\nN_GND = Net(\\\"GND\\\")\\nN_A1 = Net(\\\"A1\\\")\\nN_A2 = Net(\\\"A2\\\")\\nN_A3 = Net(\\\"A3\\\")\\nN_DMX = Net(\\\"DMX\\\")\\nN_DMXA = Net(\\\"DMXA\\\")\\nN_DMXB = Net(\\\"DMXB\\\")\\nN_DMXC = Net(\\\"DMXC\\\")\\nN_DMXD = Net(\\\"DMXD\\\")\\nN_UA = Net(\\\"DMX_UA\\\")\\nN_AI = Net(\\\"DMX_AI\\\")\\n\\nPDS1 = Part(\\\"test\\\", \\\"PDS1-S3-S3-M\\\", ref=\\\"U1\\\", value=\\\"PDS1-S3-S3-M\\\")\\nADS1 = Part(\\\"test\\\", \\\"ADS1115IDGS\\\", ref=\\\"U2\\\", value=\\\"ADS1115IDGS\\\")\\nHALL = Part(\\\"test\\\", \\\"ACS725xLCTR-10AU\\\", ref=\\\"U3\\\", value=\\\"ACS725xLCTR-10AU\\\")\\nQ1 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q1\\\", value=\\\"P20N06\\\")\\nQ2 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q2\\\", value=\\\"P20N06\\\")\\nQ3 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q3\\\", value=\\\"P20N06\\\")\\nQ4 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q4\\\", value=\\\"P20N06\\\")\\nOP1 = Part(\\\"test\\\", \\\"ACPL-214-500E\\\", ref=\\\"OP1\\\", value=\\\"ACPL-214-500E\\\")\\nOP2 = Part(\\\"test\\\", \\\"ACPL-214-500E\\\", ref=\\\"OP2\\\", value=\\\"ACPL-214-500E\\\")\\nDZ1 = Part(\\\"test\\\", \\\"BZX84Cxx\\\", ref=\\\"DZ1\\\", value=\\\"BZX84C24T1G\\\")\\nDZ2 = Part(\\\"test\\\", \\\"BZX84Cxx\\\", ref=\\\"DZ2\\\", value=\\\"BZX84C24T1G\\\")\\nR1 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R1\\\", value=\\\"10k\\\")\\nR2 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R2\\\", value=\\\"10k\\\")\\nR3 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R3\\\", value=\\\"10k\\\")\\nR4 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R4\\\", value=\\\"10k\\\")\\nR5 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R5\\\", value=\\\"10k\\\")\\nR6 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R6\\\", value=\\\"10k\\\")\\nR7 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R7\\\", value=\\\"10k\\\")\\nR8 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R8\\\", value=\\\"10k\\\")\\nC1 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C1\\\", value=\\\"100nF\\\")\\nC2 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C2\\\", value=\\\"100nF\\\")\\nC3 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C3\\\", value=\\\"100nF\\\")\\nC4 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C4\\\", value=\\\"100nF\\\")\\nJ1 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J1\\\", value=\\\"Conn_01x02\\\")\\nJ2 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J2\\\", value=\\\"Conn_01x02\\\")\\nJ3 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J3\\\", value=\\\"Conn_01x02\\\")\\nJ4 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J4\\\", value=\\\"Conn_01x02\\\")\\nJ5 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J5\\\", value=\\\"Conn_01x02\\\")\\nJ6 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J6\\\", value=\\\"Conn_01x02\\\")\\nJ7 = Part(\\\"test\\\", \\\"Conn_01x04\\\", ref=\\\"J7\\\", value=\\\"Conn_01x04\\\")\\nJ8 = Part(\\\"test\\\", \\\"Conn_02x10_Odd_Even\\\", ref=\\\"J8\\\", value=\\\"Conn_02x10_Odd_Even\\\")\\nM1 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M1\\\", value=\\\"MountingHole\\\")\\nM2 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M2\\\", value=\\\"MountingHole\\\")\\nM3 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M3\\\", value=\\\"MountingHole\\\")\\nM4 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M4\\\", value=\\\"MountingHole\\\")\\n\\nPDS1[2] += N_48V\\nPDS1[1] += N_GND\\nPDS1[4] += N_GND\\nPDS1[5] += N_5V\\nHALL[8] += N_5V\\nHALL[5] += N_GND\\nHALL[1] += N_A1\\nHALL[2] += N_A1\\nHALL[3] += N_GND\\nHALL[4] += N_GND\\nHALL[6] += N_GND\\nAWS1 = Part(\\\"test\\\", \\\"ADS1115IDGS\\\", ref=\\\"U2\\\", value=\\\"ADS1115IDGS\\\")\\nAWS1[8] += N_5V\\nAWS1[3] += N_GND\\nAWS1[1] += NC\\nAWS1[2] += NC\\nAWS1[4] += N_A1\\nAWS1[5] += N_A2\\nAWS1[6] += N_A3\\nAWS1[7] += N_GND\\nAWS1[9] += N_DMXA\\nAWS1[10] += N_DMXB\\nJ1[1] += N_48V\\nJ1[2] += N_GND\\nJ2[1] += N_12V\\nJ2[2] += N_GND\\nJ3[1] += N_GND\\nJ3[2] += N_A1\\nJ4[1] += N_GND\\nJ4[2] += N_A2\\nJ5[1] += N_GND\\nJ5[2] += N_A3\\nJ6[1] += N_12V\\nJ6[2] += N_GND\\nQ1[3] += N_48V\\nQ1[4] += N_A1\\nQ1[1] += NC\\nQ2[3] += N_48V\\nQ2[4] += N_A2\\nQ2[1] += NC\\nQ3[3] += N_48V\\nQ3[4] += N_A3\\nQ3[1] += NC\\nQ4[3] += N_48V\\nQ4[4] += N_GND\\nQ4[1] += N_GND\\nOP1[1] += N_DMXC\\nOP1[2] += N_A1\\nOP1[3] += N_GND\\nOP1[4] += N_GND\\nOP2[1] += N_A2\\nOP2[2] += N_GND\\nOP2[3] += N_GND\\nOP2[4] += N_GND\\nDZ1[1] += N_GND\\nDZ1[2] += Q1[1]\\nDZ2[1] += N_GND\\nDZ2[2] += Q2[1]\\nR1[1] += Q1[1]\\nR1[2] += N_GND\\nR2[1] += Q2[1]\\nR2[2] += N_GND\\nR3[1] += Q3[1]\\nR3[2] += N_GND\\nR4[1] += Q4[1]\\nR4[2] += N_GND\\nC1[1] += N_48V\\nC1[2] += N_GND\\nC2[1] += N_5V\\nC2[2] += N_GND\\nC3[1] += N_5V\\nC3[2] += N_GND\\nC4[1] += N_GND\\nC4[2] += N_GND\\nJ7[1] += N_DMXA\\nJ7[2] += N_A1\\nJ7[3] += N_DMXB\\nJ7[4] += N_GND\\nJ8[1] += N_48V\\nJ8[2] += N_12V\\nJ8[3] += N_GND\\nJ8[4] += N_GND\\nJ8[5] += N_A1\\nJ8[6] += N_A2\\nJ8[7] += N_A3\\nJ8[8] += N_GND\\nJ8[9] += N_GND\\nJ8[10] += N_GND\\nJ8[11] += N_GND\\nJ8[12] += N_GND\\nJ8[13] += N_GND\\nJ8[14] += N_GND\\nJ8[15] += N_GND\\nJ8[16] += N_GND\\nJ8[17] += N_GND\\nJ8[18] += N_GND\\nJ8[19] += N_GND\\nJ8[20] += N_GND\\nM1 = MountingHole()\\nM1\\nM2\\nM3\\nM4\"}"
+    },
+    {
+      "role": "user",
+      "content": "Verifier feedback: {\"task_id\": 189, \"candidate_sha256\": \"cc184c3b44911babe94c3b98a9464bccd77345729f390036f29d521c260768c2\", \"api_calls\": 0, \"official\": {\"status\": \"not_run_unsafe_or_unsupported\", \"passed\": false, \"reward\": null}, \"task_gate\": {\"status\": \"not_evaluated\", \"passed\": null}, \"accepted\": null, \"sft_eligible\": false, \"execution_diagnostics\": [\"Invalid assignment\"]}\nRevise the full code to satisfy the ORIGINAL task."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"code\":\"from skidl import *\\n\\nN_48V = Net(\\\"+48V\\\")\\nN_12V = Net(\\\"+12V\\\")\\nN_5V = Net(\\\"+5V\\\")\\nN_33V = Net(\\\"+3.3V\\\")\\nN_GND = Net(\\\"GND\\\")\\nN_A1 = Net(\\\"A1\\\")\\nN_A2 = Net(\\\"A2\\\")\\nN_A3 = Net(\\\"A3\\\")\\nN_DMXA = Net(\\\"DMXA\\\")\\nN_DMXB = Net(\\\"DMXB\\\")\\nN_DMXC = Net(\\\"DMXC\\\")\\nN_DMXD = Net(\\\"DMXD\\\")\\n\\nU1 = Part(\\\"test\\\", \\\"PDS1-S3-S3-M\\\", ref=\\\"U1\\\", value=\\\"PDS1-S3-S3-M\\\")\\nU2 = Part(\\\"test\\\", \\\"ADS1115IDGS\\\", ref=\\\"U2\\\", value=\\\"ADS1115IDGS\\\")\\nU3 = Part(\\\"test\\\", \\\"ACS725xLCTR-10AU\\\", ref=\\\"U3\\\", value=\\\"ACS725xLCTR-10AU\\\")\\nQ1 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q1\\\", value=\\\"P20N06\\\")\\nQ2 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q2\\\", value=\\\"P20N06\\\")\\nQ3 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q3\\\", value=\\\"P20N06\\\")\\nQ4 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q4\\\", value=\\\"P20N06\\\")\\nOP1 = Part(\\\"test\\\", \\\"ACPL-214-500E\\\", ref=\\\"OP1\\\", value=\\\"ACPL-214-500E\\\")\\nOP2 = Part(\\\"test\\\", \\\"ACPL-214-500E\\\", ref=\\\"OP2\\\", value=\\\"ACPL-214-500E\\\")\\nDZ1 = Part(\\\"test\\\", \\\"BZX84Cxx\\\", ref=\\\"DZ1\\\", value=\\\"BZX84C24T1G\\\")\\nDZ2 = Part(\\\"test\\\", \\\"BZX84Cxx\\\", ref=\\\"DZ2\\\", value=\\\"BZX84C24T1G\\\")\\nR1 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R1\\\", value=\\\"10k\\\")\\nR2 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R2\\\", value=\\\"10k\\\")\\nC1 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C1\\\", value=\\\"100nF\\\")\\nC2 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C2\\\", value=\\\"100nF\\\")\\nC3 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C3\\\", value=\\\"100nF\\\")\\nC4 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C4\\\", value=\\\"100nF\\\")\\nJ1 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J1\\\", value=\\\"Conn_01x02\\\")\\nJ2 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J2\\\", value=\\\"Conn_01x02\\\")\\nJ3 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J3\\\", value=\\\"Conn_01x02\\\")\\nJ4 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J4\\\", value=\\\"Conn_01x02\\\")\\nJ5 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J5\\\", value=\\\"Conn_01x02\\\")\\nJ6 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J6\\\", value=\\\"Conn_01x02\\\")\\nJ7 = Part(\\\"test\\\", \\\"Conn_01x04\\\", ref=\\\"J7\\\", value=\\\"Conn_01x04\\\")\\nJ8 = Part(\\\"test\\\", \\\"Conn_02x10_Odd_Even\\\", ref=\\\"J8\\\", value=\\\"Conn_02x10_Odd_Even\\\")\\nM1 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M1\\\", value=\\\"MountingHole\\\")\\nM2 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M2\\\", value=\\\"MountingHole\\\")\\nM3 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M3\\\", value=\\\"MountingHole\\\")\\nM4 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M4\\\", value=\\\"MountingHole\\\")\\n\\nU1[2] += N_48V\\nU1[1] += N_GND\\nU1[4] += N_GND\\nU1[5] += N_5V\\n\\nU3[8] += N_5V\\nU3[5] += N_GND\\nU3[1] += N_A1\\nU3[3] += N_A3\\nU3[6] += N_A2\\nU3[7] += N_5V\\n\\nU2[8] += N_5V\\nU2[3] += N_GND\\nU2[4] += N_A1\\nU2[5] += N_A2\\nU2[6] += N_A3\\nU2[1] += N_DMXA\\nU2[2] += N_DMXB\\nU2[9] += N_DMXA\\nU2[10] += N_DMXB\\n\\nJ1[1] += N_48V\\nJ1[2] += N_GND\\nJ2[1] += N_12V\\nJ2[2] += N_GND\\nJ3[1] += N_33V\\nJ3[2] += N_GND\\nJ4[1] += N_33V\\nJ4[2] += N_GND\\nJ5[1] += N_GND\\nJ5[2] += N_A1\\nJ6[1] += N_GND\\nJ6[2] += N_A2\\n\\nQ1[4] += N_GND\\nQ1[3] += N_A1\\nQ1[1] += R1[1]\\nR1[2] += N_GND\\nR2[1] += N_GND\\nR2[2] += DZ1[2]\\nDZ1[1] += N_GND\\nR3[1] += N_GND\\nR3[2] += DZ2[2]\\nDZ2[1] += N_GND\\nR4[1] += N_GND\\nR4[2] += J8[5]\\n\\nC1[1] += N_5V\\nC1[2] += N_GND\\nC2[1] += N_5V\\nC2[2] += N_GND\\nC3[1] += N_5V\\nC3[2] += N_GND\\nC4[1] += N_5V\\nC4[2] += N_GND\\n\\nJ7[1] += N_DMXA\\nJ7[2] += N_DMXB\\nJ7[3] += N_33V\\nJ7[4] += N_GND\\n\\nJ8[1] += N_48V\\nJ8[2] += N_GND\\nJ8[3] += N_A1\\nJ8[4] += N_A2\\nJ8[5] += J8[6]\\nJ8[6] += J8[7]\\nJ8[7] += J8[8]\\nJ8[8] += J8[9]\\nJ8[9] += J8[10]\\nJ8[10] += J8[11]\\nJ8[11] += J8[12]\\nJ8[12] += J8[13]\\nJ8[13] += J8[14]\\nJ8[14] += J8[15]\\nJ8[15] += J8[16]\\nJ8[16] += J8[17]\\nJ8[17] += J8[18]\\nJ8[18] += J8[19]\\nJ8[19] += J8[20]\\nJ8[20] += N_GND\"}"
+    },
+    {
+      "role": "user",
+      "content": "Verifier feedback: {\"task_id\": 189, \"candidate_sha256\": \"8d65bbf77dabbb60d6bc6d1f7ccf04f4b29d89dc9fbd65567b157585766f9295\", \"api_calls\": 0, \"official\": {\"status\": \"completed\", \"passed\": false, \"reward\": 0.3, \"error_type\": \"erc\", \"errors\": [\"Runtime Error (exit 1):\\nWARNING: fp-lib-table file was not found. Component footprints are not available.\\nTraceback (most recent call last):\\n  File \\\"/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0-combined/dev/episodes/sft-ose189/turn-1/evaluation/official-evaluation/tmp/tmpdy1ohgm4/temp_topo_189_attempt1.py\\\", line 163, in <module>\\n    R3[1] += N_GND\\nNameError: name 'R3' is not defined. Did you mean: 'U3'?\"], \"info\": {\"failing_layer\": \"erc_subprocess\", \"layer_error_counts\": {\"layer1_electrical\": 0, \"layer1b_role_matching\": 0, \"layer2_subcat_templates\": 0, \"layer3_topology_sigs\": 0, \"layer4_power_invariants\": 0, \"layer5_structural_kcl\": 0}, \"detected_topologies\": []}}, \"task_gate\": {\"status\": \"not_evaluated\", \"passed\": null}, \"accepted\": null, \"sft_eligible\": false, \"execution_diagnostics\": [\"No extracted snapshot\"]}\nRevise the full code to satisfy the ORIGINAL task."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"code\":\"from skidl import *\\n\\nN_48V = Net(\\\"+48V\\\")\\nN_12V = Net(\\\"+12V\\\")\\nN_5V = Net(\\\"+5V\\\")\\nN_33V = Net(\\\"+3.3V\\\")\\nN_GND = Net(\\\"GND\\\")\\nN_A1 = Net(\\\"A1\\\")\\nN_A2 = Net(\\\"A2\\\")\\nN_A3 = Net(\\\"A3\\\")\\nN_DMXA = Net(\\\"DMXA\\\")\\nN_DMXB = Net(\\\"DMXB\\\")\\nN_DMXC = Net(\\\"DMXC\\\")\\nN_DMXD = Net(\\\"DMXD\\\")\\n\\nU1 = Part(\\\"test\\\", \\\"PDS1-S3-S3-M\\\", ref=\\\"U1\\\", value=\\\"PDS1-S3-S3-M\\\")\\nU2 = Part(\\\"test\\\", \\\"ADS1115IDGS\\\", ref=\\\"U2\\\", value=\\\"ADS1115IDGS\\\")\\nU3 = Part(\\\"test\\\", \\\"ACS725xLCTR-10AU\\\", ref=\\\"U3\\\", value=\\\"ACS725xLCTR-10AU\\\")\\nQ1 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q1\\\", value=\\\"P20N06\\\")\\nQ2 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q2\\\", value=\\\"P20N06\\\")\\nQ3 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q3\\\", value=\\\"P20N06\\\")\\nQ4 = Part(\\\"test\\\", \\\"P_CHANNEL\\\", ref=\\\"Q4\\\", value=\\\"P20N06\\\")\\nOP1 = Part(\\\"test\\\", \\\"ACPL-214-500E\\\", ref=\\\"OP1\\\", value=\\\"ACPL-214-500E\\\")\\nOP2 = Part(\\\"test\\\", \\\"ACPL-214-500E\\\", ref=\\\"OP2\\\", value=\\\"ACPL-214-500E\\\")\\nDZ1 = Part(\\\"test\\\", \\\"BZX84Cxx\\\", ref=\\\"DZ1\\\", value=\\\"BZX84C24T1G\\\")\\nDZ2 = Part(\\\"test\\\", \\\"BZX84Cxx\\\", ref=\\\"DZ2\\\", value=\\\"BZX84C24T1G\\\")\\nR1 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R1\\\", value=\\\"10k\\\")\\nR2 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R2\\\", value=\\\"10k\\\")\\nR3 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R3\\\", value=\\\"10k\\\")\\nR4 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R4\\\", value=\\\"10k\\\")\\nR5 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R5\\\", value=\\\"10k\\\")\\nR6 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R6\\\", value=\\\"10k\\\")\\nR7 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R7\\\", value=\\\"10k\\\")\\nR8 = Part(\\\"test\\\", \\\"R\\\", ref=\\\"R8\\\", value=\\\"10k\\\")\\nC1 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C1\\\", value=\\\"100nF\\\")\\nC2 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C2\\\", value=\\\"100nF\\\")\\nC3 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C3\\\", value=\\\"100nF\\\")\\nC4 = Part(\\\"test\\\", \\\"C\\\", ref=\\\"C4\\\", value=\\\"100nF\\\")\\nJ1 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J1\\\", value=\\\"Conn_01x02\\\")\\nJ2 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J2\\\", value=\\\"Conn_01x02\\\")\\nJ3 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J3\\\", value=\\\"Conn_01x02\\\")\\nJ4 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J4\\\", value=\\\"Conn_01x02\\\")\\nJ5 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J5\\\", value=\\\"Conn_01x02\\\")\\nJ6 = Part(\\\"test\\\", \\\"Conn_01x02\\\", ref=\\\"J6\\\", value=\\\"Conn_01x02\\\")\\nJ7 = Part(\\\"test\\\", \\\"Conn_01x04\\\", ref=\\\"J7\\\", value=\\\"Conn_01x04\\\")\\nJ8 = Part(\\\"test\\\", \\\"Conn_02x10_Odd_Even\\\", ref=\\\"J8\\\", value=\\\"Conn_02x10_Odd_Even\\\")\\nM1 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M1\\\", value=\\\"MountingHole\\\")\\nM2 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M2\\\", value=\\\"MountingHole\\\")\\nM3 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M3\\\", value=\\\"MountingHole\\\")\\nM4 = Part(\\\"test\\\", \\\"MountingHole\\\", ref=\\\"M4\\\", value=\\\"MountingHole\\\")\\n\\nU1[2] += N_48V\\nU1[1] += N_GND\\nU1[4] += N_GND\\nU1[5] += N_5V\\n\\nU3[8] += N_5V\\nU3[5] += N_GND\\nU3[1] += N_A1\\nU3[3] += N_A3\\nU3[6] += N_A2\\nU3[7] += N_5V\\n\\nU2[8] += N_5V\\nU2[3] += N_GND\\nU2[4] += N_A1\\nU2[5] += N_A2\\nU2[6] += N_A3\\nU2[9] += N_DMXA\\nU2[10] += N_DMXB\\nU2[1] += NC\\nU2[2] += NC\\n\\nJ1[1] += N_48V\\nJ1[2] += N_GND\\nJ2[1] += N_12V\\nJ2[2] += N_GND\\nJ3[1] += N_33V\\nJ3[2] += N_GND\\nJ4[1] += N_33V\\nJ4[2] += N_GND\\nJ5[1] += N_GND\\nJ5[2] += N_A1\\nJ6[1] += N_GND\\nJ6[2] += N_A2\\n\\nQ1[4] += N_GND\\nQ1[3] += N_A1\\nQ1[1] += R1[1]\\nR1[2] += N_GND\\nR2[1] += N_GND\\nR2[2] += DZ1[2]\\nDZ1[1] += N_GND\\nR3[1] += N_GND\\nR3[2] += DZ2[2]\\nDZ2[1] += N_GND\\nR4[1] += N_GND\\nR4[2] += N_GND\\nR5[1] += N_48V\\nR5[2] += Q1[3]\\nR6[1] += N_48V\\nR6[2] += Q2[3]\\nR7[1] += N_48V\\nR7[2] += Q3[3]\\nR8[1] += N_GND\\nR8[2] += Q4[1]\\n\\nC1[1] += N_5V\\nC1[2] += N_GND\\nC2[1] += N_5V\\nC2[2] += N_GND\\nC3[1] += N_5V\\nC3[2] += N_GND\\nC4[1] += N_5V\\nC4[2] += N_GND\\n\\nJ7[1] += N_DMXA\\nJ7[2] += N_DMXB\\nJ7[3] += N_33V\\nJ7[4] += N_GND\\n\\nJ8[1] += N_48V\\nJ8[2] += N_GND\\nJ8[3] += N_A1\\nJ8[4] += N_A2\\nJ8[5] += N_GND\\nJ8[6] += N_GND\\nJ8[7] += N_A3\\nJ8[8] += N_GND\\nJ8[9] += N_GND\\nJ8[10] += N_GND\\nJ8[11] += N_GND\\nJ8[12] += N_GND\\nJ8[13] += N_GND\\nJ8[14] += N_GND\\nJ8[15] += N_GND\\nJ8[16] += N_GND\\nJ8[17] += N_GND\\nJ8[18] += N_GND\\nJ8[19] += N_GND\\nJ8[20] += N_GND\\n\\nM1\\nM2\\nM3\\nM4\"}"
+    }
+  ],
+  "result": {
+    "state": "budget_exhausted",
+    "job": {
+      "job_id": "sft-ose189",
+      "task_id": 189,
+      "arm": "sft",
+      "repeat": 0,
+      "level": "Medium",
+      "budget": {
+        "per_call": 32768,
+        "per_episode": 49152
+      }
+    },
+    "turns": [
+      {
+        "turn": 0,
+        "score": {
+          "task_id": 189,
+          "candidate_sha256": "cc184c3b44911babe94c3b98a9464bccd77345729f390036f29d521c260768c2",
+          "api_calls": 0,
+          "official": {
+            "status": "not_run_unsafe_or_unsupported",
+            "passed": false,
+            "reward": null
+          },
+          "task_gate": {
+            "status": "not_evaluated",
+            "passed": null
+          },
+          "accepted": null,
+          "sft_eligible": false,
+          "execution_diagnostics": [
+            "Invalid assignment"
+          ]
+        },
+        "usage": {
+          "prompt_tokens": 2268,
+          "total_tokens": 18755,
+          "completion_tokens": 16487,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14184
+          }
+        }
+      },
+      {
+        "turn": 1,
+        "score": {
+          "task_id": 189,
+          "candidate_sha256": "8d65bbf77dabbb60d6bc6d1f7ccf04f4b29d89dc9fbd65567b157585766f9295",
+          "api_calls": 0,
+          "official": {
+            "status": "completed",
+            "passed": false,
+            "reward": 0.3,
+            "error_type": "erc",
+            "errors": [
+              "Runtime Error (exit 1):\nWARNING: fp-lib-table file was not found. Component footprints are not available.\nTraceback (most recent call last):\n  File \"/mnt/cfd/peiyu/EDA/codex_workspace/scratch/pcb-teaching-zyapi-a100-loop3-20261119-r0-combined/dev/episodes/sft-ose189/turn-1/evaluation/official-evaluation/tmp/tmpdy1ohgm4/temp_topo_189_attempt1.py\", line 163, in <module>\n    R3[1] += N_GND\nNameError: name 'R3' is not defined. Did you mean: 'U3'?"
+            ],
+            "info": {
+              "failing_layer": "erc_subprocess",
+              "layer_error_counts": {
+                "layer1_electrical": 0,
+                "layer1b_role_matching": 0,
+                "layer2_subcat_templates": 0,
+                "layer3_topology_sigs": 0,
+                "layer4_power_invariants": 0,
+                "layer5_structural_kcl": 0
+              },
+              "detected_topologies": []
+            }
+          },
+          "task_gate": {
+            "status": "not_evaluated",
+            "passed": null
+          },
+          "accepted": null,
+          "snapshot": {
+            "components": [],
+            "nets": []
+          },
+          "sft_eligible": false,
+          "execution_diagnostics": [
+            "No extracted snapshot"
+          ]
+        },
+        "usage": {
+          "prompt_tokens": 4752,
+          "total_tokens": 7174,
+          "completion_tokens": 2422,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 512
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "score": {
+          "task_id": 189,
+          "candidate_sha256": "96c2de021724d9a5dc2203517bc51eaeb5a11e61739b8302d1fe5a6102456ef6",
+          "api_calls": 0,
+          "official": {
+            "status": "completed",
+            "passed": false,
+            "reward": 0.3,
+            "error_type": "erc",
+            "errors": [
+              "ERC Check Failed:\nERC WARNING: No drivers for net DMXC.\nERC WARNING: No drivers for net DMXD.\nERC WARNING: No pins attached to net DMXC.\nERC WARNING: No pins attached to net DMXD."
+            ],
+            "info": {
+              "failing_layer": "erc_subprocess",
+              "layer_error_counts": {
+                "layer1_electrical": 0,
+                "layer1b_role_matching": 0,
+                "layer2_subcat_templates": 0,
+                "layer3_topology_sigs": 0,
+                "layer4_power_invariants": 0,
+                "layer5_structural_kcl": 0
+              },
+              "detected_topologies": []
+            }
+          },
+          "task_gate": {
+            "status": "not_evaluated",
+            "passed": null
+          },
+          "accepted": null,
+          "snapshot": {
+            "components": [
+              {
+                "ref": "U1",
+                "part_id": "PDS1-S3-S3-M",
+                "value": "PDS1-S3-S3-M",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "GND",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "VIN",
+                    "net": "+48V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "0V",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "5",
+                    "pin_name": "+VO",
+                    "net": "+5V",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "U2",
+                "part_id": "ADS1115IDGS",
+                "value": "ADS1115IDGS",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "ADDR",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "10",
+                    "pin_name": "SCL",
+                    "net": "DMXB",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "ALERT/RDY",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "GND",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "AIN0",
+                    "net": "A1",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "5",
+                    "pin_name": "AIN1",
+                    "net": "A2",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "6",
+                    "pin_name": "AIN2",
+                    "net": "A3",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "7",
+                    "pin_name": "AIN3",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "8",
+                    "pin_name": "VDD",
+                    "net": "+5V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "9",
+                    "pin_name": "SDA",
+                    "net": "DMXA",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "U3",
+                "part_id": "ACS725xLCTR-10AU",
+                "value": "ACS725xLCTR-10AU",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "IP+",
+                    "net": "A1",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "IP+",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "IP-",
+                    "net": "A3",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "IP-",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "5",
+                    "pin_name": "GND",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "6",
+                    "pin_name": "FILTER",
+                    "net": "A2",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "7",
+                    "pin_name": "VIOUT",
+                    "net": "+5V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "8",
+                    "pin_name": "VCC",
+                    "net": "+5V",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "Q1",
+                "part_id": "P_CHANNEL",
+                "value": "P20N06",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "net": "N$1",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "net": "A1",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "net": "GND",
+                    "pin_role": null
+                  }
+                ],
+                "category": "MOSFET"
+              },
+              {
+                "ref": "Q2",
+                "part_id": "P_CHANNEL",
+                "value": "P20N06",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "net": "N$4",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  }
+                ],
+                "category": "MOSFET"
+              },
+              {
+                "ref": "Q3",
+                "part_id": "P_CHANNEL",
+                "value": "P20N06",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "net": "N$5",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  }
+                ],
+                "category": "MOSFET"
+              },
+              {
+                "ref": "Q4",
+                "part_id": "P_CHANNEL",
+                "value": "P20N06",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "net": "N$6",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  }
+                ],
+                "category": "MOSFET"
+              },
+              {
+                "ref": "OP1",
+                "part_id": "ACPL-214-500E",
+                "value": "ACPL-214-500E",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "OP2",
+                "part_id": "ACPL-214-500E",
+                "value": "ACPL-214-500E",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "~",
+                    "net": "__NOCONNECT",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "DZ1",
+                "part_id": "BZX84Cxx",
+                "value": "BZX84C24T1G",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "K",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "A",
+                    "net": "N$2",
+                    "pin_role": null
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "DZ2",
+                "part_id": "BZX84Cxx",
+                "value": "BZX84C24T1G",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "K",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "A",
+                    "net": "N$3",
+                    "pin_role": null
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R1",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "N$1",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R2",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "N$2",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R3",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "N$3",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R4",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R5",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "+48V",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "A1",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R6",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "+48V",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "N$4",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R7",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "+48V",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "N$5",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "R8",
+                "part_id": "R",
+                "value": "10k",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "N$6",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "C1",
+                "part_id": "C",
+                "value": "100nF",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "+5V",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "C2",
+                "part_id": "C",
+                "value": "100nF",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "+5V",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "C3",
+                "part_id": "C",
+                "value": "100nF",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "+5V",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "C4",
+                "part_id": "C",
+                "value": "100nF",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "net": "+5V",
+                    "pin_role": "passive_terminal"
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "net": "GND",
+                    "pin_role": "passive_terminal"
+                  }
+                ],
+                "category": "passive"
+              },
+              {
+                "ref": "J1",
+                "part_id": "Conn_01x02",
+                "value": "Conn_01x02",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "+48V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "GND",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "J2",
+                "part_id": "Conn_01x02",
+                "value": "Conn_01x02",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "+12V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "GND",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "J3",
+                "part_id": "Conn_01x02",
+                "value": "Conn_01x02",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "+3.3V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "GND",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "J4",
+                "part_id": "Conn_01x02",
+                "value": "Conn_01x02",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "+3.3V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "GND",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "J5",
+                "part_id": "Conn_01x02",
+                "value": "Conn_01x02",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "A1",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "J6",
+                "part_id": "Conn_01x02",
+                "value": "Conn_01x02",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "A2",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "J7",
+                "part_id": "Conn_01x04",
+                "value": "Conn_01x04",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "DMXA",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "DMXB",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "Pin_3",
+                    "net": "+3.3V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "Pin_4",
+                    "net": "GND",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "J8",
+                "part_id": "Conn_02x10_Odd_Even",
+                "value": "Conn_02x10_Odd_Even",
+                "pins": [
+                  {
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "net": "+48V",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "10",
+                    "pin_name": "Pin_10",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "11",
+                    "pin_name": "Pin_11",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "12",
+                    "pin_name": "Pin_12",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "13",
+                    "pin_name": "Pin_13",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "14",
+                    "pin_name": "Pin_14",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "15",
+                    "pin_name": "Pin_15",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "16",
+                    "pin_name": "Pin_16",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "17",
+                    "pin_name": "Pin_17",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "18",
+                    "pin_name": "Pin_18",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "19",
+                    "pin_name": "Pin_19",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "20",
+                    "pin_name": "Pin_20",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "3",
+                    "pin_name": "Pin_3",
+                    "net": "A1",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "4",
+                    "pin_name": "Pin_4",
+                    "net": "A2",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "5",
+                    "pin_name": "Pin_5",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "6",
+                    "pin_name": "Pin_6",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "7",
+                    "pin_name": "Pin_7",
+                    "net": "A3",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "8",
+                    "pin_name": "Pin_8",
+                    "net": "GND",
+                    "pin_role": null
+                  },
+                  {
+                    "pin_id": "9",
+                    "pin_name": "Pin_9",
+                    "net": "GND",
+                    "pin_role": null
+                  }
+                ],
+                "category": "unknown"
+              },
+              {
+                "ref": "M1",
+                "part_id": "MountingHole",
+                "value": "MountingHole",
+                "pins": [],
+                "category": "unknown"
+              },
+              {
+                "ref": "M2",
+                "part_id": "MountingHole",
+                "value": "MountingHole",
+                "pins": [],
+                "category": "unknown"
+              },
+              {
+                "ref": "M3",
+                "part_id": "MountingHole",
+                "value": "MountingHole",
+                "pins": [],
+                "category": "unknown"
+              },
+              {
+                "ref": "M4",
+                "part_id": "MountingHole",
+                "value": "MountingHole",
+                "pins": [],
+                "category": "unknown"
+              }
+            ],
+            "nets": [
+              {
+                "name": "GND",
+                "endpoints": [
+                  {
+                    "ref": "U1",
+                    "pin_id": "1",
+                    "pin_name": "GND",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U1",
+                    "pin_id": "4",
+                    "pin_name": "0V",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U2",
+                    "pin_id": "3",
+                    "pin_name": "GND",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "5",
+                    "pin_name": "GND",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "Q1",
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "DZ1",
+                    "pin_id": "1",
+                    "pin_name": "K",
+                    "pin_role": null,
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "DZ2",
+                    "pin_id": "1",
+                    "pin_name": "K",
+                    "pin_role": null,
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R1",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R2",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R3",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R4",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R4",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R8",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "C1",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "C2",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "C3",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "C4",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "J1",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J2",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J3",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J4",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J5",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J6",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J7",
+                    "pin_id": "4",
+                    "pin_name": "Pin_4",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "10",
+                    "pin_name": "Pin_10",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "11",
+                    "pin_name": "Pin_11",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "12",
+                    "pin_name": "Pin_12",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "13",
+                    "pin_name": "Pin_13",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "14",
+                    "pin_name": "Pin_14",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "15",
+                    "pin_name": "Pin_15",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "16",
+                    "pin_name": "Pin_16",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "17",
+                    "pin_name": "Pin_17",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "18",
+                    "pin_name": "Pin_18",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "19",
+                    "pin_name": "Pin_19",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "20",
+                    "pin_name": "Pin_20",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "5",
+                    "pin_name": "Pin_5",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "6",
+                    "pin_name": "Pin_6",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "8",
+                    "pin_name": "Pin_8",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "9",
+                    "pin_name": "Pin_9",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "+48V",
+                "endpoints": [
+                  {
+                    "ref": "U1",
+                    "pin_id": "2",
+                    "pin_name": "VIN",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "R5",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R6",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R7",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "J1",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "+5V",
+                "endpoints": [
+                  {
+                    "ref": "U1",
+                    "pin_id": "5",
+                    "pin_name": "+VO",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U2",
+                    "pin_id": "8",
+                    "pin_name": "VDD",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "7",
+                    "pin_name": "VIOUT",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "8",
+                    "pin_name": "VCC",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "C1",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "C2",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "C3",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "C4",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  }
+                ]
+              },
+              {
+                "name": "__NOCONNECT",
+                "endpoints": [
+                  {
+                    "ref": "U2",
+                    "pin_id": "1",
+                    "pin_name": "ADDR",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U2",
+                    "pin_id": "2",
+                    "pin_name": "ALERT/RDY",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U2",
+                    "pin_id": "7",
+                    "pin_name": "AIN3",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "2",
+                    "pin_name": "IP+",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "4",
+                    "pin_name": "IP-",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "Q2",
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "Q2",
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "Q3",
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "Q3",
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "Q4",
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "Q4",
+                    "pin_id": "4",
+                    "pin_name": "D",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "OP1",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "OP1",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "OP1",
+                    "pin_id": "3",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "OP1",
+                    "pin_id": "4",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "OP2",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "OP2",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "OP2",
+                    "pin_id": "3",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "OP2",
+                    "pin_id": "4",
+                    "pin_name": "~",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "DMXB",
+                "endpoints": [
+                  {
+                    "ref": "U2",
+                    "pin_id": "10",
+                    "pin_name": "SCL",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J7",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "A1",
+                "endpoints": [
+                  {
+                    "ref": "U2",
+                    "pin_id": "4",
+                    "pin_name": "AIN0",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "1",
+                    "pin_name": "IP+",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "Q1",
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "R5",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "J5",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "3",
+                    "pin_name": "Pin_3",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "A2",
+                "endpoints": [
+                  {
+                    "ref": "U2",
+                    "pin_id": "5",
+                    "pin_name": "AIN1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "6",
+                    "pin_name": "FILTER",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J6",
+                    "pin_id": "2",
+                    "pin_name": "Pin_2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "4",
+                    "pin_name": "Pin_4",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "A3",
+                "endpoints": [
+                  {
+                    "ref": "U2",
+                    "pin_id": "6",
+                    "pin_name": "AIN2",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "U3",
+                    "pin_id": "3",
+                    "pin_name": "IP-",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J8",
+                    "pin_id": "7",
+                    "pin_name": "Pin_7",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "DMXA",
+                "endpoints": [
+                  {
+                    "ref": "U2",
+                    "pin_id": "9",
+                    "pin_name": "SDA",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J7",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "N$1",
+                "endpoints": [
+                  {
+                    "ref": "Q1",
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "R1",
+                    "pin_id": "1",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  }
+                ]
+              },
+              {
+                "name": "N$4",
+                "endpoints": [
+                  {
+                    "ref": "Q2",
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "R6",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  }
+                ]
+              },
+              {
+                "name": "N$5",
+                "endpoints": [
+                  {
+                    "ref": "Q3",
+                    "pin_id": "3",
+                    "pin_name": "S",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "R7",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  }
+                ]
+              },
+              {
+                "name": "N$6",
+                "endpoints": [
+                  {
+                    "ref": "Q4",
+                    "pin_id": "1",
+                    "pin_name": "G",
+                    "pin_role": null,
+                    "component_category": "MOSFET"
+                  },
+                  {
+                    "ref": "R8",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  }
+                ]
+              },
+              {
+                "name": "N$2",
+                "endpoints": [
+                  {
+                    "ref": "DZ1",
+                    "pin_id": "2",
+                    "pin_name": "A",
+                    "pin_role": null,
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R2",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  }
+                ]
+              },
+              {
+                "name": "N$3",
+                "endpoints": [
+                  {
+                    "ref": "DZ2",
+                    "pin_id": "2",
+                    "pin_name": "A",
+                    "pin_role": null,
+                    "component_category": "passive"
+                  },
+                  {
+                    "ref": "R3",
+                    "pin_id": "2",
+                    "pin_name": "~",
+                    "pin_role": "passive_terminal",
+                    "component_category": "passive"
+                  }
+                ]
+              },
+              {
+                "name": "+12V",
+                "endpoints": [
+                  {
+                    "ref": "J2",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              },
+              {
+                "name": "+3.3V",
+                "endpoints": [
+                  {
+                    "ref": "J3",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J4",
+                    "pin_id": "1",
+                    "pin_name": "Pin_1",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  },
+                  {
+                    "ref": "J7",
+                    "pin_id": "3",
+                    "pin_name": "Pin_3",
+                    "pin_role": null,
+                    "component_category": "unknown"
+                  }
+                ]
+              }
+            ]
+          },
+          "sft_eligible": false,
+          "execution_diagnostics": [
+            "Unsupported task"
+          ]
+        },
+        "usage": {
+          "prompt_tokens": 7092,
+          "total_tokens": 9359,
+          "completion_tokens": 2267,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 161
+          }
+        }
+      }
+    ],
+    "output_tokens": 21176,
+    "sft_eligible": false,
+    "spec_review_required": true
+  }
+}

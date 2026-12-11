@@ -1,0 +1,14 @@
+{
+  "task_id": "pcbb:31",
+  "repeat": 4,
+  "status": "completed",
+  "trace_terminal_status": "completed",
+  "eligible": true,
+  "usage": {
+    "model_calls": 4,
+    "verifier_calls": 2,
+    "output_tokens": 5055
+  },
+  "transport_calls": 4,
+  "input_tokens": 55867
+}

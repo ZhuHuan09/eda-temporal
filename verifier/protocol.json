@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "stage": "offline_verifier_acceptance_not_model_experiment",
+  "question": "Do original PCB task verifiers plus an independent consistency gate accept supported valid designs and reject controlled wrong designs?",
+  "upstream_commit": "a4bf0b6925479c9ebe3b6e334315e7fc5dc38809",
+  "task_ids": [1, 3, 5, 14, 37, 42],
+  "data_policy": "Original task rows unchanged. Handwritten fixtures exercise verifiers only; excluded from SFT, teacher demonstrations and benchmark task counts.",
+  "teacher": {"applicable": false, "api_calls": 0},
+  "student": {"applicable": false, "training_enabled": false},
+  "evaluation": {
+    "official": "Original run_rex.verify_code v2, unchanged sources",
+    "supplement": "pcbbench-consistency-0.1",
+    "accepted": "official passed AND task gate passed",
+    "positive_count": 12,
+    "negative_count": 36,
+    "required": "All 48 official calls complete; all gate expectations met; separately disclose official false accepts and false rejects"
+  },
+  "budgets": {"api_calls": 0, "gpu_count": 0, "container_cpus": 2, "container_memory": "1g", "case_timeout_seconds": 90},
+  "limits": [
+    "Supports a declared straight-line SKiDL subset, not arbitrary Python",
+    "Canonical topology and component restrictions may reject valid alternative designs; not an exhaustive correctness oracle",
+    "P1 1% nominal divider tolerance is an explicit local acceptance convention, absent in original prompt",
+    "P3 ideal resistor algebra does not certify real op-amp input/output operating range",
+    "P5 does not simulate thermal dissipation, ESR or transient stability",
+    "Driver, CAN and flash checks are structural, not dynamic device simulation"
+  ]
+}

@@ -1,0 +1,56 @@
+version = "pcb-self-evo-1.3"
+status = "implementation_available_external_fit_rollouts_token_audit_and_training_required"
+primary_arm = "Teach-aware"
+objective = "teach"
+feedback_mode = "student_aware"
+collection_mode = "student_repair"
+development_feedback = true
+control_arms = ["Teach-blind", "Solve-blind"]
+rounds = 3
+proposal_slots_per_round = 3
+structural_profiles = 24
+max_model_calls_per_state = 4
+max_verifier_calls_per_state = 3
+default_fidelity = "full"
+proposed_full_supervised_tokens = 393216
+fit_repeats = 3
+curation_policy = "C_star-correction-final-action-verified"
+gpu_limit = 4
+
+[failure_bank]
+data_role = "fit"
+selection = "all_observed_eligible_failures_v1"
+common_frozen_bank = true
+reuse_existing_rollouts = true
+unknown_output_usage = "exclude_state_and_later_states"
+no_actual_continuation = "exclude_state"
+refresh_during_search = false
+development_allowed = false
+sealed_test_access = false
+
+[correction]
+kind = "post_failure_continuation_v1"
+teacher_workflow = "existing_four_call_DAG"
+student_target_stage = "F4"
+quality_evidence_stage = "V4"
+max_prefix_bytes = 196608
+native_formats = ["json_code", "python_fence", "raw_code"]
+private_teacher_context_excluded = true
+historical_assistant_messages_masked = true
+student_tokenizer_and_mask_audit = "required_per_selected_sample"
+automatic_retries = 0
+mixture_with_autonomous_samples = false
+
+[diagnostics]
+data_role = "search_development"
+reuse_existing_evaluation = true
+automatically_add_to_sft = false
+max_student_cases = 8
+max_fit_cases = 4
+sealed_test_access = false
+
+[promotion]
+minimum_first_seed_gain_tasks = 2
+minimum_second_seed_gain_tasks = 1
+minimum_two_seed_total_gain_tasks = 4
+short_probes_can_promote = false

@@ -1,0 +1,698 @@
+{
+  "source": "examples/round-00/student-dev",
+  "source_role": "frozen Open-Schematics-Eval development split; sealed test never read",
+  "adapter": "student-dev trace {messages, result} -> normalized episode schema (diagnostics.ATTEMPT_KEYS)",
+  "episodes_sha256": "ff692aad9268d8500f4382bcfd583ac176cad655c68876dfd401fe2be62670da",
+  "conventions": {
+    "structural_pass_first_attempt": "per-episode-results.json first_pass",
+    "structural_pass_final_attempt": "per-episode-results.json nonempty_official_pass (official pass AND non-empty circuit)",
+    "structural_pass_intermediate": "turns[n].score.official.passed (non-empty check not available per turn)",
+    "format_error_turns": "official == {\"status\": \"format_error\"}: recorded as status=fail / structural_pass=false / scope=runtime_format_error",
+    "public_feedback": "actual next user/tool message; for the final attempt the runtime's own score object, never shown to the student",
+    "code_source": "extracted from the JSON {\"code\":...} student output; the runtime's executed code is not in the archive",
+    "finish_reason": "unknown (not recorded per turn in the archive)",
+    "limits": {
+      "calls": 3,
+      "per_call_tokens": 32768,
+      "task_tokens": 49152
+    }
+  },
+  "counts": {
+    "episodes": 45,
+    "first_pass": 3,
+    "final_nonempty_pass": 10,
+    "endpoint_differs_from_official": 2,
+    "format_error_turns": 6,
+    "attempts": 126,
+    "codes_unavailable": 6
+  },
+  "tasks": [
+    {
+      "task_id": "ose:102",
+      "attempts": 2,
+      "official_pass_by_turn": [
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 2,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:106",
+      "attempts": 2,
+      "official_pass_by_turn": [
+        false,
+        false
+      ],
+      "format_error_turns": 2,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 0,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:110",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:111",
+      "attempts": 1,
+      "official_pass_by_turn": [
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": true,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 1,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:120",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:128",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:130",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:134",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:136",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:138",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:140",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:143",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:145",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:147",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:156",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:158",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:167",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:169",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 2,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 1,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:171",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:172",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:174",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:175",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:179",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:183",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:188",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 2,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 1,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:189",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:190",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:192",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:198",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:202",
+      "attempts": 2,
+      "official_pass_by_turn": [
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 2,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:204",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:216",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:221",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": true
+    },
+    {
+      "task_id": "ose:222",
+      "attempts": 1,
+      "official_pass_by_turn": [
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": true,
+      "final_nonempty_pass": false,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 1,
+      "endpoint_differs_from_official": true
+    },
+    {
+      "task_id": "ose:224",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:227",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:228",
+      "attempts": 1,
+      "official_pass_by_turn": [
+        true
+      ],
+      "format_error_turns": 0,
+      "first_pass": true,
+      "final_nonempty_pass": true,
+      "episode_state": "official_pass_pending_curation",
+      "codes_extracted": 1,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:234",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:241",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:246",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:249",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:251",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:258",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:262",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    },
+    {
+      "task_id": "ose:263",
+      "attempts": 3,
+      "official_pass_by_turn": [
+        false,
+        false,
+        false
+      ],
+      "format_error_turns": 0,
+      "first_pass": false,
+      "final_nonempty_pass": false,
+      "episode_state": "budget_exhausted",
+      "codes_extracted": 3,
+      "endpoint_differs_from_official": false
+    }
+  ],
+  "usage_note": "convert-diagnostics binds these episodes to a real request.json/feedback.json of the same evaluation (checkpoint, seed, tier and first/final outcomes are cross-checked); a new search needs the collaborator's new export, which this adapter shows how to normalize."
+}

@@ -1,0 +1,20 @@
+{
+  "job": {
+    "job_id": "sft-ose221",
+    "task_id": 221,
+    "arm": "sft",
+    "repeat": 0,
+    "level": "Easy",
+    "budget": {
+      "per_call": 32768,
+      "per_episode": 49152
+    }
+  },
+  "state": "official_pass_pending_curation",
+  "calls": 3,
+  "input_tokens": 7534,
+  "output_tokens": 5364,
+  "function_gate_evaluated": false,
+  "sft_eligible": false,
+  "completed_at": "2026-11-19T01:44:38.856724+00:00"
+}
